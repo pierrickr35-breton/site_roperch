@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AMS_Py Guide</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+
+<style>
+  :root {
+    --bg: #f1ede3;
+    --surface: #fbf9f4;
+    --surface-2: #e9e2d2;
+    --ink: #2b2620;
+    --ink-soft: #6b6152;
+    --ink-faint: #948a78;
+    --line: #ddd4bf;
+    --accent: #2b4c8c;
+    --accent-ink: #ffffff;
+    --accent-soft: #e3e9f4;
+    --rust: #9a4520;
+    --rust-soft: #f3e3da;
+    --code-bg: #eae3d3;
+    --shadow: 0 1px 2px rgba(43,38,32,0.06), 0 8px 24px -12px rgba(43,38,32,0.18);
+    --radius: 10px;
+  }
+
+  :root:not([data-theme="light"]) {
+    @media (prefers-color-scheme: dark) {
+      --bg: #1c1a16;
+      --surface: #242019;
+      --surface-2: #2d2820;
+      --ink: #ece6d8;
+      --ink-soft: #b3a891;
+      --ink-faint: #8a8070;
+      --line: #3c362b;
+      --accent: #7fa0e0;
+      --accent-ink: #14213d;
+      --accent-soft: #263252;
+      --rust: #e0895f;
+      --rust-soft: #3a2620;
+      --code-bg: #2a251d;
+      --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px -12px rgba(0,0,0,0.5);
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #1c1a16;
+    --surface: #242019;
+    --surface-2: #2d2820;
+    --ink: #ece6d8;
+    --ink-soft: #b3a891;
+    --ink-faint: #8a8070;
+    --line: #3c362b;
+    --accent: #7fa0e0;
+    --accent-ink: #14213d;
+    --accent-soft: #263252;
+    --rust: #e0895f;
+    --rust-soft: #3a2620;
+    --code-bg: #2a251d;
+    --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px -12px rgba(0,0,0,0.5);
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Public Sans", system-ui, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3 {
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 600;
+    text-wrap: balance;
+    color: var(--ink);
+  }
+
+  code, .mono {
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+  }
+
+  a { color: var(--accent); }
+
+  .layout {
+    display: grid;
+    grid-template-columns: 260px minmax(0, 1fr);
+    gap: 0;
+    max-width: 1180px;
+    margin: 0 auto;
+  }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    grid-column: 1 / -1;
+    padding: 4rem 2.5rem 2.5rem;
+    border-bottom: 1px solid var(--line);
+    display: flex;
+    align-items: flex-end;
+    gap: 2rem;
+    flex-wrap: wrap;
+  }
+
+  .hero-mark {
+    width: 64px;
+    height: 64px;
+    flex: none;
+  }
+
+  .hero-text .eyebrow {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 0.78rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--rust);
+    margin: 0 0 0.6rem;
+  }
+
+  .hero-text h1 {
+    font-size: clamp(2rem, 4vw, 2.75rem);
+    margin: 0 0 0.5rem;
+    letter-spacing: -0.01em;
+  }
+
+  .hero-text p {
+    margin: 0;
+    max-width: 60ch;
+    color: var(--ink-soft);
+    font-size: 1.05rem;
+  }
+
+  /* ---------- Nav ---------- */
+  nav.toc {
+    padding: 2.5rem 1.5rem 3rem 2.5rem;
+    position: sticky;
+    top: 0;
+    align-self: start;
+    max-height: 100vh;
+    overflow-y: auto;
+  }
+
+  nav.toc .toc-title {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    margin: 0 0 0.9rem;
+  }
+
+  nav.toc ul {
+    list-style: none;
+    margin: 0 0 1.75rem;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+
+  nav.toc a {
+    display: block;
+    text-decoration: none;
+    color: var(--ink-soft);
+    font-size: 0.92rem;
+    padding: 0.3rem 0.6rem;
+    border-radius: 7px;
+    border-left: 2px solid transparent;
+  }
+
+  nav.toc a:hover {
+    background: var(--surface-2);
+    color: var(--ink);
+  }
+
+  nav.toc .toc-sub a {
+    padding-left: 1.1rem;
+    font-size: 0.85rem;
+  }
+
+  /* ---------- Main ---------- */
+  main {
+    padding: 2.5rem 2.5rem 6rem 1.5rem;
+    min-width: 0;
+  }
+
+  .intro {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 1.75rem 2rem;
+    margin-bottom: 3rem;
+    box-shadow: var(--shadow);
+  }
+
+  .intro h2 { margin-top: 0; font-size: 1.3rem; }
+
+  .workflow {
+    list-style: none;
+    counter-reset: step;
+    margin: 1.2rem 0 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 0.9rem;
+  }
+
+  .workflow li {
+    counter-increment: step;
+    position: relative;
+    padding: 0.9rem 1rem 0.9rem 2.4rem;
+    background: var(--surface-2);
+    border-radius: 8px;
+    font-size: 0.92rem;
+  }
+
+  .workflow li::before {
+    content: counter(step);
+    position: absolute;
+    left: 0.75rem;
+    top: 0.85rem;
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 500;
+    font-size: 0.8rem;
+    color: var(--accent);
+  }
+
+  .workflow strong { display: block; color: var(--ink); margin-bottom: 0.15rem; }
+  .workflow span { color: var(--ink-soft); }
+
+  section.menu {
+    margin-bottom: 3.5rem;
+    scroll-margin-top: 1.5rem;
+  }
+
+  section.menu > h2 {
+    font-size: 1.6rem;
+    display: flex;
+    align-items: baseline;
+    gap: 0.6rem;
+    margin-bottom: 0.3rem;
+  }
+
+  section.menu > h2 .menu-tag {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 0.85rem;
+    color: var(--accent);
+    background: var(--accent-soft);
+    padding: 0.15rem 0.55rem;
+    border-radius: 999px;
+    font-weight: 500;
+  }
+
+  section.menu > .menu-desc {
+    color: var(--ink-soft);
+    margin: 0 0 1.5rem;
+    max-width: 68ch;
+  }
+
+  h3.group {
+    font-family: "Public Sans", sans-serif;
+    font-size: 0.78rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    font-weight: 600;
+    margin: 2rem 0 0.75rem;
+    scroll-margin-top: 1.5rem;
+  }
+
+  h3.group:first-of-type { margin-top: 0.5rem; }
+
+  .item {
+    display: grid;
+    grid-template-columns: minmax(180px, 260px) 1fr;
+    gap: 0.4rem 1.4rem;
+    padding: 0.85rem 0;
+    border-top: 1px solid var(--line);
+    align-items: baseline;
+  }
+
+  .item:last-child { border-bottom: 1px solid var(--line); }
+
+  .item .label {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 0.88rem;
+    color: var(--ink);
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+  }
+
+  .item .desc {
+    color: var(--ink-soft);
+    font-size: 0.95rem;
+  }
+
+  .item .desc strong { color: var(--ink); font-weight: 600; }
+  .item .desc code {
+    background: var(--code-bg);
+    padding: 0.1rem 0.4rem;
+    border-radius: 4px;
+    font-size: 0.85em;
+  }
+
+  .shortcut {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 0.72rem;
+    color: var(--rust);
+    background: var(--rust-soft);
+    padding: 0.08rem 0.4rem;
+    border-radius: 5px;
+    white-space: nowrap;
+  }
+
+  .badge-new {
+    font-family: "Public Sans", sans-serif;
+    font-size: 0.68rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    padding: 0.03rem 0.4rem;
+    border-radius: 5px;
+    font-weight: 600;
+  }
+
+  .badge-todo {
+    font-family: "Public Sans", sans-serif;
+    font-size: 0.68rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--ink-faint);
+    border: 1px solid var(--line);
+    padding: 0.03rem 0.4rem;
+    border-radius: 5px;
+  }
+
+  .callout {
+    background: var(--accent-soft);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    padding: 0.9rem 1.1rem;
+    margin: 1rem 0;
+    font-size: 0.92rem;
+  }
+
+  .callout strong { color: var(--ink); }
+
+  .codeblock {
+    background: var(--code-bg);
+    border-radius: 8px;
+    padding: 0.9rem 1.1rem;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 0.8rem;
+    line-height: 1.55;
+    overflow-x: auto;
+    margin: 0.7rem 0 1.3rem;
+    color: var(--ink);
+    white-space: pre;
+  }
+
+  .table-wrap {
+    overflow-x: auto;
+    margin: 0.5rem 0 2rem;
+  }
+
+  table.maptable {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.87rem;
+    min-width: 640px;
+  }
+
+  table.maptable th, table.maptable td {
+    text-align: left;
+    padding: 0.55rem 0.9rem 0.55rem 0;
+    border-top: 1px solid var(--line);
+    vertical-align: top;
+  }
+
+  table.maptable th {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 0.7rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    font-weight: 600;
+  }
+
+  table.maptable td:first-child, table.maptable th:first-child {
+    font-family: "IBM Plex Mono", monospace;
+    white-space: nowrap;
+    color: var(--ink);
+  }
+
+  table.maptable td code {
+    background: var(--code-bg);
+    padding: 0.08rem 0.35rem;
+    border-radius: 4px;
+    font-size: 0.85em;
+  }
+
+  table.maptable td:last-child, table.maptable th:last-child {
+    color: var(--ink-soft);
+  }
+
+  footer {
+    grid-column: 1 / -1;
+    padding: 2.5rem;
+    border-top: 1px solid var(--line);
+    color: var(--ink-faint);
+    font-size: 0.85rem;
+    text-align: center;
+  }
+
+  @media (max-width: 900px) {
+    .layout { grid-template-columns: 1fr; }
+    nav.toc {
+      position: static;
+      max-height: none;
+      padding: 1.5rem 1.5rem 0;
+      border-bottom: 1px solid var(--line);
+    }
+    nav.toc ul { flex-direction: row; flex-wrap: wrap; margin-bottom: 0.5rem; }
+    nav.toc .toc-sub { display: none; }
+    main { padding: 2rem 1.5rem 4rem; }
+    .item { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="layout">
+
+  <header class="hero">
+    <svg class="hero-mark" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="32" cy="32" r="29" stroke="var(--ink-faint)" stroke-width="1.2"/>
+      <ellipse cx="32" cy="32" rx="29" ry="11" stroke="var(--ink-faint)" stroke-width="1"/>
+      <ellipse cx="32" cy="32" rx="11" ry="29" stroke="var(--ink-faint)" stroke-width="1"/>
+      <circle cx="32" cy="32" r="2" fill="var(--ink)"/>
+      <path d="M32 8 L37 30 L32 32 L27 30 Z" fill="var(--rust)"/>
+      <path d="M32 56 L27 34 L32 32 L37 34 Z" fill="var(--ink-faint)"/>
+    </svg>
+    <div class="hero-text">
+      <p class="eyebrow">Menu reference</p>
+      <h1>AMS_Py</h1>
+      <p>Anisotropy of Magnetic Susceptibility processing software — tensorial mean, stereographic/Flinn plots, MagIC import/export, shared <code>.pmagani</code> file format with its sibling application <strong>STARpaleomag_Py</strong>. This guide describes what each entry in the five menus (AMS&nbsp;Files, AMS&nbsp;data, Mean&nbsp;Results, Calcul, Graphics) does, in the same order they appear on screen.</p>
+    </div>
+  </header>
+
+  <nav class="toc">
+    <p class="toc-title">About</p>
+    <ul>
+      <li><a href="#history">History and foreword</a></li>
+    </ul>
+    <p class="toc-title">Contents</p>
+    <ul>
+      <li><a href="#intro">Data formats</a></li>
+      <li><a href="#workflow">Typical session flow</a></li>
+    </ul>
+    <p class="toc-title">Menus</p>
+    <ul>
+      <li><a href="#files">AMS Files</a></li>
+      <li><a href="#data">AMS data</a></li>
+      <li><a href="#results">Mean Results</a></li>
+      <li><a href="#calcul">Calcul</a></li>
+      <li><a href="#graphics">Graphics</a></li>
+    </ul>
+    <p class="toc-title">Reference</p>
+    <ul>
+      <li><a href="#pmagani">.pmagani file format</a>
+        <ul class="toc-sub">
+          <li><a href="#pmagani-specimen">Specimen section</a></li>
+          <li><a href="#pmagani-mean">Site mean section</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <section class="intro" id="history">
+      <h2>History and foreword</h2>
+      <p>AMS_Py is the sibling application to <strong>STARpaleomag_Py</strong> — same paleomagnetism laboratory (Institut de Géologie de Rennes), same author (P. Roperch), and the same Fortran heritage.</p>
+      <p>Where STARpaleomag_Py processes directions and paleointensity, AMS_Py is dedicated to <strong>anisotropy of magnetic susceptibility</strong> (AMS) — the 6- or 15-position kappabridge measurement protocol, the Jelinek (1978) tensorial mean and its confidence ellipses, and the standard shape diagrams (Flinn, T–P′) used to characterize a rock's magnetic fabric. It is the Python version of <code>AMS_OSX_AWE</code>, the Fortran application that handled this side of the lab's work, rebuilt like STARpaleomag_Py: Python 3, Tkinter for the interface, Matplotlib for every plot, and PmagPy wherever a MagIC-standard statistic is involved (the Hext 1963 F-test, in particular — see <a href="#calcul">Calcul</a>).</p>
+      <div class="callout">
+        <strong>Open source.</strong> The source code is available on GitHub alongside STARpaleomag_Py. As with its sibling application, researchers and students wishing to use or modify this program are encouraged to do so through Claude.
+      </div>
+    </section>
+
+    <section class="intro" id="intro">
+      <h2>Data formats: .pmagani and .prmag</h2>
+      <p>AMS_Py's own native format is <code>.pmagani</code> — and it is <em>shared byte-for-byte</em> with STARpaleomag_Py: the two applications read and write the exact same column schema, so a <code>.pmagani</code> file can carry STARpaleomag_Py's <code>A0</code>/<code>F0</code> tensors (TRM/ARM anisotropy, from its own 6-position <code>Anisotropy</code> dialog) and AMS_Py's own <code>N0</code> tensors (bulk susceptibility, from a kappabridge) side by side for the same specimen, and either application can read a row the other one wrote. A specimen's site and sample name, needed for MagIC export, are <em>not</em> duplicated into <code>.pmagani</code> — they are looked up from a companion <code>.prmag</code> file of the same base name (STARpaleomag_Py's own working format), opened once via <strong>Open File .prmag…</strong>.</p>
+      <div class="callout">
+        <strong>Why not keep site/sample in .pmagani too?</strong> <code>.pmagani</code> and <code>.prmag</code> are already paired by filename (same base name, same folder) — repeating site/sample in both would just be a second copy to go stale relative to the other. A specimen with no matching <code>.prmag</code> entry is still usable in AMS_Py; only the MagIC export step needs the pairing, and it says so explicitly when a specimen's site/sample is missing rather than exporting a guess.
+      </div>
+      <p style="color:var(--ink-soft); font-size:0.9rem; max-width:68ch;">Legacy data comes from two other places: an <strong>old-style <code>.ANI</code></strong> file (no column headers, the format both applications used before <code>.pmagani</code> existed — still readable directly, or convertible once via <strong>Import legacy .ANI to .pmagani…</strong>), and a plain-text <strong>AGICO Kappabridge report</strong> (a <code>.asc</code> file, straight off the instrument's own SUSAR/Anisoft software) — converted directly to <code>.pmagani</code> by <strong>convert ASC to .pmagani…</strong>, tagged <code>N0</code>.</p>
+    </section>
+
+    <section class="intro" id="workflow">
+      <h2>Typical session flow</h2>
+      <p>Most sessions follow the same sequence:</p>
+      <ol class="workflow">
+        <li><strong>Load</strong><span>AMS Files → Open File .prmag… (locates the companion .pmagani automatically)</span></li>
+        <li><strong>Select</strong><span>AMS data → Select measurements…</span></li>
+        <li><strong>Compute</strong><span>Calcul → Tensorial mean</span></li>
+        <li><strong>Visualize</strong><span>Graphics → Stereographique / Anisotropy parameters</span></li>
+        <li><strong>Export</strong><span>AMS Files → Export to Magic / Export site means to Magic…</span></li>
+      </ol>
+      <div class="callout">
+        <strong>Current orientation (Sample / In situ / Tilt cor.).</strong> Every tensor is reoriented live according to the choice made in AMS&nbsp;data — raw specimen frame, drilling-corrected, or drilling-plus-bedding-corrected. Data is always stored in the specimen frame in <code>.pmagani</code>; changing the orientation changes only what's displayed and what a fresh <code>Tensorial mean</code> computes from, not what's on disk.
+      </div>
+      <div class="callout">
+        <strong>Keyboard shortcuts.</strong> Shown in parentheses after some labels, e.g. <span class="shortcut">Cmd+E</span>. Always <code>Cmd</code> or <code>Cmd+Ctrl</code> — never <code>Ctrl</code> alone, to avoid conflicting with the input field's own editing shortcuts. Matches STARpaleomag_Py's own combinations for the orientation shortcuts (<code>Cmd+Ctrl+A</code>/<code>B</code>/<code>T</code>) so switching between the two applications doesn't mean relearning them.
+      </div>
+    </section>
+
+    <!-- ========================= AMS FILES ========================= -->
+    <section class="menu" id="files">
+      <h2>AMS Files <span class="menu-tag">files</span></h2>
+      <p class="menu-desc">Load data, convert legacy formats, export to MagIC.</p>
+
+      <div class="item" id="files-open">
+        <div class="label">Open File .pmagani… <span class="shortcut">Cmd+O</span></div>
+        <div class="desc">Loads a <code>.pmagani</code> file directly (or an old-style <code>.ANI</code>, read as-is). If opened this way rather than via <strong>Open File .prmag…</strong>, AMS_Py also looks for a companion <code>.prmag</code> of the same base name and loads it automatically, so site/sample lookups work either way round.</div>
+      </div>
+      <div class="item">
+        <div class="label">Open File .prmag…</div>
+        <div class="desc">Loads a <code>.prmag</code> file (STARpaleomag_Py's own format) and automatically locates and loads its companion <code>.pmagani</code>. This is the recommended way in — it guarantees site/sample metadata (used by <strong>Stereographic site</strong>, and by STARpaleomag_Py's own unified MagIC export once this <code>.pmagani</code> is picked up there) is available from the start. If neither a <code>.pmagani</code> nor an old <code>.ANI</code> companion exists yet, an empty <code>.pmagani</code> (header only) is created and made the active file automatically — ready for <strong>Archive ASC into .pmagani…</strong> without an extra file dialog.</div>
+      </div>
+      <div class="item">
+        <div class="label">List File .pmagani</div>
+        <div class="desc">Prints every raw tensor currently loaded — the six components as stored, one line per measurement, not the eigen-decomposition (that's <strong>List measurements</strong> below).</div>
+      </div>
+      <div class="item" id="files-legacy">
+        <div class="label">Import legacy .ANI to .pmagani…</div>
+        <div class="desc">Converts an old-style <code>.ANI</code> file (list-directed Fortran output, no column headers) to the current tab-separated <code>.pmagani</code> format with a proper header row. A one-time upgrade — the old file is untouched.</div>
+      </div>
+      <div class="item">
+        <div class="label">Create prmag &amp; pmagani from legacy .ANI…</div>
+        <div class="desc">Builds a <code>.prmag</code> straight from an old <code>.ANI</code>'s own core-orientation columns (<code>cin</code>/<code>caz</code>/<code>dip</code>/<code>str</code>) — useful when the original field notes are lost but an old <code>.ANI</code> with orientation data survives. Deduplicates by specimen id first: a real ATRM specimen repeats once per jackknife variant (<code>A0</code>/<code>A+</code>/<code>A-</code>/<code>A1</code>/<code>B1</code>…<code>B6</code>, up to 15 rows) in a legacy <code>.ANI</code>, all sharing the same orientation — only the first is kept. Also converts the same <code>.ANI</code> into the companion <code>.pmagani</code> in the same step (the tensor data is already there, no reason to leave it empty), unless one already exists under that name (left untouched rather than overwritten).</div>
+      </div>
+      <div class="item">
+        <div class="label">Create prmag &amp; pmagani from .asc AGICO file… <span class="badge-new">new</span></div>
+        <div class="desc">Same idea, straight from the kappabridge's own <code>.asc</code> report instead of an already-converted <code>.ANI</code> — same <code>cin</code>/<code>caz</code>/<code>dip</code>/<code>str</code> columns (same AGICO orientation-convention transform and warnings as <strong>Archive ASC into .pmagani…</strong> below, see its own entry), same specimen-id deduplication. The companion <code>.pmagani</code> is built via <strong>Archive ASC into .pmagani…</strong>'s own logic, so — unlike the <code>.ANI</code> version above — an existing <code>.pmagani</code> under that name is not left untouched: only the specimens genuinely new to it are added, incrementally, same as archiving into it directly. Once created, the new <code>.prmag</code> and its <code>.pmagani</code> are opened exactly as <a href="#files-open">Open File .prmag…</a> would open them, so the orientation columns are joined from the <code>.prmag</code> and any specimen without a match is reported straight away (the same holds for the <code>.ANI</code> version above).</div>
+      </div>
+      <div class="item">
+        <div class="label">Create prmag &amp; pmagani from MagIC contribution… <span class="badge-new">new</span></div>
+        <div class="desc">Reads a MagIC contribution (a combined file as downloaded from MagIC, or a <code>specimens.txt</code> with its neighbouring tables) and creates a <code>.prmag</code> and a <code>.pmagani</code>, then opens them. Anisotropy tensors are read from both the <code>specimens</code> and <code>measurements</code> tables (<code>aniso_s</code>); a tensor present in both is kept once. <code>aniso_type</code> or the method codes give the code: <code>N0</code> (AMS), <code>A0</code> (TRM), <code>AA</code> (ARM), <code>AI</code> (IRM). For AMS tensors in <code>measurements</code>, the treatment gives the code and step: <code>XF</code>/<code>YF</code>/<code>ZF</code> (AF along one axis), <code>FX</code>/<code>FY</code>/<code>FZ</code> (3-axis AF, last axis), <code>FF</code> (AF, axis not given), <code>TF</code> (tumbler), <code>IZ</code>/<code>Z-</code>/<code>RM</code> (IRM along +Z, −Z or another direction), <code>TH</code> (thermal), <code>F1</code> (AMS versus AC field). Difference tensors, recognized by the word “difference” in their description, get <code>DI</code>. In <code>specimens</code>, the method codes describe the remanence treatment, so these tensors stay <code>N0</code>.
+        <br><br>Tensors are stored in specimen coordinates: when a specimen has no <code>aniso_tilt_correction</code> −1 row, its geographic (0) or tilt-corrected (100) tensor is rotated back using the sample orientation and bedding; without an orientation it is skipped and reported. Orientation follows the export convention in reverse: <code>azimuth</code> + 90, −<code>dip</code>, <code>bed_dip_direction</code> − 90. A sample without orientation gets a neutral one, and its in-situ and tilt-corrected views are not meaningful. Site coordinates and geology go to the <code>.prmag</code>; site means (<code>aniso_v1/v2/v3</code>) go to the <code>.pmagani</code>. Sample means are not imported, and the console reports them. An existing <code>.pmagani</code> is never overwritten. No demagnetization measurements are imported: use STARpaleomag_Py for those.</div>
+      </div>
+      <div class="item" id="files-archive">
+        <div class="label">Archive ASC into .pmagani…</div>
+        <div class="desc">Reads an AGICO Kappabridge <code>.asc</code> report (the instrument's own SUSAR/Anisoft software output) and <strong>appends</strong> only the specimens not already present (matched on specimen id + code2 + applied field — see below) into an existing <code>.pmagani</code>, rather than regenerating the whole file: a lab's <code>.asc</code> grows over weeks as new specimens are measured, and re-running this on the same growing file must never wipe out site means or export markers already curated in the meantime. If a <code>.pmagani</code> is already the active file, it archives straight into it with no extra dialog — and afterward, any newly-archived specimen with no matching entry in the companion <code>.prmag</code> is flagged (a mismatched file or a typo, most likely). New tensors are tagged <code>code2=N0</code>; orientation (<code>cin</code>/<code>caz</code>/<code>dip</code>/<code>str</code>) is transformed from the report's own AGICO P1/P2/P3/P4 convention (see the callout below, not just carried through as-is), and Hext statistics (err.%, F, F12, F23) and the applied field (A/m, <code>field_Am</code> column) are carried straight through whenever the report includes them — the MFK2 kappabridge in particular can measure one specimen at several field strengths, each kept as its own row rather than overwriting the previous measurement. When the report gives no field for a specimen — always the case for the older report layout, which has no field column at all — <code>field_Am</code> defaults to <strong>425 A/m</strong>, the field used on most kappabridges.
+          <div class="callout" style="margin-top:0.6rem;"><strong>Verify the orientation convention.</strong> Every specimen block in a real <code>.asc</code> declares its own AGICO orientation parameters (REMA6W manual §12.2's P1–P4 — arrow direction, which angle counts as inclination, which compass direction counts as azimuth, dip-direction vs. strike/dip for the bedding). This command reads that declaration per specimen and transforms <code>cin</code>/<code>caz</code>/<code>str</code> accordingly, warning explicitly (listed in the result, "issue(s) found") whenever a value can't be fully verified (P1 ≠ 12) or isn't recognized at all (P3 = 9, block skipped rather than risking a silently wrong azimuth). <code>str</code>/<code>dip</code> (bedding, from P4) are always computed regardless of P1 — P4 only concerns how the bedding attitude was recorded, independent of how the specimen itself was marked.
+            <br><br><strong>P1 ≠ 12</strong> means this parser's own <code>cin</code>/<code>caz</code> formula (built assuming P1 = 12, like the rest of this app's pipeline — in-situ/tilt-corrected views, Correction sondage…) can't be trusted for this specimen. Two outcomes, both avoiding a silently wrong number: if the <code>.asc</code> also reports a <strong>"Geograph" tensor</strong> (AGICO's kappabridge software computes the anisotropy tensor in both specimen <em>and</em> geographic/in-situ frames, using its own real P1–P4 setup) that tensor is used directly as the specimen tensor, with a neutral core orientation (<code>azimuth=90</code>, <code>dip=0</code> — the identity rotation for this app's own specimen→in-situ formula) so Sample and In situ coordinates show the same, already-correctly-oriented, data; otherwise <code>cin</code>/<code>caz</code> are simply left n.d (0.0), and the specimen-frame tensor is imported as-is. Either way, the raw tensor itself is never guessed at or discarded.
+            <br><br>A <strong>plain "no warning" only means every declared value is one this reader knows</strong> — it doesn't replace checking a file from an unfamiliar source (a different lab, an older acquisition, a kappabridge software update) against the manual by hand. Note this only matters for a specimen with <strong>no matching <code>.prmag</code> entry</strong> — orientation for a matched one is always overwritten by the companion <code>.prmag</code>'s own values instead, see <a href="#files-open">Open File .prmag…</a>.</div>
+        </div>
+      </div>
+      <div class="item" id="files-export">
+        <div class="label">Mark selection for MagIC export…</div>
+        <div class="desc">Takes whatever is currently built up in <strong>AMS data</strong>'s selection and/or <strong>Mean Results</strong>' working list, and treats it as the <em>complete</em> desired export set for the active <code>.pmagani</code>: every specimen/mean in that set is marked <code>export=Y</code>, every other row in the same file <code>export=N</code> — a replace, not an add. STARpaleomag_Py's own unified MagIC export then skips any row marked <code>export=N</code> when it reads this same file, so curating a subset here is enough to control what gets exported, without a separate intermediate file.</div>
+      </div>
+    </section>
+
+    <!-- ========================= AMS DATA ========================= -->
+    <section class="menu" id="data">
+      <h2>AMS data <span class="menu-tag">selection &amp; orientation</span></h2>
+      <p class="menu-desc">Build a working selection of measurements, and choose the coordinate frame everything else computes in.</p>
+
+      <div class="item" id="data-location">
+        <div class="label">Location <span class="badge-new">new</span></div>
+        <div class="desc">The drop-down list above the plot and the console holds the location names of the companion <code>.prmag</code> and <code>* (all)</code>. With a location chosen, the program works only on that location's measurements and site means: selections, listings and exports. Changing location removes from the current selections whatever lies outside it; going back to <code>* (all)</code> gives access to the whole file again but does not restore what was removed. Specimens with no location, and a mean whose site cannot be identified, appear only under <code>* (all)</code>. Loading a file resets the list to <code>* (all)</code>. The files themselves are never reduced, and <strong>Mark selection for MagIC export…</strong> then changes only the lines of that location.</div>
+      </div>
+
+      <div class="item" id="data-list">
+        <div class="label">Select measurements <span class="shortcut">Cmd+E</span></div>
+        <div class="desc">Adds matching measurements to the current selection by specimen name (wildcards accepted). <strong>Accumulates</strong> on top of whatever is already selected rather than replacing it; only <strong>init list to zero</strong> clears it. This lets you build up a selection spanning several specimens (or several separate picks of the same specimen) across multiple calls.</div>
+      </div>
+      <div class="item">
+        <div class="label">List measurements <span class="shortcut">Cmd+L</span></div>
+        <div class="desc">Lists the current selection's principal axes (k1/k2/k3, dec/inc) and shape parameters (L/F/P/P′/T) in the currently chosen orientation — not the raw tensor components (that's <strong>List File .pmagani</strong>). The PmagPy Hext F-test verdict line, shown once per specimen group, is highlighted in bold green (<code>satisfactory</code>) or bold red (<code>not satisfactory</code>) — the same convention applies anywhere else this verdict is printed.</div>
+      </div>
+      <div class="item">
+        <div class="label">List measurements with depth <span class="badge-todo">not yet available</span></div>
+        <div class="desc">Not yet implemented — planned to use the depth field already present in specimen characteristics.</div>
+      </div>
+      <div class="item" id="data-edit">
+        <div class="label">init list to zero <span class="shortcut">Cmd+I</span></div>
+        <div class="desc">Clears the current selection. The only thing that does — see <strong>Select measurements</strong> above.</div>
+      </div>
+      <div class="item">
+        <div class="label">Delete lines <span class="shortcut">Cmd+D</span></div>
+        <div class="desc">Removes one or more measurements from the current selection by line number, after listing them.</div>
+      </div>
+      <div class="item" id="data-orient">
+        <div class="label">Sample coordinates <span class="shortcut">Cmd+Ctrl+A</span></div>
+        <div class="desc">Raw specimen frame — no reorientation applied. Every tensor computation and plot uses whichever of these three is active.</div>
+      </div>
+      <div class="item">
+        <div class="label">In situ coordinates <span class="shortcut">Cmd+Ctrl+B</span></div>
+        <div class="desc">Drilling-orientation correction applied (<code>cin</code>/<code>caz</code>), no bedding-tilt correction. Default at startup.</div>
+      </div>
+      <div class="item">
+        <div class="label">Tilt corrected coordinates <span class="shortcut">Cmd+Ctrl+T</span></div>
+        <div class="desc">Drilling correction plus bedding-tilt correction (<code>dip</code>/<code>str</code>).</div>
+      </div>
+    </section>
+
+    <!-- ========================= MEAN RESULTS ========================= -->
+    <section class="menu" id="results">
+      <h2>Mean Results <span class="menu-tag">working list of tensorial means</span></h2>
+      <p class="menu-desc">A separate in-memory list of already-computed site-mean tensors — distinct from the raw-measurement selection in AMS&nbsp;data, and from the site-mean section of a <code>.pmagani</code> file on disk. These commands move results between the two.</p>
+
+      <div class="item" id="results-manage">
+        <div class="label">Select results</div>
+        <div class="desc">Loads mean tensors already saved in the <em>currently open</em> <code>.pmagani</code>'s site-mean section into the working list. Filtered to the <strong>exact</strong> orientation currently active in AMS&nbsp;data — Sample/In&nbsp;situ/Tilt&nbsp;cor. results are never mixed together in one selection, since only In&nbsp;situ and Tilt&nbsp;corrected share a common (geographic) reference frame in principle, and even that turned out not to be a safe assumption to build a filter on.</div>
+      </div>
+      <div class="item">
+        <div class="label">List results</div>
+        <div class="desc">Lists every tensor currently in the working list — id, site (when the id resolves to one), orientation, and the full Jelinek statistics box for each.</div>
+      </div>
+      <div class="item">
+        <div class="label">init list results</div>
+        <div class="desc">Clears the working list, after confirmation.</div>
+      </div>
+      <div class="item">
+        <div class="label">delete result</div>
+        <div class="desc">Removes one entry from the working list by number, after listing them.</div>
+      </div>
+      <div class="item">
+        <div class="label">Liste results file</div>
+        <div class="desc">Read-only: lists the site-mean section already saved in the currently open <code>.pmagani</code>, without touching the working list. Use <strong>Select results</strong> instead to actually load some of them in.</div>
+      </div>
+      <div class="item">
+        <div class="label">save results in File</div>
+        <div class="desc">Writes the entire working list into the currently open <code>.pmagani</code>'s site-mean section. Always pauses first for a Y/n confirmation, whatever the tensor's own Hext significance — the point is to make sure the numbers get looked at before being written, not to gate saving on the F-test verdict.</div>
+      </div>
+    </section>
+
+    <!-- ========================= CALCUL ========================= -->
+    <section class="menu" id="calcul">
+      <h2>Calcul <span class="menu-tag">tensor statistics</span></h2>
+      <p class="menu-desc">Compute a tensorial mean, correct a paleomagnetic direction for anisotropy, and combine or compare tensors.</p>
+
+      <div class="item" id="calcul-tsmean">
+        <div class="label">Tensorial mean <span class="shortcut">Cmd+M</span></div>
+        <div class="desc">Jelinek (1978) tensorial mean of the current selection (at least 3 measurements, in the currently active orientation): eigenvalues, dec/inc of each principal axis, and their 95% confidence ellipses. Shape parameters L/F/P/P′/T are also given.
+          <div class="callout" style="margin-top:0.6rem;"><strong>Isotropic tensors are excluded</strong> from the mean automatically — the reported <code>n</code> is the count actually used, which can be less than the selection size.</div>
+        </div>
+      </div>
+      <div class="item" id="calcul-msus">
+        <div class="label">Mean susceptibility</div>
+        <div class="desc">Arithmetic and geometric mean (plus geometric standard deviation) of the bulk susceptibility across the selection — needs at least 3 measurements. Uses the <em>k2</em> eigenvalue of the de-normalized tensor rather than the scalar <code>s</code> directly.</div>
+      </div>
+      <div class="item" id="calcul-fisher">
+        <div class="label">Fisher 3 axes <span class="badge-todo">not yet available</span></div>
+        <div class="desc">Not yet implemented.</div>
+      </div>
+      <div class="item">
+        <div class="label">ellipses Bootstrap</div>
+        <div class="desc">Non-parametric bootstrap (parametric optional) on the current selection, fitting a Kent distribution (zeta/eta) to the resampled eigenvectors via PmagPy's own <code>pmag.s_boot</code>/<code>sbootpars</code> — a genuinely different method from the Jelinek ellipse computed by <strong>Tensorial mean</strong>, not a replacement for it. Needs at least 3 measurements; prompts for the number of draws and whether to plot the resampled cloud, the fitted ellipse, or both.</div>
+      </div>
+      <div class="item" id="calcul-corr">
+        <div class="label">Inverse correction</div>
+        <div class="desc">Corrects a paleomagnetic direction for anisotropy using the <strong>first</strong> tensor in the current selection.</div>
+      </div>
+      <div class="item">
+        <div class="label">Substraction of tensors</div>
+        <div class="desc">Subtracts one tensor from another for exactly two measurements in the current selection. A list variant (several pairs at once) is not yet available.</div>
+      </div>
+    </section>
+
+    <!-- ========================= GRAPHICS ========================= -->
+    <section class="menu" id="graphics">
+      <h2>Graphics <span class="menu-tag">plots</span></h2>
+      <p class="menu-desc">Stereographic projections, shape diagrams, and SVG export.</p>
+
+      <div class="item" id="graphics-stereo">
+        <div class="label">Stereographique <span class="shortcut">Cmd+Ctrl+S</span></div>
+        <div class="desc">Principal axes (k1/k2/k3) of the raw selection and/or already-computed mean tensors, prompted the same way as <strong>Anisotropy parameters</strong> below (data/results/both). Mean-result symbols are drawn twice the size of individual measurements to tell them apart, with their 95% confidence ellipses — the part that exits the lower hemisphere is drawn dashed in the upper hemisphere, folded back onto the same azimuth rather than projected outside the primitive circle.</div>
+      </div>
+      <div class="item">
+        <div class="label">Stereographic sample</div>
+        <div class="desc">Walks the current selection specimen by specimen (grouped by consecutive id): for each one, its measurement list (with the <code>A0</code> comment), its stereogram, then its Flinn/P′–T shape diagram (Return for the next sample).</div>
+      </div>
+      <div class="item">
+        <div class="label">parametres projection</div>
+        <div class="desc">Stereographic vs. equal-area (Lambert) projection, and whether negative inclinations are inverted onto the primitive circle rather than plotted with a distinct open symbol.</div>
+      </div>
+      <div class="item" id="graphics-aniso">
+        <div class="label">Anisotropy parameters <span class="shortcut">Cmd+Ctrl+P</span></div>
+        <div class="desc">Flinn diagram and T–P′ diagram together on one page. Source is prompted the same way as <strong>Stereographique</strong>: raw data (0), already-computed mean results (1), or both (2). Specimen ids are annotated next to points only below 15 measurements, to avoid clutter.</div>
+      </div>
+      <div class="item" id="graphics-shape">
+        <div class="label">Susceptibility / anisotropy degree <span class="badge-new">new</span></div>
+        <div class="desc">One point per raw measurement in the current selection (no data/results/both prompt — a mean tensor has no individual bulk susceptibility to plot). Two stacked panels, both against P′ (Jelinek's corrected anisotropy degree) on Y: bottom panel (<em>Real</em>) plots susceptibility on a normal log scale; top panel (<em>Imaginary</em>) plots <code>|susceptibility|</code> on a log scale with the X axis <strong>reversed</strong> — negative (imaginary) values grow toward the left.</div>
+      </div>
+      <div class="item">
+        <div class="label">Im vs Re susceptibility <span class="badge-new">new</span></div>
+        <div class="desc">One point per specimen in the current selection that has <strong>both</strong> a Real and an Imaginary susceptibility measurement (scalar, orientation-independent — no orientation prompt). X axis is split at a vertical divider: negative (imaginary) K to the left, <code>|K|</code> on a reversed log scale; positive K to the right, on a normal log scale — independent scales either side. Y (Real susceptibility) is log-scaled and shared across both halves.</div>
+      </div>
+      <div class="item" id="graphics-svg">
+        <div class="label">Export SVG…</div>
+        <div class="desc">Exports whichever plot is currently displayed to an SVG file. Works mid-loop, same as in STARpaleomag_Py: nothing stops you from using it while a batch dialog (<strong>Stereographic sample</strong>, for instance) is paused waiting for your next input — the menu stays fully clickable.</div>
+      </div>
+    </section>
+
+    <!-- ========================= .PMAGANI FORMAT ========================= -->
+    <section class="menu" id="pmagani">
+      <h2>.pmagani file format <span class="menu-tag">reference</span></h2>
+      <p class="menu-desc">Two sections in the same file — specimen tensors, then site-mean tensors — each with its own column schema, exactly the way STARpaleomag_Py's own <code>.pmagres</code> separates specimen results from site means. An older <code>.pmagani</code> written before the site-mean section existed has no marker for it at all, and is read entirely as the specimen section, unchanged.</p>
+
+      <h3 class="group" id="pmagani-specimen">Specimen section</h3>
+      <p style="color:var(--ink-soft); max-width:68ch;">Marked by the header line <code>#specimen tensor results</code>. One row per tensor variant — <code>code2</code> distinguishes <code>A0</code>/<code>AA</code> (STARpaleomag_Py, TRM/ARM anisotropy; <code>F0</code> for ARM in older files) from <code>N0</code> (AMS_Py, bulk susceptibility) and the 14 STARpaleomag_Py jackknife variants (<code>A+</code>/<code>A-</code>/<code>A1</code>…<code>B6</code>, read-only diagnostics as far as AMS_Py is concerned). Same column-for-column schema on both applications: <code>specimen, code2, etape, k11, k22, k33, k12, k23, k13, s(SI*1e-5), n_positions, sigma, ftest, ftest12, ftest23, quality, field_Am, export, info</code> — raw (not trace-normalized) tensor components, in the specimen frame. <code>field_Am</code> is the applied field (A/m) recorded by <strong>Archive ASC into .pmagani…</strong> when the report gives it (the MFK2 kappabridge can measure the same specimen at several field strengths); <code>export</code> (<code>Y</code>/<code>N</code>) is set by <strong>Mark selection for MagIC export…</strong>. A file written before either column existed is still read correctly — both default to "not set"/<code>Y</code>.</p>
+
+      <h3 class="group" id="pmagani-mean">Site mean section</h3>
+      <p style="color:var(--ink-soft); max-width:68ch;">Marked by the header line <code>#site mean tensor results</code>, always at the end of the file — a new specimen row is inserted <em>before</em> this marker if it already exists, never appended after it, so the two sections never get interleaved. Deliberately a <em>different</em> schema from the specimen section, not raw tensor components: principal axes (k1≥k2≥k3, Jelinek convention) with dec/inc and 95% confidence half-angles per axis, plus the shape parameters.</p>
+      <div class="table-wrap">
+        <table class="maptable">
+          <thead><tr><th>Column</th><th>Meaning</th></tr></thead>
+          <tbody>
+            <tr><td>site, code2, n</td><td>site name, tensor type, number of specimens actually used in the mean (isotropic tensors excluded)</td></tr>
+            <tr><td>k1, k2, k3</td><td>principal eigenvalues, decreasing</td></tr>
+            <tr><td>dec1, inc1 … dec3, inc3</td><td>declination/inclination of each principal axis</td></tr>
+            <tr><td>alpha1_1, alpha2_1 …</td><td>95% confidence half-angles (major/minor) around each axis, Jelinek (1978)</td></tr>
+            <tr><td>P, T, L, F, Pprim</td><td>shape parameters of the mean tensor</td></tr>
+            <tr><td>tilt_correction</td><td>orientation this mean was computed in, MagIC-style code (<code>-1</code>/<code>0</code>/<code>100</code> = Sample/In situ/Tilt corrected) — a dedicated column; older files that only ever noted this in free-text <code>info</code> are still read (falls back to "unknown")</td></tr>
+            <tr><td>export</td><td><code>Y</code>/<code>N</code> — set by <strong>Mark selection for MagIC export…</strong>, same meaning as the specimen section's own <code>export</code> column</td></tr>
+            <tr><td>info</td><td>free text note</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout">
+        <strong>Written and read by both applications.</strong> AMS_Py can read a site mean STARpaleomag_Py wrote and vice versa — the format was extended once, in the shared schema, rather than each application inventing its own site-mean file.
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    AMS_Py — Python port of the AMS_OSX_AWE software (paleomagnetism laboratory, Géosciences Rennes), sibling application to STARpaleomag_Py.
+  </footer>
+
+</div>
+</body>
+</html>

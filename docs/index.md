@@ -1,6 +1,6 @@
 # Pierrick Roperch
 
-Géophysicien, spécialiste du paléomagnétisme. Ce site rassemble trois thèmes :
+Géophysicien, spécialiste du paléomagnétisme. Ce site rassemble quatre rubriques :
 
 <div class="grid cards" markdown>
 
@@ -9,6 +9,12 @@ Géophysicien, spécialiste du paléomagnétisme. Ce site rassemble trois thème
     ---
 
     Une carrière de recherche à l'ORSTOM, à l'IRD et au CNRS : le champ magnétique terrestre, les Andes, la Birmanie, les propriétés magnétiques des roches.
+
+-   :material-application-brackets-outline: **[Logiciels de paléomagnétisme](logiciels/index.md)**
+
+    ---
+
+    Trois programmes libres en Python pour Windows, Linux et macOS : STARpaleomag_Py (désaimantations, paléointensités, MagIC), StereoUtils_Py (stéréogrammes, pôles, cartes) et AMS_Py (anisotropie de susceptibilité).
 
 -   :material-solar-power-variant: **[Photovoltaïque et nucléaire](energie/index.md)**
 

@@ -38,6 +38,11 @@ nav:
       - Les verres de Pica: paleomagnetisme/verres-pica.md
       - Birmanie et collision Inde-Asie: paleomagnetisme/birmanie.md
       - Publications: paleomagnetisme/publications.md
+  - Logiciels:
+      - logiciels/index.md
+      - STARpaleomag_Py: logiciels/star.md
+      - StereoUtils_Py: logiciels/stereo.md
+      - AMS_Py: logiciels/ams.md
   - Photovoltaïque et nucléaire:
       - energie/index.md
       - Été, hiver – éolien et solaire: energie/ete-hiver.md
