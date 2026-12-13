@@ -33,7 +33,7 @@ Dans le bassin de Chindwin, les sédiments de l'Éocène supérieur au Miocène 
 
 ### Les données
 
-Comme pour mes autres travaux, les données paléomagnétiques de ces études sont disponibles dans la base MagIC (voir la page [« Données disponibles »](https://sites.google.com/view/pierrickroperch/donn%C3%A9es-disponibles)).
+Comme pour mes autres travaux, les données paléomagnétiques de ces études sont disponibles dans la base [MagIC](https://www.earthref.org/MagIC).
 
 ## Références
 

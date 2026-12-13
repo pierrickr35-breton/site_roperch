@@ -2,7 +2,7 @@
 
 This list gathers my papers published in peer-reviewed scientific journals, from the most recent to the oldest. It was compiled from the Crossref and HAL databases and may be incomplete. See also my [Google Scholar](https://scholar.google.fr/citations?user=bbol5PEAAAAJ&hl=en) profile, my publications in the French open archive [HAL](https://hal.science/search/index/?q=Pierrick+Roperch&rows=30&sort=publicationDate_tdate+desc), which also lists conference presentations, and my [ORCID](https://orcid.org/0000-0002-1145-6658) identifier.
 
-Most of the paleomagnetic data associated with these publications are available in the MagIC database (see the ["Available data"](https://sites.google.com/view/pierrickroperch/donn%C3%A9es-disponibles) page, in French).
+Most of the paleomagnetic data associated with these publications are available in the [MagIC](https://www.earthref.org/MagIC) database.
 
 ## Papers (71)
 
