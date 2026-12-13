@@ -64,6 +64,7 @@ plugins:
             "Logiciels": "Software"
             "Photovoltaïque et nucléaire": "Solar power and nuclear"
             "Climat": "Climate"
+            "Données (MagIC)": "Data (MagIC)"
             "Le chocolat est-il magnétique ?": "Is chocolate magnetic?"
 nav:
   - Accueil: index.md
@@ -73,6 +74,7 @@ nav:
       - Les verres de Pica: paleomagnetisme/verres-pica.md
       - Birmanie et collision Inde-Asie: paleomagnetisme/birmanie.md
       - Publications: paleomagnetisme/publications.md
+      - Données (MagIC): paleomagnetisme/donnees.md
       - Le chocolat est-il magnétique ?: paleomagnetisme/chocolat.md
   - Logiciels:
       - logiciels/index.md

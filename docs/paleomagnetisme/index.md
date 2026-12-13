@@ -18,7 +18,7 @@ En 2016, [Guillaume Dupont-Nivet](https://www.paleoenvironment.eu/) m'a invité 
 
 ## Les données avant les interprétations
 
-J'ai toujours pensé qu'en science, les données comptent plus que les interprétations. N'est pas Einstein qui veut. En paléomagnétisme, les données sont souvent complexes, et pourtant seules les interprétations sont publiées. Je défends donc la publication des données brutes dans des bases ouvertes, pour permettre de nouvelles interprétations à l'avenir. Mes données publiées sont dans la base [MagIC](https://www.earthref.org/MagIC).
+J'ai toujours pensé qu'en science, les données comptent plus que les interprétations. N'est pas Einstein qui veut. En paléomagnétisme, les données sont souvent complexes, et pourtant seules les interprétations sont publiées. Je défends donc la publication des données brutes dans des bases ouvertes, pour permettre de nouvelles interprétations à l'avenir. Mes données publiées sont dans la base [MagIC](https://www.earthref.org/MagIC) : voir la [liste des jeux de données](donnees.md).
 
 ## Thèmes de recherche
 

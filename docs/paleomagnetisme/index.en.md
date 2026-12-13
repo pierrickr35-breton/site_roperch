@@ -18,7 +18,7 @@ In 2016, [Guillaume Dupont-Nivet](https://www.paleoenvironment.eu/) invited me t
 
 ## Data before interpretations
 
-I have always thought that in science, data matter more than interpretations. Not everyone is Einstein. In paleomagnetism, data are often complex, and yet only the interpretations get published. I therefore advocate publishing raw data in open databases, so that new interpretations remain possible in the future. My published data are in the [MagIC](https://www.earthref.org/MagIC) database.
+I have always thought that in science, data matter more than interpretations. Not everyone is Einstein. In paleomagnetism, data are often complex, and yet only the interpretations get published. I therefore advocate publishing raw data in open databases, so that new interpretations remain possible in the future. My published data are in the [MagIC](https://www.earthref.org/MagIC) database: see the [list of datasets](donnees.md).
 
 ## Research topics
 

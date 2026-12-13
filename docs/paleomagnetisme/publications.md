@@ -2,7 +2,7 @@
 
 Cette liste regroupe mes articles publiés dans des revues scientifiques avec comité de lecture, du plus récent au plus ancien. Elle a été établie à partir des bases Crossref et HAL et peut être incomplète. Voir aussi mon profil [Google Scholar](https://scholar.google.fr/citations?user=bbol5PEAAAAJ&hl=fr), mes publications dans la base française [HAL](https://hal.science/search/index/?q=Pierrick+Roperch&rows=30&sort=publicationDate_tdate+desc), qui recense aussi les communications à des congrès, et mon identifiant [ORCID](https://orcid.org/0000-0002-1145-6658).
 
-Les données paléomagnétiques associées à ces publications sont, pour une grande partie, disponibles dans la base [MagIC](https://www.earthref.org/MagIC).
+Les données paléomagnétiques associées à ces publications sont, pour une grande partie, disponibles dans la base [MagIC](https://www.earthref.org/MagIC) (voir la page [Données](donnees.md)).
 
 ## Articles (71)
 
