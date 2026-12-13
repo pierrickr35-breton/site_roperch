@@ -2,6 +2,9 @@
 
 Ce que disent les mesures des stations météorologiques, en France et ailleurs : l'évolution des températures et des précipitations sur plusieurs décennies, et quelques analyses d'épisodes marquants.
 
+!!! info "Avertissement"
+    Je suis paléomagnéticien, pas climatologue : ces pages sont une exploration personnelle des données publiques des stations. [En savoir plus](a-propos.md).
+
 <div class="grid cards" markdown>
 
 -   :material-thermometer-high: **[L'été 2026 dans l'Ouest de la France](ete-2026.md)**

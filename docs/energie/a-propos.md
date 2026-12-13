@@ -1,4 +1,4 @@
-# à propos
+# À propos
 
 Je suis chercheur en sciences de la Terre, à la retraite depuis le début de l'année 2024, et je ne suis pas un spécialiste de l'énergie.
 
@@ -8,4 +8,4 @@ Le changement climatique est indéniable et l’augmentation des températures e
 
 Si le risque d'accident nucléaire en temps normal est effectivement très faible, il existe néanmoins un risque lié au terrorisme ou à une défaillance majeure en temps de guerre, comme l'a montré l'occupation de la centrale de Zaporijia en Ukraine.  Le développement des drones constitue à cet égard une préoccupation sérieuse. Il est regrettable de constater que les associations ou mouvements politiques, qui tiennent un discours anxiogène sur l'énergie nucléaire, ne sont pas en première ligne des mouvements pacifistes.
 
-[Pierrick Roperch](https://sites.google.com/view/pierrickroperch)
+[Pierrick Roperch](../paleomagnetisme/index.md)
