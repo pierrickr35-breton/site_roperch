@@ -62,4 +62,4 @@ See also the list of [publications](publications.md).
 * [Paleomagnetism software](../logiciels/index.md): STARpaleomag_Py, StereoUtils_Py and AMS_Py
 * [Climate as seen from weather stations](../climat/index.md) (in French): temperature and rainfall records, in France and elsewhere
 * [Solar power and nuclear](../energie/index.md) (in French): the French electricity system seen through production data
-* Just for fun: [chocolate is magnetic](https://sites.google.com/view/pierrickroperch/amusant/le-chocolat-est-magn%C3%A9tique) (in French)
+* Just for fun: [is chocolate magnetic?](chocolat.md)

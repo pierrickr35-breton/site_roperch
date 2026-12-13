@@ -196,7 +196,7 @@ Les données paléomagnétiques associées à ces publications sont, pour une gr
 
 ## Autres publications
 
-* **Roperch P.** (2019). The magnetic properties of some foods. *Latinmag Letters*, 9, 1-4. (voir la page [« Le chocolat est magnétique »](https://sites.google.com/view/pierrickroperch/amusant/le-chocolat-est-magn%C3%A9tique))
+* **Roperch P.** (2019). The magnetic properties of some foods. *Latinmag Letters*, 9, 1-4. (voir la page [« Le chocolat est-il magnétique ? »](chocolat.md))
 * Espinoza M., Poblete F., Arriagada C., **Roperch P.** (2011). Resultados preliminares de un estudio de anisotropía de susceptibilidad magnética, Tierra del Fuego, Chile. *Latinmag Letters*.
 * **Roperch P.**, Fornari M., Hérail G. (1992). Estudio paleomagnético del Altiplano boliviano. *Boletín de la Sociedad Geológica Boliviana*, 137-139.
 

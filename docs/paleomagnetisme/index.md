@@ -62,4 +62,4 @@ Voir aussi la liste des [publications](publications.md).
 * [Le climat vu des stations météo](../climat/index.md) : températures et précipitations des stations, en France et ailleurs
 * [Photovoltaïque et nucléaire](../energie/index.md) : le système électrique français à partir des données de production
 * [Logiciels de paléomagnétisme](../logiciels/index.md) : STARpaleomag_Py, StereoUtils_Py et AMS_Py
-* Pour sourire : [le chocolat est magnétique](https://sites.google.com/view/pierrickroperch/amusant/le-chocolat-est-magn%C3%A9tique)
+* Pour sourire : [le chocolat est-il magnétique ?](chocolat.md)
