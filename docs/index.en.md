@@ -22,7 +22,7 @@ Geophysicist, specialist in paleomagnetism. This site has four sections:
 
     The French electricity system seen through production data: summer overproduction, nuclear load-following, comparison with Germany.
 
--   :material-weather-partly-cloudy: **[Climate](climat/index.md)** (in French)
+-   :material-weather-partly-cloudy: **[Climate](climat/index.md)**
 
     ---
 

@@ -3,7 +3,8 @@
 
 Source : Figures/Images_Climat/<code>_temp et <code>_pluie (sorties des scripts
 climat). Pour chaque région (département, pays) : une page avec, par station,
-la figure de température, la figure max/min, la figure de pluie et les PDF.
+la figure de température, la figure max/min, la figure de pluie et les PDF,
+en français (page.md) et en anglais (page.en.md).
 
 Les figures sont réduites (1200 px) dans docs/climat/stations/img ; seules les
 figures nouvelles ou modifiées sont recalculées. Le dossier docs/climat/stations
@@ -37,6 +38,15 @@ REGIONS = {
     "974": "La Réunion", "975": "Saint-Pierre-et-Miquelon", "987": "Polynésie française",
     "Chili": "Chili", "Espagne": "Espagne", "Irlande": "Irlande", "Islande": "Islande",
     "Perou": "Pérou", "Sahara": "Sahara",
+}
+# noms anglais (les autres régions gardent leur nom français)
+REGIONS_EN = {
+    "974": "Réunion", "987": "French Polynesia", "Chili": "Chile", "Espagne": "Spain",
+    "Irlande": "Ireland", "Islande": "Iceland", "Perou": "Peru",
+}
+LEGENDES_EN = {
+    "temp": "Temperature", "tmaxmin": "Maximum and minimum temperature", "pluie": "Rainfall",
+    "pdf_temp": "Temperature summary (PDF)", "pdf_pluie": "Rainfall summary (PDF)",
 }
 TYPES = [  # (suffixe, clé, légende)
     ("_plot_temp-1.jpg", "temp", "Températures"),
@@ -98,13 +108,16 @@ def main():
         par_region.setdefault(region, []).append((station, d))
 
     for region, liste in par_region.items():
-        lignes = [f"# {REGIONS[region]}", ""]
-        lignes.append(f"{len(liste)} station{'s' if len(liste) > 1 else ''}. "
-                      "Cliquer sur une figure pour l'agrandir.")
-        lignes.append("")
+        n = len(liste)
+        lignes = [f"# {REGIONS[region]}", "",
+                  f"{n} station{'s' if n > 1 else ''}. Cliquer sur une figure pour l'agrandir.", ""]
+        en = [f"# {REGIONS_EN.get(region, REGIONS[region])}", "",
+              f"{n} station{'s' if n > 1 else ''}. Click on a figure to enlarge it.", ""]
         for station, d in liste:
             lignes += [f"## {nom_station(station)}", ""]
+            en += [f"## {nom_station(station)}", ""]
             liens = []
+            liens_en = []
             for suf, cle, legende in TYPES:
                 if cle not in d:
                     continue
@@ -113,15 +126,20 @@ def main():
                 if nom.endswith(".jpg"):
                     reduit(d[cle], os.path.join(IMG, nom))
                     lignes += [f"![{legende} – {nom_station(station)}](img/{nom})", ""]
+                    en += [f"![{LEGENDES_EN[cle]} – {nom_station(station)}](img/{nom})", ""]
                 else:
                     dst = os.path.join(PDF, nom)
                     if not os.path.exists(dst) or os.path.getmtime(dst) < os.path.getmtime(d[cle]):
                         shutil.copy2(d[cle], dst)
                     liens.append(f"[{legende}](pdf/{nom})")
+                    liens_en.append(f"[{LEGENDES_EN[cle]}](pdf/{nom})")
             if liens:
                 lignes += [" · ".join(liens), ""]
+                en += [" · ".join(liens_en), ""]
         with open(os.path.join(OUT, f"{slug(REGIONS[region])}.md"), "w") as fh:
             fh.write("\n".join(lignes))
+        with open(os.path.join(OUT, f"{slug(REGIONS[region])}.en.md"), "w") as fh:
+            fh.write("\n".join(en))
 
     # nettoyage des figures et PDF qui n'existent plus à la source
     for dossier in (IMG, PDF):
@@ -129,7 +147,8 @@ def main():
             if f not in gardes:
                 os.remove(os.path.join(dossier, f))
     for f in os.listdir(OUT):
-        if f.endswith(".md") and f not in {f"{slug(REGIONS[r])}.md" for r in par_region} | {"index.md"}:
+        pages = {f"{slug(REGIONS[r])}{x}.md" for r in par_region for x in ("", ".en")}
+        if f.endswith(".md") and f not in pages | {"index.md", "index.en.md"}:
             os.remove(os.path.join(OUT, f))
 
     # page d'index des stations
@@ -148,6 +167,20 @@ def main():
                 idx.append(f"* [{lab}]({slug(REGIONS[r])}.md) ({n} station{'s' if n > 1 else ''})")
             idx.append("")
     with open(os.path.join(OUT, "index.md"), "w") as fh:
+        fh.write("\n".join(idx))
+    idx = ["# The stations", "",
+           "For each station: temperature, maximum and minimum temperature, and rainfall "
+           "over time, with a PDF summary. Météo-France data for France.", ""]
+    for titre, groupe in (("Metropolitan France", fr), ("Overseas", om), ("Other countries", et)):
+        if groupe:
+            idx += [f"## {titre}", ""]
+            for r in groupe:
+                n = len(par_region[r])
+                nom = REGIONS_EN.get(r, REGIONS[r])
+                lab = f"{r} – {nom}" if r[0].isdigit() else nom
+                idx.append(f"* [{lab}]({slug(REGIONS[r])}.md) ({n} station{'s' if n > 1 else ''})")
+            idx.append("")
+    with open(os.path.join(OUT, "index.en.md"), "w") as fh:
         fh.write("\n".join(idx))
 
     # menu Climat dans mkdocs.yml
