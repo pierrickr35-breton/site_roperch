@@ -1,5 +1,8 @@
 # Photovoltaïque et nucléaire : de quoi parle ce site ?
 
+!!! info "Avertissement"
+    Je suis chercheur en sciences de la Terre, pas spécialiste de l'énergie. L'objectif de ces pages est de présenter les données publiques de production et de consommation d'électricité le plus clairement possible, afin d'aider chaque citoyen à prendre conscience des enjeux et des choix politiques qui en découlent. [En savoir plus](a-propos.md).
+
 Nous sommes régulièrement démarchés pour installer des panneaux photovoltaïques, et les réunions d'information sur l'autoconsommation font salle comble. Cet engouement s'accompagne rarement d'une vision d'ensemble du système électrique. Or la production et la consommation d'électricité doivent être équilibrées à chaque instant, ce qui devient plus difficile avec le développement des énergies intermittentes.
 
 La politique énergétique se décide à l'échelle nationale, mais les collectivités, les associations et les particuliers privilégient souvent des initiatives locales. Comment articuler ces choix individuels avec le fonctionnement du réseau national ?
