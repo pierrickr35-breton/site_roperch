@@ -19,6 +19,8 @@ theme:
     - scheme: slate
       primary: indigo
       toggle: {icon: material/brightness-4, name: Mode clair}
+extra_javascript:
+  - javascripts/langue.js
 markdown_extensions:
   - tables
   - attr_list
@@ -31,6 +33,37 @@ markdown_extensions:
 plugins:
   - glightbox
   - search: {lang: fr}
+  - i18n:
+      docs_structure: suffix
+      fallback_to_default: true
+      reconfigure_material: true
+      reconfigure_search: true
+      languages:
+        - locale: fr
+          default: true
+          name: Français
+          build: true
+        - locale: en
+          name: English
+          build: true
+          site_description: Paleomagnetism, energy and climate
+          theme:
+            palette:
+              - scheme: default
+                primary: indigo
+                toggle: {icon: material/brightness-7, name: Dark mode}
+              - scheme: slate
+                primary: indigo
+                toggle: {icon: material/brightness-4, name: Light mode}
+          nav_translations:
+            "Accueil": "Home"
+            "Paléomagnétisme": "Paleomagnetism"
+            "L'excursion du Laschamp": "The Laschamp excursion"
+            "Les verres de Pica": "The Pica glasses"
+            "Birmanie et collision Inde-Asie": "Myanmar and the India–Asia collision"
+            "Logiciels": "Software"
+            "Photovoltaïque et nucléaire": "Solar power and nuclear"
+            "Climat": "Climate"
 nav:
   - Accueil: index.md
   - Paléomagnétisme:

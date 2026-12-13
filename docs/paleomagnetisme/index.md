@@ -1,6 +1,6 @@
 # Pierrick Roperch
 
-**Activité professionnelle :** paléomagnétisme · **À titre personnel :** [climat](https://sites.google.com/view/climat-vu-des-stations-meteo) et [énergie](../energie/index.md)
+**Activité professionnelle :** paléomagnétisme · **À titre personnel :** [climat](../climat/index.md) et [énergie](../energie/index.md)
 
 Ce site présente les résultats scientifiques d'une carrière dans la recherche publique française, d'abord à l'[ORSTOM](https://fr.wikipedia.org/wiki/Institut_de_recherche_pour_le_d%C3%A9veloppement), devenu l'[IRD](https://www.ird.fr/), puis au [CNRS](https://www.cnrs.fr/fr).
 
@@ -59,6 +59,7 @@ Voir aussi la liste des [publications](publications.md).
 
 ## En dehors du paléomagnétisme
 
-* [Le climat vu des stations météo](https://sites.google.com/view/climat-vu-des-stations-meteo) : météo et climat en Bretagne
+* [Le climat vu des stations météo](../climat/index.md) : températures et précipitations des stations, en France et ailleurs
 * [Photovoltaïque et nucléaire](../energie/index.md) : le système électrique français à partir des données de production
+* [Logiciels de paléomagnétisme](../logiciels/index.md) : STARpaleomag_Py, StereoUtils_Py et AMS_Py
 * Pour sourire : [le chocolat est magnétique](https://sites.google.com/view/pierrickroperch/amusant/le-chocolat-est-magn%C3%A9tique)
