@@ -45,9 +45,35 @@ nav:
       - AMS_Py: logiciels/ams.md
   - Photovoltaïque et nucléaire:
       - energie/index.md
-      - Été, hiver – éolien et solaire: energie/ete-hiver.md
-      - Coût pour EDF: energie/cout-edf.md
-      - Fin du nucléaire en Allemagne: energie/fin-nucleaire-allemagne.md
       - Questions et choix politiques: energie/questions-politiques.md
+      - Électricité en France:
+          - energie/electricite/index.md
+          - Surproduction en été: energie/electricite/surproduction.md
+          - Modulation du nucléaire: energie/electricite/modulation-nucleaire.md
+          - Coût pour EDF: energie/electricite/cout-edf.md
+          - Simulation juin 2030: energie/electricite/simulation-juin-2030.md
+          - Été 2025 – hiver 2025-26: energie/electricite/ete-hiver.md
+          - Renouvelables en France:
+              - energie/electricite/renouvelables.md
+              - Le photovoltaïque: energie/electricite/installations-solaires.md
+              - L'éolien: energie/electricite/eolien.md
+          - Transport: energie/electricite/transport.md
+          - Chauffage: energie/electricite/chauffage.md
+      - France – Allemagne:
+          - energie/france-allemagne/index.md
+          - Comparaison France – Allemagne: energie/france-allemagne/comparaison.md
+          - Fin du nucléaire en Allemagne: energie/france-allemagne/fin-nucleaire.md
+      - Stockage:
+          - energie/stockage/index.md
+          - Hydrogène: energie/stockage/hydrogene.md
+          - Batteries: energie/stockage/batteries.md
+      - Divers:
+          - energie/divers/index.md
+          - Europe de l'Ouest: energie/divers/europe-de-louest.md
+          - Blackout en Espagne: energie/divers/blackout-espagne.md
+          - Été – hiver photovoltaïque: energie/divers/ete-hiver-photovoltaique.md
+          - Exemples de rayonnement: energie/divers/exemples-rayonnement.md
+          - Autoconsommation: energie/divers/autoconsommation.md
+      - À propos: energie/a-propos.md
   - Climat:
       - climat/index.md

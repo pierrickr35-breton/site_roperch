@@ -2,11 +2,11 @@
 
 En vingt ans, de 2003 à l'arrêt des trois derniers réacteurs le 15 avril 2023, l'Allemagne a renoncé à environ 160 TWh de production nucléaire par an. Dans le même temps, l'éolien et le solaire sont passés d'environ 20 TWh à 208 TWh en 2024, et 219 TWh en 2025. Une fois la perte du nucléaire déduite, l'électricité bas carbone n'a donc augmenté que d'environ 30 TWh entre 2003 et 2024, malgré des investissements considérables. La biomasse, passée d'environ 10 TWh à 41 TWh, ajoute une trentaine de TWh, mais elle est brûlée en continu avec un faible rendement (voir la page « Comparaison France – Allemagne »).
 
-![Allemagne : nucléaire et éolien + solaire 2003-2025](img/DE_nucleaire_eolien_solaire_2003_2025.png)
+![Allemagne : nucléaire et éolien + solaire 2003-2025](../img/DE_nucleaire_eolien_solaire_2003_2025.png)
 
 *Production annuelle d'électricité de 2003 à 2025 : nucléaire (rouge) et éolien + solaire (vert). Les trois derniers réacteurs allemands ont été arrêtés le 15 avril 2023. Zone grisée : 2025, ajoutée à partir de la variation 2024-2025 publiée par Energy-Charts.*
 
-![Allemagne : fossile, production, nucléaire + éolien + solaire 2003-2025](img/DE_fossile_production_2003_2025.png)
+![Allemagne : fossile, production, nucléaire + éolien + solaire 2003-2025](../img/DE_fossile_production_2003_2025.png)
 
 La production d'origine fossile (courbe grise) a nettement baissé depuis 2018, avec une remontée en 2021-2022. Mais cette baisse ne vient pas d'un remplacement par l'éolien et le solaire : comme le montre la figure précédente, ceux-ci ont surtout comblé le vide laissé par le nucléaire. La somme nucléaire + éolien + solaire (courbe violette) n'a que très peu augmenté en vingt ans, d'environ 175 TWh à un peu plus de 200 TWh.
 
