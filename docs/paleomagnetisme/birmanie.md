@@ -1,0 +1,44 @@
+# La Birmanie et la collision entre l'Inde et l'Asie
+
+### Le contexte
+
+La Birmanie (Myanmar) se trouve à l'extrémité orientale de la chaîne himalayenne, là où la plaque indienne s'enfonce sous l'Asie. Le bloc birman (« Burma Terrane »), qui forme l'ouest du pays, est une pièce clé pour comprendre la collision entre l'Inde et l'Asie : selon sa position passée, les reconstructions de cette collision, de la fermeture de l'océan Téthys et de l'histoire des faunes et des climats de la région changent profondément.
+
+Jusqu'en 2016, aucune étude paléomagnétique n'avait été réalisée en Birmanie. Guillaume Dupont-Nivet m'a alors invité à participer à son projet ERC sur l'Asie, en me confiant en grande partie le paléomagnétisme de la Birmanie. J'ai dirigé sur ce sujet la thèse de Jan Westerweel, en collaboration avec Alexis Licht et nos collègues de l'université de Yangon et d'autres universités birmanes. Trouver des roches ayant conservé une aimantation primaire fiable a été difficile : beaucoup de formations sont réaimantées ou altérées par le climat tropical.
+
+### Un arc volcanique près de l'équateur au Crétacé
+
+Les roches volcaniques et intrusives de l'arc de Wuntho, âgées d'environ 95 millions d'années, ont livré une première surprise : au Crétacé supérieur, le bloc birman se trouvait près de l'équateur, environ 2 000 km plus au sud qu'aujourd'hui. Il ne faisait donc pas partie de la marge asiatique, mais d'un arc volcanique insulaire situé au milieu de la Téthys, l'arc « trans-téthysien ». Il a ensuite été entraîné vers le nord avec l'Inde ([Westerweel et al., 2019, *Nature Geoscience*](https://doi.org/10.1038/s41561-019-0443-2)).
+
+### Une dérive vers le nord avec l'Inde
+
+Une synthèse publiée en 2025 rassemble l'ensemble de nos résultats paléomagnétiques, avec de nouvelles données du Paléocène à l'Éocène moyen, et les replace dans le cadre de la collision entre l'Inde et l'Asie ([Westerweel et al., 2025](https://doi.org/10.1144/sp549-2024-18)). Elle montre que le bloc birman est resté à des latitudes équatoriales au Paléocène et au début de l'Éocène, loin de la marge sud de l'Asie. Les roches de l'Éocène moyen et supérieur indiquent aussi que le bloc est orienté nord-sud depuis au moins 45 millions d'années : il n'appartenait pas à la marge du Sundaland, orientée nord-ouest–sud-est, avant sa collision avec l'Inde
+
+Ces données soutiennent les modèles de collision faisant intervenir une zone de subduction trans-téthysienne au Crétacé supérieur et au Paléocène. Cet arc aurait incorporé l'arc volcanique birman et des fragments continentaux de l'Argoland, avant de dériver vers le nord avec l'Inde. Ce modèle, qui affine notre proposition de 2019, implique une subduction oblique de l'Inde sous la Birmanie moins importante qu'on ne le pensait, et il est compatible avec une collision entre l'Inde et l'Asie vers 50 millions d'années.
+
+### Les bassins sédimentaires enregistrent la collision
+
+Les épais bassins sédimentaires du centre de la Birmanie gardent la trace de cette histoire. L'étude du bassin d'avant-arc au Paléogène (stratigraphie, datations, provenance des sédiments) apporte des contraintes sur la convergence entre l'Inde et l'Asie ([Licht et al., 2018](https://doi.org/10.1130/B35002.1)).
+
+Dans le bassin de Chindwin, les sédiments de l'Éocène supérieur au Miocène inférieur montrent deux discordances ([Westerweel et al., 2020](https://doi.org/10.1029/2020TC006413)) :
+
+* la première, entre l'Éocène supérieur et l'Oligocène moyen, suit une subsidence rapide (environ 0,6 m par millier d'années, mesurée par magnétostratigraphie). Elle marque probablement le début de la collision de l'Inde et de l'extrémité nord du bloc birman avec la marge asiatique ;
+* la seconde, à la fin de l'Oligocène et au début du Miocène, s'accompagne d'un changement brutal des propriétés magnétiques, de la minéralogie et de la provenance des sédiments. Elle correspond à une phase de déformation majeure : l'indentation du bloc birman dans la zone de collision de l'Himalaya oriental, qui a formé la syntaxe est-himalayenne actuelle.
+
+### Les conséquences pour l'environnement et la vie
+
+**L'ambre de Birmanie.** L'ambre du Crétacé de Birmanie, vieux d'environ 100 millions d'années, est célèbre pour les insectes, plantes et même petits vertébrés qu'il contient. Nos résultats montrent que cette forêt se trouvait sur une île de l'arc trans-téthysien, près de l'équateur et isolée des continents. Cette position doit être prise en compte pour comprendre l'origine et l'évolution de ces faunes, en partie endémiques.
+
+**Climat et paléogéographie.** La position de la Birmanie et la surrection progressive de l'Himalaya oriental ont modifié la géographie de la région, et donc la circulation atmosphérique et la mousson asiatique. Nos reconstructions alimentent les cartes paléogéographiques globales utilisées pour étudier l'évolution du climat et de la biodiversité au Cénozoïque ([Poblete et al., 2021](https://doi.org/10.1016/j.earscirev.2021.103508)).
+
+### Les données
+
+Comme pour mes autres travaux, les données paléomagnétiques de ces études sont disponibles dans la base MagIC (voir la page [« Données disponibles »](https://sites.google.com/view/pierrickroperch/donn%C3%A9es-disponibles)).
+
+## Références
+
+* Licht A., Dupont-Nivet G., Win Z., Swe H.H., Kaythi M., **Roperch P.**, et al. (2018). Paleogene evolution of the Burmese forearc basin and implications for the history of India-Asia convergence. *GSA Bulletin*, 131, 730-748. [doi:10.1130/B35002.1](https://doi.org/10.1130/B35002.1)
+* Poblete F., Dupont-Nivet G., Licht A., …, **Roperch P.**, et al. (2021). Towards interactive global paleogeographic maps, new reconstructions at 60, 40 and 20 Ma. *Earth-Science Reviews*, 214, 103508. [doi:10.1016/j.earscirev.2021.103508](https://doi.org/10.1016/j.earscirev.2021.103508)
+* Westerweel J., **Roperch P.**, Licht A., Dupont-Nivet G., Win Z., Poblete F., et al. (2019). Burma Terrane part of the Trans-Tethyan arc during collision with India according to palaeomagnetic data. *Nature Geoscience*, 12, 863-868. [doi:10.1038/s41561-019-0443-2](https://doi.org/10.1038/s41561-019-0443-2)
+* Westerweel J., Licht A., Cogné N., **Roperch P.**, Dupont-Nivet G., et al. (2020). Burma Terrane collision and northward indentation in the Eastern Himalayas recorded in the Eocene-Miocene Chindwin Basin (Myanmar). *Tectonics*, 39, e2020TC006413. [doi:10.1029/2020TC006413](https://doi.org/10.1029/2020TC006413)
+* Westerweel J., **Roperch P.**, Win Z., Dupont-Nivet G. (2025). Northward drift of the Burma Terrane with India during the Cenozoic and implications for the India–Asia collision. *Geological Society, London, Special Publications*, 549, 11-54 (synthèse ; publié en ligne en 2024). [doi:10.1144/sp549-2024-18](https://doi.org/10.1144/sp549-2024-18)
