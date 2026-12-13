@@ -29,6 +29,7 @@ markdown_extensions:
       emoji_index: !!python/name:material.extensions.emoji.twemoji
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
 plugins:
+  - glightbox
   - search: {lang: fr}
 nav:
   - Accueil: index.md
@@ -77,3 +78,45 @@ nav:
       - À propos: energie/a-propos.md
   - Climat:
       - climat/index.md
+      - L'été 2026 et 1976: climat/ete-2026.md
+      - Variabilité et extrêmes: climat/variabilite-extremes.md
+      - El Niño 2026: climat/el-nino-2026.md
+      - Les stations:
+          # climat-auto début
+          - climat/stations/index.md
+          - "06 Alpes-Maritimes": climat/stations/alpes-maritimes.md
+          - "13 Bouches-du-Rhône": climat/stations/bouches-du-rhone.md
+          - "14 Calvados": climat/stations/calvados.md
+          - "15 Cantal": climat/stations/cantal.md
+          - "16 Charente": climat/stations/charente.md
+          - "17 Charente-Maritime": climat/stations/charente-maritime.md
+          - "22 Côtes-d'Armor": climat/stations/cotes-d-armor.md
+          - "29 Finistère": climat/stations/finistere.md
+          - "30 Gard": climat/stations/gard.md
+          - "31 Haute-Garonne": climat/stations/haute-garonne.md
+          - "33 Gironde": climat/stations/gironde.md
+          - "34 Hérault": climat/stations/herault.md
+          - "35 Ille-et-Vilaine": climat/stations/ille-et-vilaine.md
+          - "44 Loire-Atlantique": climat/stations/loire-atlantique.md
+          - "49 Maine-et-Loire": climat/stations/maine-et-loire.md
+          - "50 Manche": climat/stations/manche.md
+          - "53 Mayenne": climat/stations/mayenne.md
+          - "56 Morbihan": climat/stations/morbihan.md
+          - "61 Orne": climat/stations/orne.md
+          - "68 Haut-Rhin": climat/stations/haut-rhin.md
+          - "72 Sarthe": climat/stations/sarthe.md
+          - "76 Seine-Maritime": climat/stations/seine-maritime.md
+          - "79 Deux-Sèvres": climat/stations/deux-sevres.md
+          - "83 Var": climat/stations/var.md
+          - "85 Vendée": climat/stations/vendee.md
+          - "86 Vienne": climat/stations/vienne.md
+          - "974 La Réunion": climat/stations/la-reunion.md
+          - "975 Saint-Pierre-et-Miquelon": climat/stations/saint-pierre-et-miquelon.md
+          - "987 Polynésie française": climat/stations/polynesie-francaise.md
+          - "Chili": climat/stations/chili.md
+          - "Espagne": climat/stations/espagne.md
+          - "Irlande": climat/stations/irlande.md
+          - "Islande": climat/stations/islande.md
+          - "Pérou": climat/stations/perou.md
+          - "Sahara": climat/stations/sahara.md
+          # climat-auto fin

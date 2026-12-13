@@ -26,6 +26,6 @@ Géophysicien, spécialiste du paléomagnétisme. Ce site rassemble quatre rubri
 
     ---
 
-    Le climat vu des stations météo : ce que disent les mesures en Bretagne.
+    Le climat vu des stations météo : températures et précipitations sur plusieurs décennies, en France et ailleurs, et analyses d'épisodes marquants (été 2026, El Niño).
 
 </div>
