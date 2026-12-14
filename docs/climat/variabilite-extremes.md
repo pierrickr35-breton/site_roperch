@@ -45,6 +45,18 @@ Pour chaque station et chaque année, on prend la moyenne des Tmax sur les 91 jo
 - En Méditerranée, 1976 est un été normal. 2003 et 2026 y sont les deux étés les plus marqués.
 - Avec une droite au lieu du polynôme, les valeurs changent de 0,2 °C au plus, sauf 2026 en Méditerranée (+2,7 au lieu de +2,2 °C) : le polynôme monte plus vite en fin de période et absorbe une partie de l'été 2026.
 
+**Les températures elles-mêmes.** Avant de regarder les anomalies, voici les valeurs mesurées : la moyenne des Tmax, puis des Tmin, sur les 91 jours consécutifs les plus chauds de chaque été. Le contraste entre l'Ouest, rafraîchi par la mer, et la Méditerranée domine ; en 2026, l'intérieur de l'Ouest atteint des valeurs proches de celles de la Méditerranée d'un été ordinaire.
+
+![Tmax moyenne sur les 91 jours consécutifs les plus chauds, 1976, 2003, 2021 et 2026](img/temperature_Tmax_91j_jet_1976_2003_2021_2026.png)
+
+![Même chose pour les Tmin](img/temperature_Tmin_91j_jet_1976_2003_2021_2026.png)
+
+**La tendance de chaque station.** Les courbes ci-dessous sont les polynômes de degré 2 ajustés sur les étés 1970-2025 de chaque station, ceux qui servent à retirer la tendance dans les cartes d'anomalies. Elles montrent le changement depuis 1970 ; la courbe noire est la médiane de la région. Le réchauffement des Tmax est environ deux fois plus fort en Méditerranée (+4,0 °C en médiane) qu'en Bretagne, Normandie et Pays de la Loire (+2,1 °C). Quelques courbes s'écartent nettement des autres, sans doute à cause d'un changement d'emplacement ou d'instrument de la station.
+
+![Changement depuis 1970 des Tmax et des Tmin sur les 91 jours les plus chauds, tendance de chaque station (polynôme de degré 2, 1970-2025)](img/tendance_stations_Tmax_Tmin_91j.png)
+
+**Les anomalies, une fois la tendance retirée :**
+
 ![Anomalie des Tmax sur les 91 jours les plus chauds, une fois retirée la tendance (polynôme de degré 2) de chaque station](img/anomalie_res2_Tmax_91j_jet_1976_2003_2021_2026.png)
 
 ![Même chose pour les Tmin](img/anomalie_res2_Tmin_91j_jet_1976_2003_2021_2026.png)

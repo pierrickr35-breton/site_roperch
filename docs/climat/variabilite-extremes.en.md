@@ -45,6 +45,18 @@ For each station and each year, we take the mean Tmax over the 91 hottest consec
 - In the Mediterranean, 1976 was a normal summer. 2003 and 2026 are the two most marked summers there.
 - With a straight line instead of the polynomial, values change by at most 0.2 °C, except 2026 in the Mediterranean (+2.7 instead of +2.2 °C): the polynomial rises faster at the end of the period and absorbs part of the 2026 summer.
 
+**The temperatures themselves.** Before looking at anomalies, here are the measured values: the mean Tmax, then Tmin, over the 91 hottest consecutive days of each summer. The contrast between the West, cooled by the sea, and the Mediterranean dominates; in 2026, inland western France reaches values close to those of the Mediterranean in an ordinary summer.
+
+![Mean Tmax over the 91 hottest consecutive days, 1976, 2003, 2021 and 2026](img/temperature_Tmax_91j_jet_1976_2003_2021_2026.png)
+
+![Same for Tmin](img/temperature_Tmin_91j_jet_1976_2003_2021_2026.png)
+
+**Each station's trend.** The curves below are the degree-2 polynomials fitted to each station's 1970-2025 summers, the ones used to remove the trend in the anomaly maps. They show the change since 1970; the black curve is the regional median. Tmax warming is about twice as strong in the Mediterranean (+4.0 °C median) as in Brittany, Normandy and Pays de la Loire (+2.1 °C). A few curves depart clearly from the others, probably because of a change in the station's location or instruments.
+
+![Change since 1970 of Tmax and Tmin over the 91 hottest days, trend of each station (degree-2 polynomial, 1970-2025)](img/tendance_stations_Tmax_Tmin_91j.png)
+
+**The anomalies, once the trend is removed:**
+
 ![Tmax anomaly over the 91 hottest days, after removing each station's trend (degree-2 polynomial)](img/anomalie_res2_Tmax_91j_jet_1976_2003_2021_2026.png)
 
 ![Same for Tmin](img/anomalie_res2_Tmin_91j_jet_1976_2003_2021_2026.png)
