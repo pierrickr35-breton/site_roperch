@@ -8,7 +8,7 @@ Warming is undeniable. But looking at daily data, one gets the impression that t
 
 To answer, we look at:
 
-- **exceptional summers** (1976, 2003, 2021, 2026) across all stations;
+- **exceptional summers** (1976, 2003, 2021, 2026), region by region;
 - **day-to-day variability** of temperature through the year;
 - **extremes**: the coldest and hottest days of each season, and how they change compared with the median;
 - **the weight of one degree**, which depends on local variability;
@@ -27,22 +27,26 @@ The regions are the same as in the summer 2026 report:
 
 ---
 
-## 2. Hot summers across all stations
+## 2. Hot summers, region by region
 
 For each station and each year, we take the mean Tmax over the 91 hottest consecutive days and compare it with the 1991-2020 normal. A station is kept only if the summer is complete. To remove the trend, a degree-2 polynomial is fitted to each station's 1970-2025 summers, without 2026, and we measure each summer's departure from this curve.
 
-| Summer | Median anomaly, all stations | Greater West, detrended | Mediterranean, detrended |
-|---|---|---|---|
-| 1976 | +1.2 °C | +3.3 °C | +0.3 °C |
-| 2003 | +2.7 °C | +2.6 °C | +3.1 °C |
-| 2021 | −0.5 °C | −1.5 °C | −1.0 °C |
-| 2026 | +4.8 °C | +4.1 °C | +2.2 °C |
+The two regions are treated separately: the Mediterranean summer does not follow the same dynamics as the West, and a median over all stations would mix two different behaviours (in 1976, the West was +2.1 °C and the Mediterranean −1.7 °C).
+
+| Summer | Greater West, departure from 1991-2020 normal | Mediterranean, departure from 1991-2020 normal | Greater West, departure from trend | Mediterranean, departure from trend |
+|---|---|---|---|---|
+| 1976 | +2.1 °C | −1.7 °C | +3.3 °C | +0.3 °C |
+| 2003 | +2.5 °C | +2.9 °C | +2.6 °C | +3.1 °C |
+| 2021 | −0.8 °C | +0.4 °C | −1.5 °C | −1.0 °C |
+| 2026 | +5.2 °C | +4.3 °C | +4.1 °C | +2.2 °C |
+
+Medians of the stations in each region (74 in the Greater West, 33 in the Mediterranean).
 
 **Key points:**
 
-- The median station trend is +0.52 °C per decade for Tmax and +0.40 °C for Tmin.
+- The 1970-2025 Tmax trend is +0.41 °C per decade in the Greater West and +0.73 °C in the Mediterranean; for Tmin, +0.36 and +0.49 °C per decade (station medians).
 - Once the trend is removed, 1976 and 2026 are the two exceptional summers in the West, as shown in the summer 2026 report. 2026 is both a rare summer and a summer sitting on a warmer background.
-- In the Mediterranean, 1976 was a normal summer. 2003 and 2026 are the two most marked summers there.
+- In the Mediterranean, 1976 was a normal summer. 2003 and 2026 are the two most marked summers there. Relative to the normal, 2026 was very hot there (+4.3 °C), but much of that heat is already the trend: the departure from the trend is only +2.2 °C.
 - With a straight line instead of the polynomial, values change by at most 0.2 °C, except 2026 in the Mediterranean (+2.7 instead of +2.2 °C): the polynomial rises faster at the end of the period and absorbs part of the 2026 summer.
 
 **The temperatures themselves.** Before looking at anomalies, here are the measured values: the mean Tmax, then Tmin, over the 91 hottest consecutive days of each summer. The contrast between the West, cooled by the sea, and the Mediterranean dominates; in 2026, inland western France reaches values close to those of the Mediterranean in an ordinary summer.

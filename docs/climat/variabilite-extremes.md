@@ -8,7 +8,7 @@ Le réchauffement est indéniable. Mais en regardant les données quotidiennes, 
 
 Pour y répondre, on regarde :
 
-- **les étés exceptionnels** (1976, 2003, 2021, 2026) sur l'ensemble des stations ;
+- **les étés exceptionnels** (1976, 2003, 2021, 2026), région par région ;
 - **la variabilité** des températures d'un jour à l'autre au fil de l'année ;
 - **les extrêmes** : les jours les plus froids et les plus chauds de chaque saison, et leur évolution comparée à celle de la médiane ;
 - **le poids d'un degré**, qui dépend de la variabilité locale ;
@@ -27,22 +27,26 @@ Le « Grand Ouest » réunit les deux premières régions, avec en plus 72 et 76
 
 ---
 
-## 2. Les étés chauds sur l'ensemble des stations
+## 2. Les étés chauds, région par région
 
 Pour chaque station et chaque année, on prend la moyenne des Tmax sur les 91 jours consécutifs les plus chauds, et on la compare à la normale 1991-2020. Une station n'est retenue que si l'été est complet. Pour retirer la tendance, on ajuste sur les étés 1970-2025 de chaque station un polynôme de degré 2, sans 2026, et on mesure l'écart de chaque été à cette courbe.
 
-| Été | Anomalie médiane, toutes stations | Grand Ouest, tendance retirée | Méditerranée, tendance retirée |
-|---|---|---|---|
-| 1976 | +1,2 °C | +3,3 °C | +0,3 °C |
-| 2003 | +2,7 °C | +2,6 °C | +3,1 °C |
-| 2021 | −0,5 °C | −1,5 °C | −1,0 °C |
-| 2026 | +4,8 °C | +4,1 °C | +2,2 °C |
+Les deux régions sont traitées séparément : l'été méditerranéen n'obéit pas à la même dynamique que celui de l'Ouest, et une médiane sur toutes les stations mélangerait deux comportements différents (en 1976, l'Ouest a +2,1 °C et la Méditerranée −1,7 °C).
+
+| Été | Grand Ouest, écart à la normale 1991-2020 | Méditerranée, écart à la normale 1991-2020 | Grand Ouest, écart à la tendance | Méditerranée, écart à la tendance |
+|---|---|---|---|---|
+| 1976 | +2,1 °C | −1,7 °C | +3,3 °C | +0,3 °C |
+| 2003 | +2,5 °C | +2,9 °C | +2,6 °C | +3,1 °C |
+| 2021 | −0,8 °C | +0,4 °C | −1,5 °C | −1,0 °C |
+| 2026 | +5,2 °C | +4,3 °C | +4,1 °C | +2,2 °C |
+
+Médianes des stations de chaque région (74 dans le Grand Ouest, 33 en Méditerranée).
 
 **Ce qu'on en retient :**
 
-- La tendance médiane des stations est de +0,52 °C par décennie pour les Tmax et de +0,40 °C pour les Tmin.
+- La tendance 1970-2025 des Tmax est de +0,41 °C par décennie dans le Grand Ouest et de +0,73 °C en Méditerranée ; pour les Tmin, +0,36 et +0,49 °C par décennie (médianes des stations).
 - Une fois la tendance retirée, 1976 et 2026 sont les deux étés exceptionnels de l'Ouest, comme le montre le compte rendu de l'été 2026. 2026 est à la fois un été rare et un été posé sur un fond plus chaud.
-- En Méditerranée, 1976 est un été normal. 2003 et 2026 y sont les deux étés les plus marqués.
+- En Méditerranée, 1976 est un été normal. 2003 et 2026 y sont les deux étés les plus marqués. Par rapport à la normale, 2026 y est très chaud (+4,3 °C), mais une bonne partie de cette chaleur est déjà la tendance : l'écart à la tendance n'est que de +2,2 °C.
 - Avec une droite au lieu du polynôme, les valeurs changent de 0,2 °C au plus, sauf 2026 en Méditerranée (+2,7 au lieu de +2,2 °C) : le polynôme monte plus vite en fin de période et absorbe une partie de l'été 2026.
 
 **Les températures elles-mêmes.** Avant de regarder les anomalies, voici les valeurs mesurées : la moyenne des Tmax, puis des Tmin, sur les 91 jours consécutifs les plus chauds de chaque été. Le contraste entre l'Ouest, rafraîchi par la mer, et la Méditerranée domine ; en 2026, l'intérieur de l'Ouest atteint des valeurs proches de celles de la Méditerranée d'un été ordinaire.
