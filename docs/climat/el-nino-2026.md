@@ -47,4 +47,4 @@ On regarde l'anomalie de température de la mer entre 10°N et 30°S, de la côt
 
 - On ne compare que trois mois. Les El Niño de 1982-83 et de 1997-98 ont culminé plus tard, en décembre-janvier, et celui de 1982-83 est resté fort près de la côte jusqu'au milieu de 1983. Le maximum de 2026 n'est peut-être pas encore atteint.
 - La normale 1991-2020 est un peu plus chaude que celle des années 1980, ce qui réduit légèrement les anomalies de 1982 par rapport à une normale de l'époque. L'effet est faible dans cette région, où la mer s'est peu réchauffée.
-- La température de la mer ne dit pas tout des effets d'El Niño. Les pluies sur la côte du Pérou, qui font les dégâts, n'ont pas été analysées ici.
+- La température de la mer ne dit pas tout des effets d'El Niño. Les pluies sur la côte du Pérou, qui font les dégâts, n'ont pas été analysées ici. Les pluies diluviennes y sont attendues plutôt entre décembre et mars ; compte tenu des températures de la mer observées, on peut s'attendre au pire.

@@ -47,4 +47,4 @@ We look at the sea temperature anomaly between 10°N and 30°S, from the coast t
 
 - Only three months are compared. The 1982-83 and 1997-98 El Niño events peaked later, in December-January, and the 1982-83 event remained strong near the coast until mid-1983. The 2026 maximum may not have been reached yet.
 - The 1991-2020 normal is slightly warmer than that of the 1980s, which slightly reduces the 1982 anomalies compared with a normal of that time. The effect is small in this region, where the sea has warmed little.
-- Sea temperature does not tell the whole story of El Niño's impacts. Rainfall on the Peruvian coast, which causes the damage, was not analysed here.
+- Sea temperature does not tell the whole story of El Niño's impacts. Rainfall on the Peruvian coast, which causes the damage, was not analysed here. Torrential rains are expected there mainly between December and March; given the sea temperatures observed, the worst may be expected.
