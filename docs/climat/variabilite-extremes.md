@@ -178,7 +178,7 @@ Si chaque jour gagne à peu près la même chose, toutes les fenêtres gagnent l
 
 ## 10. Limites
 
-- Les tendances ne sont pas calculées de la même façon partout : un polynôme de degré 2 sur 1970-2025 pour les cartes de la section 2, une droite sur 1970-2025 dans le compte rendu de l'été 2026, un polynôme de degré 2 sur toute la série pour la section 6. Avec un polynôme, la valeur de fin de série dépend beaucoup des dernières années, et l'été 2026 tire la courbe vers le haut. Les rapports entre régions restent les mêmes avec une droite.
+- Les tendances ne sont pas calculées de la même façon partout : un polynôme de degré 2 sur 1970-2025 pour les cartes de la section 2, une droite sur 1970-2025 dans le compte rendu de l'été 2026, un polynôme de degré 2 sur toute la série pour la section 6. Avec un polynôme, la valeur de fin de série dépend beaucoup des dernières années. C'est pourquoi l'été 2026 est exclu de l'ajustement en section 2. En section 6, il est inclus et tire la courbe vers le haut : sans lui, le changement des 91 jours jusqu'en 2026 serait plus faible d'environ 0,2 °C en Méditerranée et 0,3 °C dans l'Ouest. Le rapport entre régions (environ 1,5) reste le même, avec ou sans 2026, et aussi avec une droite.
 - Les années 2020 ne comptent que 7 ans. Les écarts d'une décennie à l'autre de quelques dixièmes de degré sont dans le bruit.
 - Certaines séries ont probablement changé d'abri ou d'emplacement :
   - **Brest, Tmin** : le 5ᵉ centile reste plat depuis 2000 alors que la médiane monte.

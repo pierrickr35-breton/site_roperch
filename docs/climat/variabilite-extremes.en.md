@@ -178,7 +178,7 @@ If every day gains roughly the same amount, all windows gain the same and the cu
 
 ## 10. Limitations
 
-- Trends are not computed the same way everywhere: a degree-2 polynomial over 1970-2025 for the maps of section 2, a straight line over 1970-2025 in the summer 2026 report, a degree-2 polynomial over the whole series for section 6. With a polynomial, the end-of-series value depends heavily on the last years, and summer 2026 pulls the curve upwards. The ratios between regions remain the same with a straight line.
+- Trends are not computed the same way everywhere: a degree-2 polynomial over 1970-2025 for the maps of section 2, a straight line over 1970-2025 in the summer 2026 report, a degree-2 polynomial over the whole series for section 6. With a polynomial, the end-of-series value depends heavily on the last years. This is why summer 2026 is excluded from the fit in section 2. In section 6 it is included and pulls the curve upwards: without it, the 91-day change up to 2026 would be about 0.2 °C lower in the Mediterranean and 0.3 °C lower in the West. The ratio between regions (about 1.5) stays the same with or without 2026, and also with a straight line.
 - The 2020s only include 7 years. Decade-to-decade differences of a few tenths of a degree are within the noise.
 - Some series have probably changed shelter or location:
   - **Brest, Tmin**: the 5th percentile has stayed flat since 2000 while the median rises.
