@@ -35,17 +35,14 @@ In 2026, a large grid-connected battery installation in Europe costs about €30
 
 ## Technologies
 
-Orders of magnitude for the main technologies in 2026 (cells, excluding the complete system):
+**Strategic comparison of storage technologies (2025-2030 horizon)**
 
-| Technology | Specific energy | Lifetime | Cell cost | Safety | Main use | Production |
-|---|---|---|---|---|---|---|
-| LFP (lithium iron phosphate) | 160 to 200 Wh/kg | 4,000 to 10,000 cycles | about $40 to 60/kWh | very good | stationary storage, cars | China, almost exclusively |
-| NMC (lithium nickel manganese cobalt) | 200 to 300 Wh/kg | 1,500 to 3,000 cycles | about $80 to 100/kWh | higher risk of thermal runaway | long-range cars | China, Korea, Japan, some in Europe |
-| Sodium-ion | 120 to 175 Wh/kg | 3,000 to 10,000 cycles | close to LFP, mass production just starting | very good, copes well with cold | stationary storage, small cars | China |
-| Solid-state (including lithium metal polymer) | 250 to 400 Wh/kg targeted | still under development | high | better (no liquid electrolyte) | buses, premium cars, pilot lines | Japan, China, France (Blue Solutions, Saft) |
-| Flow batteries (vanadium) | 15 to 25 Wh/kg | more than 15,000 cycles | high upfront cost | very good | long-duration stationary storage (4 to 10 h) | mainly China |
-
-For stationary storage, specific energy matters little: cost, lifetime and safety come first, hence the dominance of LFP.
+| Technology | Industrial status (end of 2026) | Main use | Key advantages | Limits for the grid |
+|---|---|---|---|---|
+| **NMC** (nickel manganese cobalt) | **Global standard** | High-performance vehicles (Tesla, Renault) | Record energy density (~250 Wh/kg) | High cost, dependence on cobalt and lithium, fire risk |
+| **LFP** (lithium iron phosphate) | **Fully mature** | Stationary storage and city vehicles | Maximum safety, lower cost, long lifetime | Lower density, dependence on lithium (China) |
+| **Sodium-ion** (e.g. Tiamat, CATL, BYD) | **Mass production starting in China**; Tiamat's Amiens gigafactory suspended in 2026 | Stationary storage and light mobility | **No lithium or cobalt**, ultra-fast charging (< 10 min) | Heavier than NMC, still an emerging technology |
+| **Solid-state** (e.g. Blue Solutions, Saft) | **Industrial pilots** (Brittany, Bordeaux); Blue Solutions in difficulty in 2026 | Future vehicles and safe storage | Absolute safety (no flammable liquid), +40% range | High manufacturing cost, mass deployment expected around 2029 at best |
 
 The situation at the end of 2026:
 
