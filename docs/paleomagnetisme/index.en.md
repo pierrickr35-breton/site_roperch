@@ -1,6 +1,6 @@
 # Pierrick Roperch
 
-**Professional work:** paleomagnetism · **Personal interests:** [climate](../climat/index.md) and [energy](../energie/index.md) (energy pages in French)
+**Professional work:** paleomagnetism · **Personal interests:** [climate](../climat/index.md) and [energy](../energie/index.md)
 
 This site presents the scientific results of a career in French public research, first at [ORSTOM](https://en.wikipedia.org/wiki/French_National_Research_Institute_for_Sustainable_Development), which became the [IRD](https://en.ird.fr/), then at the [CNRS](https://www.cnrs.fr/en).
 
@@ -61,5 +61,5 @@ See also the list of [publications](publications.md).
 
 * [Paleomagnetism software](../logiciels/index.md): STARpaleomag_Py, StereoUtils_Py and AMS_Py
 * [Climate as seen from weather stations](../climat/index.md): temperature and rainfall records, in France and elsewhere
-* [Solar power and nuclear](../energie/index.md) (in French): the French electricity system seen through production data
+* [Solar power and nuclear](../energie/index.md): the French electricity system seen through production data
 * Just for fun: [is chocolate magnetic?](chocolat.md)

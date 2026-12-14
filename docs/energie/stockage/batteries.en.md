@@ -1,0 +1,69 @@
+# Batteries
+
+## Why batteries?
+
+The electricity surplus in France has a very regular rhythm: it appears mainly in spring and summer, in the middle of the day when solar produces the most, and at weekends. It disappears in the evening and at night. This is exactly the cycle batteries are made for: charging around noon, discharging a few hours later. Their efficiency is good (about 85% over a charge-discharge cycle, against 75 to 80% for pumped storage and 25 to 40% for the electricity → hydrogen → electricity chain).
+
+## Where do things stand at the end of 2026?
+
+- **In France:** the fleet of grid-connected batteries reached about 2.3 GW of power for 3.3 GWh of storable energy in September 2026 (Modo Energy), i.e. less than an hour and a half at full power on average; new sites are mostly planned for 2 hours. The largest installation, at Cernay-lès-Reims, is 240 MW for 480 MWh. Power increased by 77% in one year. About 14 GW of projects were in the grid connection queue at the end of 2025. These batteries are used today mainly to stabilize grid frequency, and still little to shift energy from noon to the evening.
+- **In Germany:** about 3.8 GW and 6.4 GWh of large grid batteries in September 2026, plus more than 20 GWh of home batteries combined with solar panels.
+- **Prices:** after years of decline, the price of stationary storage batteries rose in 2026, by about 23% for systems according to BloombergNEF, because of very strong global demand. Chinese LFP cells remain the cheapest, around $40/kWh.
+
+## What could batteries do about load-following and curtailment?
+
+Batteries provide daily storage: they charge when there is too much electricity and discharge a few hours later. To lose nothing, they would therefore need to store all the surplus electricity of the busiest day. The figure shows, day by day, the electricity that was not produced in 2025 and 2026: nuclear load-following and solar and wind curtailment, estimated at 15-minute intervals (see the Nuclear load-following and Summer overproduction pages).
+
+![Daily surplus and storage](../img/batteries_journalier.png)
+
+- **The daily surplus varies enormously.** It averages about 80 GWh per day, but with very large differences: 35 to 50 GWh per day on average in winter, more than 100 GWh in spring, and up to 452 GWh on Saturday 4 October 2025 (storm Amy: 17 GW of wind on a low-consumption weekend, nuclear lowered to 25 GW). Surplus power reaches 26 GW on some days.
+- **The current battery fleet is very far from enough:** 3.3 GWh of storage, compared with 80 GWh of surplus on an average day and 450 GWh on the maximum day.
+- **Storage sized for extreme days would rarely be full.** With 100 GWh of storage, it would be full one day in three and used on average at 63%. With 200 GWh, it would be full only 5% of days and used at 39%. To absorb the maximum day (about 450 GWh, more than 130 times the current fleet), it would never be full except on that day and would be used on average at less than 20%.
+- **The problem is seasonal.** The same storage that overflows in spring and summer remains largely empty from November to February.
+
+What batteries do not do: they do not eliminate the surplus, they shift it within the day. A battery discharging in the evening is only useful if it replaces something at that time: gas, imports, or an increase in nuclear output. When nuclear is already following load day and night, as on some spring weekends, there is no room for the energy returned.
+
+The main benefit for nuclear lies elsewhere: by smoothing the surplus, batteries reduce the rapid power variations of the reactors, twice a day. It is precisely these repeated variations that wear out equipment (see the Hydrogen page and EDF's February 2026 study on the cost of load-following).
+
+## How much does battery storage cost?
+
+In 2026, a large grid-connected battery installation in Europe costs about €300 to 450 per kWh of capacity for 2-hour batteries, all included: batteries, inverters, grid connection, civil works and fire safety. It is somewhat less for 4-hour batteries, and more for small installations. **1 GWh of storage therefore costs on the order of €300 to 450 million**, for a lifetime of about 15 years.
+
+- The current French fleet (3.3 GWh) represents about €1 to 1.5 billion.
+- 100 GWh would cost €30 to 45 billion, and 450 GWh (to absorb the maximum day) €135 to 200 billion.
+- Relative to the electricity returned over 15 years, taking into account the utilization rate and 85% efficiency, the investment alone comes to about €100 to 150/MWh for 100 GWh, but €350 to 550/MWh for 450 GWh, excluding financing costs and maintenance. The larger the storage, the less it is used, and the more each stored MWh costs.
+
+## Technologies
+
+Orders of magnitude for the main technologies in 2026 (cells, excluding the complete system):
+
+| Technology | Specific energy | Lifetime | Cell cost | Safety | Main use | Production |
+|---|---|---|---|---|---|---|
+| LFP (lithium iron phosphate) | 160 to 200 Wh/kg | 4,000 to 10,000 cycles | about $40 to 60/kWh | very good | stationary storage, cars | China, almost exclusively |
+| NMC (lithium nickel manganese cobalt) | 200 to 300 Wh/kg | 1,500 to 3,000 cycles | about $80 to 100/kWh | higher risk of thermal runaway | long-range cars | China, Korea, Japan, some in Europe |
+| Sodium-ion | 120 to 175 Wh/kg | 3,000 to 10,000 cycles | close to LFP, mass production just starting | very good, copes well with cold | stationary storage, small cars | China |
+| Solid-state (including lithium metal polymer) | 250 to 400 Wh/kg targeted | still under development | high | better (no liquid electrolyte) | buses, premium cars, pilot lines | Japan, China, France (Blue Solutions, Saft) |
+| Flow batteries (vanadium) | 15 to 25 Wh/kg | more than 15,000 cycles | high upfront cost | very good | long-duration stationary storage (4 to 10 h) | mainly China |
+
+For stationary storage, specific energy matters little: cost, lifetime and safety come first, hence the dominance of LFP.
+
+The situation at the end of 2026:
+
+- **LFP (lithium iron phosphate):** this is today the dominant technology for stationary storage and it equips a growing share of electric cars, especially in China. It is almost entirely manufactured in China.
+- **Sodium-ion:** Tiamat's gigafactory project near Amiens was suspended in 2026 for lack of funding; the company continues to have its cells manufactured in Asia. Chinese manufacturers, notably CATL, are announcing the move to mass production. Since 2024, BYD has offered a sodium-ion grid storage container (MC Cube-SIB, 2.3 MWh per 20-foot container, against about 5 MWh in LFP) and is building a plant planned for 30 GWh per year around 2027. Sodium is less dense than lithium, but this matters little for stationary storage; it avoids lithium and copes better with cold.
+- **Solid-state:** Blue Solutions (Bolloré group) is in difficulty. In September 2026, the group announced the end of production of Bluebus electric buses at Ergué-Gabéric (Finistère), which used its batteries, and 41 job cuts at Blue Solutions, "directly affected by the deep difficulties of the battery and automotive sectors in Europe". The company is pursuing its 4th-generation solid battery, but is looking for an investment partner to industrialize it: the gigafactory announced in the Grand Est region has no firm timetable. Saft (TotalEnergies) launched solid-state battery lines in Bordeaux in 2026.
+
+## And European industry?
+
+Europe wanted to create its own cell industry so as not to depend on China. At the end of 2026, the picture is difficult:
+
+- **Northvolt (Sweden)**, the great European hope, went bankrupt in March 2025, having failed to ramp up production (many rejects, machines not working properly). The American company Lyten bought the Skellefteå plant in February 2026 and wants to restart it line by line, steering production towards stationary storage.
+- **ACC** (Stellantis, Mercedes, TotalEnergies/Saft) abandoned its planned plants in Germany (Kaiserslautern) and Italy (Termoli) in February 2026. Its Billy-Berclau/Douvrin plant (Pas-de-Calais), on the other hand, is ramping up: 5 million cells produced by the end of 2026, a second block planned for 2027.
+- **Verkor** inaugurated its Dunkirk plant (16 GWh) in December 2025, but Renault, a shareholder and customer, asked it in June 2026 to "correct its trajectory" in the face of delays and costs.
+- **Tiamat** (sodium-ion, Amiens) and **Blue Solutions** (solid-state, Bolloré) suspended or scaled back their projects in 2026.
+
+Meanwhile, the cheapest LFP cells come from Chinese manufacturers, often based in Europe: Renault buys its LFP cells from CATL (Hungary) and LG (Poland), and Stellantis is building an LFP plant with CATL in Zaragoza (Spain). For stationary storage, which mainly uses LFP, dependence on Asia, and above all on China, remains very strong.
+
+---
+
+*Data: RTE éCO2mix (2025 final, 2026 consolidated and real time). Daily surplus = daily sum of nuclear load-following (relative to the 3-day maximum) and estimated solar and wind curtailment. Sources: Modo Energy (French fleet, 2.3 GW and 3.3 GWh in September 2026; German fleet, third quarter 2026), BloombergNEF (battery prices, December 2026), installed cost estimates in Europe published by consultancies and specialist websites (2026), trade press for Tiamat, Blue Solutions, Saft, Northvolt/Lyten, ACC and Verkor.*

@@ -35,9 +35,19 @@ En 2026, une grande installation de batteries raccordée au réseau en Europe co
 
 ## Les technologies
 
-*(conserver ici le tableau comparatif actuel de la page)*
+Ordres de grandeur pour les principales technologies en 2026 (cellules, hors système complet) :
 
-Quelques mises à jour par rapport à ce tableau :
+| Technologie | Énergie massique | Durée de vie | Coût des cellules | Sécurité | Usage principal | Production |
+|---|---|---|---|---|---|---|
+| LFP (lithium-fer-phosphate) | 160 à 200 Wh/kg | 4 000 à 10 000 cycles | environ 40 à 60 $/kWh | très bonne | stockage stationnaire, voitures | Chine, presque exclusivement |
+| NMC (lithium-nickel-manganèse-cobalt) | 200 à 300 Wh/kg | 1 500 à 3 000 cycles | environ 80 à 100 $/kWh | risque d'emballement thermique plus élevé | voitures à grande autonomie | Chine, Corée, Japon, un peu en Europe |
+| Sodium-ion | 120 à 175 Wh/kg | 3 000 à 10 000 cycles | proche du LFP, production en série naissante | très bonne, supporte bien le froid | stockage stationnaire, petites voitures | Chine |
+| Tout-solide (dont lithium-métal-polymère) | 250 à 400 Wh/kg visés | encore en développement | élevé | meilleure (pas d'électrolyte liquide) | bus, voitures haut de gamme, lignes pilotes | Japon, Chine, France (Blue Solutions, Saft) |
+| Batteries à flux (vanadium) | 15 à 25 Wh/kg | plus de 15 000 cycles | élevé à l'investissement | très bonne | stockage stationnaire de longue durée (4 à 10 h) | Chine surtout |
+
+Pour le stockage fixe, l'énergie massique compte peu : ce sont le coût, la durée de vie et la sécurité qui priment, d'où la domination du LFP.
+
+Précisions sur la situation fin 2026 :
 
 - **LFP (lithium-fer-phosphate) :** c'est aujourd'hui la technologie dominante pour le stockage stationnaire et elle équipe une part croissante des voitures électriques, surtout en Chine. Elle est presque entièrement fabriquée en Chine.
 - **Sodium-ion :** le projet de gigafactory de Tiamat près d'Amiens a été suspendu en 2026 faute de financement ; l'entreprise continue de faire fabriquer ses cellules en Asie. Les fabricants chinois, CATL notamment, annoncent le passage à la production en série. BYD propose depuis 2024 un conteneur de stockage réseau au sodium-ion (MC Cube-SIB, 2,3 MWh par conteneur de 20 pieds, contre environ 5 MWh en LFP) et construit une usine prévue pour 30 GWh par an vers 2027. Le sodium est moins dense que le lithium, mais cela compte peu pour du stockage fixe ; il évite le lithium et supporte mieux le froid.

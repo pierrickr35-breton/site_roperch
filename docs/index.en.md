@@ -16,7 +16,7 @@ Geophysicist, specialist in paleomagnetism. This site has four sections:
 
     Three free Python programs for Windows, Linux and macOS: STARpaleomag_Py (demagnetization, paleointensity, MagIC), StereoUtils_Py (stereonets, poles, maps) and AMS_Py (susceptibility anisotropy).
 
--   :material-solar-power-variant: **[Solar power and nuclear](energie/index.md)** (in French)
+-   :material-solar-power-variant: **[Solar power and nuclear](energie/index.md)**
 
     ---
 
