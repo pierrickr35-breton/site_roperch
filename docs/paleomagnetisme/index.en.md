@@ -30,7 +30,7 @@ I have always thought that in science, data matter more than interpretations. No
 
 **Rock magnetism**
 
-* Gyroremanent magnetization (1985-1986)
+* Gyroremanent magnetization (1985-1986): see the [talk on GRM](gyroremanence.md)
 * Self-reversal of thermoremanent magnetization in rocks and baked clays (2011-2012)
 * Anisotropy of magnetic susceptibility imprinted by an isothermal remanent magnetization
 

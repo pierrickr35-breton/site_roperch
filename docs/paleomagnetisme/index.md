@@ -30,7 +30,7 @@ J'ai toujours pensé qu'en science, les données comptent plus que les interpré
 
 **Magnétisme des roches**
 
-* Aimantation gyrorémanente (1985-1986)
+* Aimantation gyrorémanente (1985-1986) : voir la [conférence sur la GRM](gyroremanence.md)
 * Auto-inversion de l'aimantation thermorémanente dans les roches et les terres cuites (2011-2012)
 * Anisotropie de susceptibilité magnétique imprimée par une aimantation rémanente isotherme
 
