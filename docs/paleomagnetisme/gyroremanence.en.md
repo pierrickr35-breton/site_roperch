@@ -1,6 +1,6 @@
 # Talk: gyroremanent magnetization (GRM)
 
-*The importance of gyroremanent magnetizations in rocks*, Pierrick Roperch, Géosciences Rennes. The slides are in French.
+*The importance of gyroremanent magnetizations in rocks*, Pierrick Roperch, Géosciences Rennes.
 
 Static three-axis alternating field (AF) demagnetization is the most common method for removing magnetic components from rock samples. It is so widely used that one of its main limitations, the acquisition of gyroremanent magnetization (GRM), is often ignored.
 
@@ -22,6 +22,6 @@ Some conclusions:
 
 Click inside the presentation, then move forward with the arrow keys or a click.
 
-<iframe src="/paleomagnetisme/conferences/grm/index.html" title="GRM talk" style="width:100%; aspect-ratio:16/9; border:0;" allowfullscreen></iframe>
+<iframe src="/paleomagnetisme/conferences/grm_en/index.html" title="GRM talk" style="width:100%; aspect-ratio:16/9; border:0;" allowfullscreen></iframe>
 
-[Open the presentation full screen](/paleomagnetisme/conferences/grm/index.html){ target=_blank } · [Download the slides (PDF, 3 MB)](conferences/grm/Roperch_GRM.pdf){ download }
+[Open the presentation full screen](/paleomagnetisme/conferences/grm_en/index.html){ target=_blank } · [Download the slides (PDF, 3 MB)](conferences/grm_en/Roperch_GRM_EN.pdf){ download } · [French version](/paleomagnetisme/gyroremanence/)
