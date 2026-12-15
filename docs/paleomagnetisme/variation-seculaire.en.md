@@ -10,9 +10,9 @@ The main results:
 
 Lava flows and pyroclastic deposits are good recorders of secular variation, especially when several sites from the same volcanic unit can be averaged.
 
-## The talk (Castle Meeting 2018)
+## The talk (16th Castle Meeting, Chęciny, Poland, June 2018)
 
-*On the recurrence of the South Atlantic Geomagnetic Anomaly: paleomagnetic evidence from late Pleistocene and Holocene Chilean volcanic rocks*, Pierrick Roperch and Annick Chauvin. Click inside the presentation, then advance with the arrow keys or a click.
+*On the recurrence of the South Atlantic Geomagnetic Anomaly: paleomagnetic evidence from late Pleistocene and Holocene Chilean volcanic rocks*, Pierrick Roperch and Annick Chauvin, presented at the 16th Castle Meeting "New Trends on Paleo, Rock and Environmental Magnetism" (10-16 June 2018), organized by the Institute of Geophysics, Polish Academy of Sciences. Click inside the presentation, then advance with the arrow keys or a click.
 
 <iframe src="/paleomagnetisme/conferences/castle2018/index.html" title="Talk on the South Atlantic Anomaly" style="width:100%; aspect-ratio:16/9; border:0;" allowfullscreen></iframe>
 

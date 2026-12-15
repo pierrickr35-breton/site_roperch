@@ -10,9 +10,9 @@ Les principaux résultats :
 
 Les laves et les dépôts pyroclastiques sont de bons enregistreurs de la variation séculaire, surtout quand plusieurs sites d'une même unité volcanique permettent de calculer une moyenne.
 
-## La conférence (Castle Meeting 2018, en anglais)
+## La conférence (16e Castle Meeting, Chęciny, Pologne, juin 2018, en anglais)
 
-*On the recurrence of the South Atlantic Geomagnetic Anomaly: paleomagnetic evidence from late Pleistocene and Holocene Chilean volcanic rocks*, Pierrick Roperch et Annick Chauvin. Cliquez dans la présentation, puis avancez avec les flèches du clavier ou un clic.
+*On the recurrence of the South Atlantic Geomagnetic Anomaly: paleomagnetic evidence from late Pleistocene and Holocene Chilean volcanic rocks*, Pierrick Roperch et Annick Chauvin, présenté au 16e Castle Meeting « New Trends on Paleo, Rock and Environmental Magnetism » (10-16 juin 2018), organisé par l'Institut de géophysique de l'Académie polonaise des sciences. Cliquez dans la présentation, puis avancez avec les flèches du clavier ou un clic.
 
 <iframe src="/paleomagnetisme/conferences/castle2018/index.html" title="Conférence sur l'anomalie de l'Atlantique Sud" style="width:100%; aspect-ratio:16/9; border:0;" allowfullscreen></iframe>
 
