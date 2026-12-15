@@ -59,6 +59,7 @@ plugins:
             "Accueil": "Home"
             "Paléomagnétisme": "Paleomagnetism"
             "L'excursion du Laschamp": "The Laschamp excursion"
+            "Variation séculaire au Chili": "Secular variation in Chile"
             "Inversions de polarité en Polynésie": "Polarity reversals in French Polynesia"
             "Les verres de Pica": "The Pica glasses"
             "Birmanie et collision Inde-Asie": "Myanmar and the India–Asia collision"
@@ -108,6 +109,7 @@ nav:
   - Paléomagnétisme:
       - paleomagnetisme/index.md
       - L'excursion du Laschamp: paleomagnetisme/laschamp.md
+      - Variation séculaire au Chili: paleomagnetisme/variation-seculaire.md
       - Inversions de polarité en Polynésie: paleomagnetisme/inversions.md
       - Les verres de Pica: paleomagnetisme/verres-pica.md
       - Birmanie et collision Inde-Asie: paleomagnetisme/birmanie.md

@@ -24,7 +24,7 @@ J'ai toujours pensé qu'en science, les données comptent plus que les interpré
 
 **Champ magnétique terrestre**
 
-* Variation séculaire du champ magnétique en Amérique du Sud pendant l'Holocène
+* [Variation séculaire du champ magnétique en Amérique du Sud pendant l'Holocène](variation-seculaire.md)
 * [Excursion du Laschamp](laschamp.md)
 * [Inversions de polarité enregistrées dans les laves de Polynésie](inversions.md) (1982-1990)
 

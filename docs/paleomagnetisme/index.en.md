@@ -24,7 +24,7 @@ I have always thought that in science, data matter more than interpretations. No
 
 **Earth's magnetic field**
 
-* Secular variation of the magnetic field in South America during the Holocene
+* [Secular variation of the magnetic field in South America during the Holocene](variation-seculaire.md)
 * [The Laschamp excursion](laschamp.md)
 * [Polarity reversals recorded in the lavas of French Polynesia](inversions.md) (1982-1990)
 
