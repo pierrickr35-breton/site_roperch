@@ -41,6 +41,18 @@ This imbalance is not specific to this question. A press release announcing a sp
 
 Science advances through the critical discussion of data, and this discussion rarely takes place in the media. Before repeating a spectacular discovery, it would be useful to check whether it has been discussed or challenged in the scientific literature.
 
+## The talk
+
+*A more down-to-earth interpretation than a comet explosion for the formation of silicate glasses on the surface of the Atacama desert near Pica*, Pierrick Roperch. Field observations, mode and timing of emplacement, petrology and geochemistry.
+
+Click inside the presentation, then move forward with the arrow keys or a click.
+
+<iframe src="/paleomagnetisme/conferences/pica/index.html" title="Talk on the Pica glasses" style="width:100%; aspect-ratio:16/9; border:0;" allowfullscreen></iframe>
+
+[Open the presentation full screen](/paleomagnetisme/conferences/pica/index.html){ target=_blank } · [Download the slides (PDF, 18 MB)](conferences/pica/Roperch_Pica_glasses.pdf){ download }
+
+Slide 18 shows the first frame of an airburst simulation by Mark Boslough (Sandia National Laboratories); the video can be watched [on YouTube](https://www.youtube.com/watch?v=HjJuMFQyNyw).
+
 ## References
 
 * Roperch P., Gattacceca J., Valenzuela M., Devouard B., Lorand J.-P., Arriagada C., Rochette P., Latorre C., Beck P. (2017). Surface vitrification caused by natural fires in Late Pleistocene wetlands of the Atacama Desert. *Earth and Planetary Science Letters*, 469, 15-26. [doi:10.1016/j.epsl.2017.04.009](https://doi.org/10.1016/j.epsl.2017.04.009)
