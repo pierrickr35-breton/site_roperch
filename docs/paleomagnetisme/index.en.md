@@ -38,7 +38,7 @@ I have always thought that in science, data matter more than interpretations. No
 
 * Rotation of the Troodos sheeted dyke complex, Cyprus (1985-1988)
 * Ocean drilling ODP Leg 134: subduction and ridge collision (1990-1992)
-* Deformation of the Andes: allochthonous terranes of northern Peru and western Ecuador; the Bolivian orocline (southern Peru, Bolivian Altiplano, Argentine Puna, northern Chile); formation of the Patagonian orocline
+* Deformation of the Andes: allochthonous terranes of northern Peru and western Ecuador; the Bolivian orocline (southern Peru, Bolivian Altiplano, Argentine Puna, northern Chile); formation of the Patagonian orocline (see the [LatinMag talk on the Andes](andes-latinmag.md))
 * [India–Asia collision](birmanie.md): paleogeography of the Burma Terrane and the Bengal Basin; deformation of the Pamir; Cenozoic paleoenvironment of Tibet
 
 **Anisotropy of magnetic susceptibility (AMS)**

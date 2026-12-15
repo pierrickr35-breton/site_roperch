@@ -101,6 +101,7 @@ plugins:
             "Le chocolat est-il magnétique ?": "Is chocolate magnetic?"
             "Conférence : la gyrorémanence": "Talk: gyroremanence"
             "Conférence : ASM induite par une IRM": "Talk: IRM-induced AMS"
+            "Conférence : paléomagnétisme dans les Andes": "Talk: paleomagnetism in the Andes"
 nav:
   - Accueil: index.md
   - Paléomagnétisme:
@@ -110,6 +111,7 @@ nav:
       - Birmanie et collision Inde-Asie: paleomagnetisme/birmanie.md
       - "Conférence : la gyrorémanence": paleomagnetisme/gyroremanence.md
       - "Conférence : ASM induite par une IRM": paleomagnetisme/asm-irm.md
+      - "Conférence : paléomagnétisme dans les Andes": paleomagnetisme/andes-latinmag.md
       - Publications: paleomagnetisme/publications.md
       - Données (MagIC): paleomagnetisme/donnees.md
       - Le chocolat est-il magnétique ?: paleomagnetisme/chocolat.md

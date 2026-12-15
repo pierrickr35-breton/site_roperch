@@ -38,7 +38,7 @@ J'ai toujours pensé qu'en science, les données comptent plus que les interpré
 
 * Rotation du complexe filonien de Troodos, Chypre (1985-1988)
 * Forage océanique ODP, Leg 134 : subduction et collision de rides (1990-1992)
-* Déformation des Andes : terrains allochtones du nord du Pérou et de l'ouest de l'Équateur ; orocline bolivien (sud du Pérou, Altiplano bolivien, Puna argentine, nord du Chili) ; formation de l'orocline patagonien
+* Déformation des Andes : terrains allochtones du nord du Pérou et de l'ouest de l'Équateur ; orocline bolivien (sud du Pérou, Altiplano bolivien, Puna argentine, nord du Chili) ; formation de l'orocline patagonien (voir la [conférence LatinMag sur les Andes](andes-latinmag.md))
 * [Collision Inde-Asie](birmanie.md) : paléogéographie du bloc birman et du bassin du Bengale ; déformation du Pamir ; paléoenvironnement du Tibet au Cénozoïque
 
 **Anisotropie de la susceptibilité magnétique (ASM)**
