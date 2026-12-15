@@ -41,6 +41,18 @@ In the Chindwin Basin, late Eocene to early Miocene sediments show two unconform
 
 As for my other work, the paleomagnetic data of these studies are available in the [MagIC](https://www.earthref.org/MagIC) database (see the [Data](donnees.md) page).
 
+## The talk at the Geological Society of London (2022)
+
+*Paleogeography of the Burma Terrane since the Late Cretaceous*, Pierrick Roperch, with Jan Westerweel, Guillaume Dupont-Nivet, Alexis Licht, Nathan Cogné and Fernando Poblete. The talk presents the results of Jan Westerweel's PhD thesis: geology of the Burma Terrane, paleomagnetic results from the Cretaceous to the Eocene, reconstructions from 95 to 15 million years ago, then a comparison with the geological evidence (amber, detrital zircon ages).
+
+Conclusions: the new results from Paleocene and Eocene sediments confirm the anomalously low paleolatitudes found in Cretaceous rocks and Late Eocene sediments. The Burma Terrane had no significant motion relative to India during most of the Paleogene. No geological evidence contradicts these results: models placing the Burma Terrane on the Asian margin should be discarded.
+
+Click inside the presentation, then advance with the arrow keys or a click.
+
+<iframe src="/paleomagnetisme/conferences/burma_gsl2022/index.html" title="Talk on the paleogeography of the Burma Terrane" style="width:100%; aspect-ratio:16/9; border:0;" allowfullscreen></iframe>
+
+[Open the presentation full screen](/paleomagnetisme/conferences/burma_gsl2022/index.html){ target=_blank } · [Download the slides (PDF, 15 MB)](/paleomagnetisme/conferences/burma_gsl2022/Roperch_Burma_GSL2022.pdf){ download }
+
 ## References
 
 * Licht A., Dupont-Nivet G., Win Z., Swe H.H., Kaythi M., **Roperch P.**, et al. (2018). Paleogene evolution of the Burmese forearc basin and implications for the history of India-Asia convergence. *GSA Bulletin*, 131, 730-748. [doi:10.1130/B35002.1](https://doi.org/10.1130/B35002.1)

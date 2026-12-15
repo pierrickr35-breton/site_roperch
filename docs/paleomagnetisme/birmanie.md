@@ -41,6 +41,18 @@ Dans le bassin de Chindwin, les sédiments de l'Éocène supérieur au Miocène 
 
 Comme pour mes autres travaux, les données paléomagnétiques de ces études sont disponibles dans la base [MagIC](https://www.earthref.org/MagIC) (voir la page [Données](donnees.md)).
 
+## La conférence à la Société géologique de Londres (2022, en anglais)
+
+*Paleogeography of the Burma Terrane since the Late Cretaceous*, Pierrick Roperch, avec Jan Westerweel, Guillaume Dupont-Nivet, Alexis Licht, Nathan Cogné et Fernando Poblete. Cette conférence reprend les résultats de la thèse de Jan Westerweel : géologie du bloc birman, résultats paléomagnétiques du Crétacé à l'Éocène, reconstructions de 95 à 15 millions d'années, puis confrontation avec les données géologiques (ambre, âges des zircons détritiques).
+
+Conclusions : les nouveaux résultats dans les sédiments du Paléocène et de l'Éocène confirment les paléolatitudes anormalement basses trouvées dans les roches du Crétacé et de l'Éocène supérieur. Le bloc birman n'a pas eu de mouvement relatif important par rapport à l'Inde pendant la plus grande partie du Paléogène. Aucune donnée géologique ne contredit ces résultats : les modèles qui plaçaient le bloc birman sur la marge asiatique doivent être abandonnés.
+
+Cliquez dans la présentation, puis avancez avec les flèches du clavier ou un clic.
+
+<iframe src="/paleomagnetisme/conferences/burma_gsl2022/index.html" title="Conférence sur la paléogéographie du bloc birman" style="width:100%; aspect-ratio:16/9; border:0;" allowfullscreen></iframe>
+
+[Ouvrir la présentation en plein écran](/paleomagnetisme/conferences/burma_gsl2022/index.html){ target=_blank } · [Télécharger les diapositives (PDF, 15 Mo)](/paleomagnetisme/conferences/burma_gsl2022/Roperch_Burma_GSL2022.pdf){ download }
+
 ## Références
 
 * Licht A., Dupont-Nivet G., Win Z., Swe H.H., Kaythi M., **Roperch P.**, et al. (2018). Paleogene evolution of the Burmese forearc basin and implications for the history of India-Asia convergence. *GSA Bulletin*, 131, 730-748. [doi:10.1130/B35002.1](https://doi.org/10.1130/B35002.1)
