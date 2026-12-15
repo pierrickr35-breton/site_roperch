@@ -22,6 +22,22 @@ Ces données soutiennent les modèles de collision faisant intervenir une zone d
 
 [Ouvrir la présentation en plein écran](/paleomagnetisme/conferences/burma/index.html){ target=_blank } · [Télécharger les diapositives (PDF, 5 Mo)](conferences/burma/Roperch_Burma.pdf){ download }
 
+### Une difficulté : réaimantations et interprétations au Tibet
+
+Reconstituer l'évolution paléogéographique du bloc de Lhasa et de l'Himalaya téthysien (la marge nord de la « Grande Inde ») est beaucoup plus difficile qu'il n'y paraît. Les réaimantations y sont fréquentes, en particulier quand l'aimantation est portée par la pyrrhotite ; une partie d'entre elles pourrait être liée au volcanisme du Miocène inférieur. Mais le problème tient surtout à l'interprétation des données paléomagnétiques :
+
+* sur une même coupe (Sangdanlin), deux études publiées en 2020 aboutissent à des paléolatitudes de 13,7°N et de 6,3°S vers 60 Ma, en retenant des composantes d'aimantation différentes ;
+* les tests du pli sont souvent peu concluants, car la plupart des échantillons se trouvent sur un même flanc de pli ;
+* la transformation de pyrite en magnétite, invoquée à partir d'images de microscopie électronique (MEB/EDS) pour expliquer l'aimantation des carbonates, n'est pas confirmée par nos observations en lumière réfléchie sur des carbonates triasiques du Qiangtang : la pyrite s'y altère surtout en hydroxydes de fer (limonite, goethite).
+
+Ces difficultés posent la question de la taille de la « Grande Inde » déduite du paléomagnétisme. Seule la publication de toutes les données brutes de désaimantation dans la base MagIC permettrait de réévaluer ces résultats.
+
+**La présentation (en anglais).** *Are carbonates from the India-Asia collision remagnetized?*, Pierrick Roperch et Guillaume Dupont-Nivet, EGU 2021 (en ligne). Cliquez dans la présentation, puis avancez avec les flèches du clavier ou un clic.
+
+<iframe src="/paleomagnetisme/conferences/remag/index.html" title="Présentation sur les réaimantations des carbonates" style="width:100%; aspect-ratio:16/9; border:0;" allowfullscreen></iframe>
+
+[Ouvrir la présentation en plein écran](/paleomagnetisme/conferences/remag/index.html){ target=_blank } · [Télécharger les diapositives (PDF, 11 Mo)](/paleomagnetisme/conferences/remag/Roperch_Remag.pdf){ download }
+
 ### Les bassins sédimentaires enregistrent la collision
 
 Les épais bassins sédimentaires du centre de la Birmanie gardent la trace de cette histoire. L'étude du bassin d'avant-arc au Paléogène (stratigraphie, datations, provenance des sédiments) apporte des contraintes sur la convergence entre l'Inde et l'Asie ([Licht et al., 2018](https://doi.org/10.1130/B35002.1)).

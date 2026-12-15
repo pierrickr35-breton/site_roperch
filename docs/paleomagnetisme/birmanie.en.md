@@ -22,6 +22,22 @@ These data support collision models involving a Trans-Tethyan subduction zone in
 
 [Open the presentation full screen](/paleomagnetisme/conferences/burma/index.html){ target=_blank } · [Download the slides (PDF, 5 MB)](/paleomagnetisme/conferences/burma/Roperch_Burma.pdf){ download }
 
+### A difficulty: remagnetizations and interpretations in Tibet
+
+Reconstructing the paleogeographic evolution of the Lhasa Terrane and the Tethyan Himalaya (the northern margin of "Greater India") is much harder than it looks. Remagnetizations are common there, especially when the magnetization is carried by pyrrhotite; some of them may be linked to Early Miocene volcanism. But the main problem lies in the interpretation of the paleomagnetic data:
+
+* in the same section (Sangdanlin), two studies published in 2020 reach paleolatitudes of 13.7°N and 6.3°S at about 60 Ma, by retaining different magnetization components;
+* fold tests are often inconclusive, because most samples come from the same fold limb;
+* the transformation of pyrite into magnetite, inferred from electron microscope images (SEM/EDS) to explain the magnetization of carbonates, is not confirmed by our reflected-light observations of Triassic carbonates from the Qiangtang: there, pyrite weathers mostly into iron hydroxides (limonite, goethite).
+
+These difficulties raise the question of the size of "Greater India" derived from paleomagnetism. Only the publication of all raw demagnetization data in the MagIC database would allow these results to be reassessed.
+
+**The presentation.** *Are carbonates from the India-Asia collision remagnetized?*, Pierrick Roperch and Guillaume Dupont-Nivet, EGU 2021 (online). Click inside the presentation, then advance with the arrow keys or a click.
+
+<iframe src="/paleomagnetisme/conferences/remag/index.html" title="Presentation on carbonate remagnetization" style="width:100%; aspect-ratio:16/9; border:0;" allowfullscreen></iframe>
+
+[Open the presentation full screen](/paleomagnetisme/conferences/remag/index.html){ target=_blank } · [Download the slides (PDF, 11 MB)](/paleomagnetisme/conferences/remag/Roperch_Remag.pdf){ download }
+
 ### Sedimentary basins record the collision
 
 The thick sedimentary basins of central Myanmar preserve the record of this history. The study of the Paleogene forearc basin (stratigraphy, dating, sediment provenance) provides constraints on India–Asia convergence ([Licht et al., 2018](https://doi.org/10.1130/B35002.1)).
