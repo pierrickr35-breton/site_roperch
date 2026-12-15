@@ -10,7 +10,7 @@ I am a geophysicist specializing in paleomagnetism, the study of the magnetizati
 
 I was lucky enough to start research in 1981 with the study of the [Laschamp excursion](laschamp.md). In the 1960s, [Norbert Bonhommet](https://fr.wikipedia.org/wiki/Norbert_Bonhommet) had discovered that the Laschamp and Olby lava flows, in the Chaîne des Puys, had recorded directions close to those of a reversed-polarity field.
 
-At the same time, I studied the behaviour of the magnetic field during polarity reversals in lava flow sequences from Tahiti and Huahine, in French Polynesia. Unlike many colleagues, who focus mainly on directions, I think that during a reversal the field intensity is so low and its structure so weakly dipolar that the recorded directions are bound to be chaotic.
+At the same time, I studied the behaviour of the magnetic field during [polarity reversals](inversions.md) in lava flow sequences from Tahiti and Huahine, in French Polynesia. Unlike many colleagues, who focus mainly on directions, I think that during a reversal the field intensity is so low and its structure so weakly dipolar that the recorded directions are bound to be chaotic.
 
 In 1985, [Carlo Laj](https://www2.ae-info.org/ae/Member/Laj_Carlo/CV) invited me to take part in a study of tectonic rotations in Peru and Ecuador. This was the beginning of a long series of studies in the Andes, from Ecuador to Chilean Patagonia, through Peru, Bolivia, Argentina and Chile, where I lived from 1995 to 2003.
 
@@ -26,7 +26,7 @@ I have always thought that in science, data matter more than interpretations. No
 
 * Secular variation of the magnetic field in South America during the Holocene
 * [The Laschamp excursion](laschamp.md)
-* Polarity reversals recorded in the lavas of French Polynesia (1982-1990)
+* [Polarity reversals recorded in the lavas of French Polynesia](inversions.md) (1982-1990)
 
 **Rock magnetism**
 

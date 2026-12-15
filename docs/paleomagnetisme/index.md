@@ -10,7 +10,7 @@ Je suis géophysicien, spécialiste du paléomagnétisme, l'étude de l'aimantat
 
 J'ai eu la chance de commencer la recherche en 1981 par l'étude de l'[excursion du Laschamp](laschamp.md). Dans les années 1960, [Norbert Bonhommet](https://fr.wikipedia.org/wiki/Norbert_Bonhommet) avait découvert que les coulées de lave de Laschamp et d'Olby, dans la chaîne des Puys, avaient enregistré des directions proches de celles d'un champ de polarité inverse.
 
-En parallèle, j'ai étudié le comportement du champ magnétique pendant les inversions de polarité dans des séquences de coulées de lave de Tahiti et de Huahine, en Polynésie. Contrairement à beaucoup de collègues, qui s'intéressent surtout aux directions, je pense que pendant une inversion, l'intensité du champ est si faible et sa structure si peu dipolaire que les directions enregistrées sont forcément chaotiques.
+En parallèle, j'ai étudié le comportement du champ magnétique pendant les [inversions de polarité](inversions.md) dans des séquences de coulées de lave de Tahiti et de Huahine, en Polynésie. Contrairement à beaucoup de collègues, qui s'intéressent surtout aux directions, je pense que pendant une inversion, l'intensité du champ est si faible et sa structure si peu dipolaire que les directions enregistrées sont forcément chaotiques.
 
 En 1985, [Carlo Laj](https://www2.ae-info.org/ae/Member/Laj_Carlo/CV) m'a invité à participer à une étude des rotations tectoniques au Pérou et en Équateur. Ce fut le début d'une longue série de travaux dans les Andes, de l'Équateur jusqu'à la Patagonie chilienne, en passant par le Pérou, la Bolivie, l'Argentine et le Chili, où j'ai vécu de 1995 à 2003.
 
@@ -26,7 +26,7 @@ J'ai toujours pensé qu'en science, les données comptent plus que les interpré
 
 * Variation séculaire du champ magnétique en Amérique du Sud pendant l'Holocène
 * [Excursion du Laschamp](laschamp.md)
-* Inversions de polarité enregistrées dans les laves de Polynésie (1982-1990)
+* [Inversions de polarité enregistrées dans les laves de Polynésie](inversions.md) (1982-1990)
 
 **Magnétisme des roches**
 
