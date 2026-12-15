@@ -99,6 +99,7 @@ plugins:
             "987 Polynésie française": "987 French Polynesia"
             "Données (MagIC)": "Data (MagIC)"
             "Le chocolat est-il magnétique ?": "Is chocolate magnetic?"
+            "Conférence : la gyrorémanence": "Talk: gyroremanence"
 nav:
   - Accueil: index.md
   - Paléomagnétisme:
@@ -106,6 +107,7 @@ nav:
       - L'excursion du Laschamp: paleomagnetisme/laschamp.md
       - Les verres de Pica: paleomagnetisme/verres-pica.md
       - Birmanie et collision Inde-Asie: paleomagnetisme/birmanie.md
+      - "Conférence : la gyrorémanence": paleomagnetisme/gyroremanence.md
       - Publications: paleomagnetisme/publications.md
       - Données (MagIC): paleomagnetisme/donnees.md
       - Le chocolat est-il magnétique ?: paleomagnetisme/chocolat.md
