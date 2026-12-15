@@ -14,6 +14,8 @@ En parallèle, j'ai étudié le comportement du champ magnétique pendant les [i
 
 En 1985, [Carlo Laj](https://www2.ae-info.org/ae/Member/Laj_Carlo/CV) m'a invité à participer à une étude des rotations tectoniques au Pérou et en Équateur. Ce fut le début d'une longue série de travaux dans les Andes, de l'Équateur jusqu'à la Patagonie chilienne, en passant par le Pérou, la Bolivie, l'Argentine et le Chili, où j'ai vécu de 1995 à 2003. Ce séjour m'a permis de nouer des collaborations importantes avec des géologues chiliens, notamment [Constantino Mpodozis](https://investigadores.anid.cl/es/public_search/researcher?id=50347) et [Francisco Hervé](https://facultades.unab.cl/ingenieria/academico/francisco-herve-allamand/), et de former des étudiants, dont César Arriagada et Fernando Poblete, devenus ensuite de jeunes collègues.
 
+De janvier 2004 à décembre 2023, j'ai passé les vingt dernières années de ma carrière à Géosciences Rennes. J'y ai retrouvé le laboratoire où j'avais fait mes premiers travaux en paléomagnétisme et poursuivi mes recherches avec des collègues, notamment Annick Chauvin et Guillaume Dupont-Nivet.
+
 En 2016, [Guillaume Dupont-Nivet](https://www.paleoenvironment.eu/) m'a invité dans son projet ERC sur l'Asie, en me confiant en grande partie le paléomagnétisme de la Birmanie, une région où aucune étude paléomagnétique n'avait encore été faite. J'ai dirigé sur ce sujet la thèse de Jan Westerweel. Les résultats ont profondément changé notre vision de la paléogéographie de la région et des conditions de la [collision entre l'Inde et l'Asie](birmanie.md).
 
 ## Les données avant les interprétations

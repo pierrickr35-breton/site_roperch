@@ -14,6 +14,8 @@ At the same time, I studied the behaviour of the magnetic field during [polarity
 
 In 1985, [Carlo Laj](https://www2.ae-info.org/ae/Member/Laj_Carlo/CV) invited me to take part in a study of tectonic rotations in Peru and Ecuador. This was the beginning of a long series of studies in the Andes, from Ecuador to Chilean Patagonia, through Peru, Bolivia, Argentina and Chile, where I lived from 1995 to 2003. This stay allowed me to build important collaborations with Chilean geologists, including [Constantino Mpodozis](https://investigadores.anid.cl/es/public_search/researcher?id=50347) and [Francisco Hervé](https://facultades.unab.cl/ingenieria/academico/francisco-herve-allamand/), and to train students, among them César Arriagada and Fernando Poblete, who later became young colleagues.
 
+From January 2004 to December 2023, I spent the last twenty years of my career at Géosciences Rennes. I returned to the laboratory where I had carried out my first paleomagnetic work, and continued my research with colleagues, including Annick Chauvin and Guillaume Dupont-Nivet.
+
 In 2016, [Guillaume Dupont-Nivet](https://www.paleoenvironment.eu/) invited me to join his ERC project on Asia, entrusting me with much of the paleomagnetism of Myanmar, a region where no paleomagnetic study had yet been carried out. I supervised Jan Westerweel's PhD thesis on this subject. The results have profoundly changed our view of the paleogeography of the region and of the conditions of the [India–Asia collision](birmanie.md).
 
 ## Data before interpretations
