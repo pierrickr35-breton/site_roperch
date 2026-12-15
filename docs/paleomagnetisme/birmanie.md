@@ -16,6 +16,12 @@ Une synthèse publiée en 2025 rassemble l'ensemble de nos résultats paléomagn
 
 Ces données soutiennent les modèles de collision faisant intervenir une zone de subduction trans-téthysienne au Crétacé supérieur et au Paléocène. Cet arc aurait incorporé l'arc volcanique birman et des fragments continentaux de l'Argoland, avant de dériver vers le nord avec l'Inde. Ce modèle, qui affine notre proposition de 2019, implique une subduction oblique de l'Inde sous la Birmanie moins importante qu'on ne le pensait, et il est compatible avec une collision entre l'Inde et l'Asie vers 50 millions d'années.
 
+**Les diapositives (en anglais).** Six figures tirées de Westerweel et al. (2025) : âges des zircons détritiques et provenance des sédiments, position du bloc birman au Jurassique supérieur, puis reconstructions de sa dérive de 95 à 20 millions d'années. Cliquez dans la présentation, puis avancez avec les flèches du clavier ou un clic.
+
+<iframe src="/paleomagnetisme/conferences/burma/index.html" title="Diapositives sur la dérive du bloc birman" style="width:100%; aspect-ratio:16/9; border:0;" allowfullscreen></iframe>
+
+[Ouvrir la présentation en plein écran](/paleomagnetisme/conferences/burma/index.html){ target=_blank } · [Télécharger les diapositives (PDF, 5 Mo)](conferences/burma/Roperch_Burma.pdf){ download }
+
 ### Les bassins sédimentaires enregistrent la collision
 
 Les épais bassins sédimentaires du centre de la Birmanie gardent la trace de cette histoire. L'étude du bassin d'avant-arc au Paléogène (stratigraphie, datations, provenance des sédiments) apporte des contraintes sur la convergence entre l'Inde et l'Asie ([Licht et al., 2018](https://doi.org/10.1130/B35002.1)).
