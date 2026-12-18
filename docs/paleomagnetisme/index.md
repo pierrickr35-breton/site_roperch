@@ -59,6 +59,10 @@ J'ai toujours pensé qu'en science, les données comptent plus que les interpré
 
 Voir aussi la liste des [publications](publications.md).
 
+## Débats et commentaires
+
+* [L'importance du site en paléomagnétisme](debats.md) : faut-il prélever un seul échantillon par site ? Discussion autour de l'article de Gerritsen et al. (2022) et de mon commentaire soumis à G3
+
 ## En dehors du paléomagnétisme
 
 * [Le climat vu des stations météo](../climat/index.md) : températures et précipitations des stations, en France et ailleurs

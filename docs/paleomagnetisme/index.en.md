@@ -59,6 +59,10 @@ I have always thought that in science, data matter more than interpretations. No
 
 See also the list of [publications](publications.md).
 
+## Debates and comments
+
+* [The importance of the site in paleomagnetism](debats.md): should only one sample be taken per site? A discussion of the paper by Gerritsen et al. (2022) and of my comment submitted to G3
+
 ## Beyond paleomagnetism
 
 * [Paleomagnetism software](../logiciels/index.md): STARpaleomag_Py, StereoUtils_Py and AMS_Py
