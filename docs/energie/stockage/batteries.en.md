@@ -27,11 +27,11 @@ The main benefit for nuclear lies elsewhere: by smoothing the surplus, batteries
 
 ## How much does battery storage cost?
 
-In 2026, a large grid-connected battery installation in Europe costs about €300 to 450 per kWh of capacity for 2-hour batteries, all included: batteries, inverters, grid connection, civil works and fire safety. It is somewhat less for 4-hour batteries, and more for small installations. **1 GWh of storage therefore costs on the order of €300 to 450 million**, for a lifetime of about 15 years.
+In 2026, a large grid-connected battery installation in Europe costs about €120 to 200 per kWh of capacity for 2-hour batteries, all included: batteries, inverters, grid connection, civil works and fire safety. Prices have fallen sharply: according to the BloombergNEF survey, the average price of a turnkey system dropped by 31% in 2025, to $177/kWh in Europe ($73/kWh in China), and Ember uses €111/kWh in its European calculations. The actual cost depends mainly on the grid connection and on where the equipment comes from. It is somewhat less for 4-hour batteries, and more for small installations. **1 GWh of storage therefore costs on the order of €120 to 200 million**, for a lifetime of about 15 years.
 
-- The current French fleet (3.3 GWh) represents about €1 to 1.5 billion.
-- 100 GWh would cost €30 to 45 billion, and 450 GWh (to absorb the maximum day) €135 to 200 billion.
-- Relative to the electricity returned over 15 years, taking into account the utilization rate and 85% efficiency, the investment alone comes to about €100 to 150/MWh for 100 GWh, but €350 to 550/MWh for 450 GWh, excluding financing costs and maintenance. The larger the storage, the less it is used, and the more each stored MWh costs.
+- The current French fleet (3.3 GWh) represents about €0.4 to 0.7 billion.
+- 100 GWh would cost €12 to 20 billion, and 450 GWh (to absorb the maximum day) €55 to 90 billion.
+- Relative to the electricity returned over 15 years, taking into account the utilization rate and 85% efficiency, the investment alone comes to about €40 to 65/MWh for 100 GWh, but €140 to 245/MWh for 450 GWh, excluding financing costs and maintenance. The larger the storage, the less it is used, and the more each stored MWh costs.
 
 ## Technologies
 

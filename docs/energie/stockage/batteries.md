@@ -27,11 +27,11 @@ L'intérêt principal pour le nucléaire est ailleurs : en lissant l'excédent, 
 
 ## Combien coûte le stockage par batteries ?
 
-En 2026, une grande installation de batteries raccordée au réseau en Europe coûte environ 300 à 450 € par kWh de capacité pour des batteries de 2 heures, tout compris : batteries, onduleurs, raccordement, génie civil et sécurité incendie. C'est un peu moins pour des batteries de 4 heures, et plus pour les petites installations. **1 GWh de stockage coûte donc de l'ordre de 300 à 450 millions d'euros**, pour une durée de vie d'environ 15 ans.
+En 2026, une grande installation de batteries raccordée au réseau en Europe coûte environ 120 à 200 € par kWh de capacité pour des batteries de 2 heures, tout compris : batteries, onduleurs, raccordement, génie civil et sécurité incendie. Les prix ont fortement baissé : selon l'enquête de BloombergNEF, le prix moyen d'un système clé en main a reculé de 31 % en 2025, à 177 $/kWh en Europe (73 $/kWh en Chine), et Ember retient 111 €/kWh pour ses calculs européens. Le coût réel dépend surtout du raccordement et de l'origine des équipements. C'est un peu moins pour des batteries de 4 heures, et plus pour les petites installations. **1 GWh de stockage coûte donc de l'ordre de 120 à 200 millions d'euros**, pour une durée de vie d'environ 15 ans.
 
-- Le parc français actuel (3,3 GWh) représente environ 1 à 1,5 milliard d'euros.
-- 100 GWh coûteraient de 30 à 45 milliards d'euros, et 450 GWh (pour absorber le jour maximum) de 135 à 200 milliards d'euros.
-- Rapporté à l'électricité restituée sur 15 ans, en tenant compte du taux d'utilisation et d'un rendement de 85 %, le seul investissement revient à environ 100 à 150 €/MWh pour 100 GWh, mais à 350 à 550 €/MWh pour 450 GWh, sans compter les frais financiers ni l'entretien. Plus le stockage est grand, moins il est utilisé, et plus chaque MWh stocké coûte cher.
+- Le parc français actuel (3,3 GWh) représente environ 0,4 à 0,7 milliard d'euros.
+- 100 GWh coûteraient de 12 à 20 milliards d'euros, et 450 GWh (pour absorber le jour maximum) de 55 à 90 milliards d'euros.
+- Rapporté à l'électricité restituée sur 15 ans, en tenant compte du taux d'utilisation et d'un rendement de 85 %, le seul investissement revient à environ 40 à 65 €/MWh pour 100 GWh, mais à 140 à 245 €/MWh pour 450 GWh, sans compter les frais financiers ni l'entretien. Plus le stockage est grand, moins il est utilisé, et plus chaque MWh stocké coûte cher.
 
 ## Les technologies
 
