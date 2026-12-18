@@ -47,9 +47,9 @@ The 2022 comment describes these errors, site by site, in the datasets used by G
 
 [Download the 2022 comment (PDF, 3.8 MB)](/paleomagnetisme/articles/Roperch_2022_Comment_Gerritsen.pdf){ download }
 
-### The criticisms received
+### The criticisms of my comment
 
-For completeness, here is a summary of the criticisms made by the authors and by the reviewer.
+For completeness, here is a summary of the criticisms of **my comment** (not of the paper by Gerritsen et al.) made during its evaluation by G3: the reply by Gerritsen, Vaes and van Hinsbergen, and the report of the reviewer who assessed the comment.
 
 * **The expert's eye.** Both the authors and the reviewer considered that the comment misread the paper: Gerritsen et al. do not say that expertise is useless; on the contrary, they conclude that excluding unreliable directions relies on the expert's judgement rather than on statistical filters. Erroneous directions had been kept on purpose, to test whether these filters remove them.
 * **Examples rather than a demonstration.** The examples of errors detailed in the comment illustrate the expert's work but, in their view, do not show why several samples per site would be needed to obtain a precise paleomagnetic pole. The authors maintain that, for a pole, increasing the number of sites prevails even when erroneous directions are included (Figure 9 of their paper), because between-site scatter, due to secular variation, far exceeds within-site scatter.

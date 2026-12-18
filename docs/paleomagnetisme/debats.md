@@ -47,9 +47,9 @@ Le commentaire de 2022 détaille ces erreurs, site par site, dans les jeux de do
 
 [Télécharger le commentaire de 2022 (PDF, 3,8 Mo, en anglais)](/paleomagnetisme/articles/Roperch_2022_Comment_Gerritsen.pdf){ download }
 
-### Les critiques reçues
+### Les critiques de mon commentaire
 
-Pour être complet, voici un résumé des critiques formulées par les auteurs et par le relecteur.
+Pour être complet, voici un résumé des critiques adressées à **mon commentaire** (et non à l'article de Gerritsen et al.) lors de son évaluation par G3 : la réponse de Gerritsen, Vaes et van Hinsbergen, et le rapport du relecteur chargé d'évaluer le commentaire.
 
 * **Le regard de l'expert.** Les auteurs comme le relecteur estiment que le commentaire a mal lu l'article : Gerritsen et al. ne disent pas que l'expertise est inutile, ils concluent au contraire que l'exclusion des directions non fiables repose sur le jugement de l'expert, et non sur des filtres statistiques. Les directions erronées avaient été conservées volontairement, pour tester si ces filtres les éliminent.
 * **Des exemples plutôt qu'une démonstration.** Les exemples d'erreurs détaillés dans le commentaire illustrent le travail de l'expert, mais ne montrent pas, selon eux, en quoi plusieurs échantillons par site seraient nécessaires pour obtenir un pôle paléomagnétique précis. Les auteurs maintiennent que, pour un pôle, multiplier les sites l'emporte, même lorsque des directions erronées sont incluses (figure 9 de leur article), parce que la dispersion entre sites, due à la variation séculaire, dépasse largement la dispersion à l'intérieur des sites.
