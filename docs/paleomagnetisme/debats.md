@@ -14,9 +14,9 @@ Prélever plusieurs échantillons par site n'est pas une habitude héritée du p
 
 ### Un échantillon par site ?
 
-En 2022, Gerritsen, Vaes et van Hinsbergen ont proposé de modifier cette stratégie d'échantillonnage : prélever un grand nombre de sites, avec un seul échantillon par site, et renoncer aux filtres de qualité habituels et au regard de l'expert sur les données. Leur argument repose sur la réanalyse de quatre jeux de données publiés : laves de Turquie, de Mongolie, du graben d'Oslo et de la province volcanique d'Erebus en Antarctique.
+En 2022, Gerritsen, Vaes et van Hinsbergen ont proposé de modifier cette stratégie d'échantillonnage : prélever un grand nombre de sites, avec un seul échantillon par site, et renoncer aux filtres de qualité habituels, l'exclusion des données non fiables reposant alors sur le seul jugement de l'expert. Leur argument repose sur la réanalyse de quatre jeux de données publiés : laves de Turquie, de Mongolie, du graben d'Oslo et de la province volcanique d'Erebus en Antarctique.
 
-Cette proposition m'a paru contestable et j'ai rédigé en 2022 un commentaire, resté non publié, dont voici les principaux arguments.
+Cette proposition m'a paru contestable et j'ai soumis en mai 2022 un commentaire à la revue *Geochemistry, Geophysics, Geosystems* (G3). Il n'a pas été accepté pour publication : en août 2022, l'éditeur l'a rejeté en s'appuyant sur la réponse des auteurs et sur un rapport de relecture. Voici les principaux arguments du commentaire.
 
 **Les données ont été interprétées sans le regard de l'expert.** Les auteurs ont délibérément conservé des directions qu'un paléomagnéticien expérimenté écarterait immédiatement. Le résultat est un nombre élevé de sites très dispersés, absents des publications d'origine. Le cas de l'Antarctique est frappant : les directions de site publiées par Asefaw et al. (2021) sont très bien définies, alors que les mêmes données, reprises sans examen critique, donnent des cercles de confiance très larges (figure ci-dessous). L'écart vient surtout d'aimantations chimiques acquises au laboratoire pendant les expériences de paléointensité, qui n'ont pas été reconnues.
 
@@ -45,7 +45,18 @@ Sapienza et al. (2023) ont généralisé, par des simulations, l'idée qu'à eff
 
 Le commentaire de 2022 détaille ces erreurs, site par site, dans les jeux de données utilisés par Gerritsen et al. (2022) :
 
-[Télécharger le commentaire de 2022 (PDF, 1,8 Mo, en anglais)](/paleomagnetisme/articles/Roperch_2022_Comment_Gerritsen.pdf){ download }
+[Télécharger le commentaire de 2022 (PDF, 3,8 Mo, en anglais)](/paleomagnetisme/articles/Roperch_2022_Comment_Gerritsen.pdf){ download }
+
+### Les critiques reçues
+
+Pour être complet, voici un résumé des critiques formulées par les auteurs et par le relecteur.
+
+* **Le regard de l'expert.** Les auteurs comme le relecteur estiment que le commentaire a mal lu l'article : Gerritsen et al. ne disent pas que l'expertise est inutile, ils concluent au contraire que l'exclusion des directions non fiables repose sur le jugement de l'expert, et non sur des filtres statistiques. Les directions erronées avaient été conservées volontairement, pour tester si ces filtres les éliminent.
+* **Des exemples plutôt qu'une démonstration.** Les exemples d'erreurs détaillés dans le commentaire illustrent le travail de l'expert, mais ne montrent pas, selon eux, en quoi plusieurs échantillons par site seraient nécessaires pour obtenir un pôle paléomagnétique précis. Les auteurs maintiennent que, pour un pôle, multiplier les sites l'emporte, même lorsque des directions erronées sont incluses (figure 9 de leur article), parce que la dispersion entre sites, due à la variation séculaire, dépasse largement la dispersion à l'intérieur des sites.
+* **Des recommandations non quantifiées.** Le relecteur reproche surtout l'absence de justification quantitative des chiffres avancés (au moins 7 échantillons par site, 30 à 50 sites par pôle), et un texte trop qualitatif. Il reconnaît cependant que plusieurs échantillons par site aident à repérer les erreurs humaines, comme les erreurs d'orientation, et que certaines lithologies justifient d'en prélever plusieurs. Certains points du commentaire, comme les corrections structurales, lui paraissent sans lien direct avec le nombre d'échantillons par site.
+* **Les objectifs de l'étude.** Les auteurs rappellent que leurs recommandations ne visent que la détermination des pôles paléomagnétiques, et que d'autres objectifs (variation séculaire, rythme des éruptions) ou le manque de sites disponibles peuvent justifier plusieurs échantillons par site.
+
+Avec le recul, mon commentaire s'était sans doute trop concentré sur la critique des analyses des quatre exemples choisis par Gerritsen et al. (2022). Pour moi, les erreurs relevées dans ces jeux de données suffisaient à disqualifier la principale conclusion de l'article. Il aurait fallu montrer aussi, de façon quantitative, ce qu'apporte l'échantillonnage de plusieurs échantillons par site.
 
 ### En résumé
 

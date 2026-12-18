@@ -14,9 +14,9 @@ Taking several samples per site is not a habit inherited from the past. It is wh
 
 ### One sample per site?
 
-In 2022, Gerritsen, Vaes and van Hinsbergen proposed changing this sampling strategy: collect many sites with a single sample each, and give up the usual quality filters and the expert's eye on the data. Their argument relies on a reanalysis of four published datasets: lavas from Turkey, Mongolia, the Oslo Graben and the Erebus Volcanic Province in Antarctica.
+In 2022, Gerritsen, Vaes and van Hinsbergen proposed changing this sampling strategy: collect many sites with a single sample each, and give up the usual quality filters, the exclusion of unreliable data then relying solely on the expert's judgement. Their argument relies on a reanalysis of four published datasets: lavas from Turkey, Mongolia, the Oslo Graben and the Erebus Volcanic Province in Antarctica.
 
-I found this proposal questionable and wrote a comment in 2022, which remained unpublished. Here are its main arguments.
+I found this proposal questionable and submitted a comment to *Geochemistry, Geophysics, Geosystems* (G3) in May 2022. It was not accepted for publication: in August 2022 the Editor rejected it, on the basis of the authors' reply and of one review. Here are the main arguments of the comment.
 
 **The data were interpreted without an expert's eye.** The authors deliberately kept directions that an experienced paleomagnetist would immediately discard. The result is a large number of highly scattered sites that do not appear in the original publications. The Antarctic case is striking: the site directions published by Asefaw et al. (2021) are very well defined, whereas the same data, used without critical examination, give very large confidence circles (figure below). The difference is mainly due to chemical magnetizations acquired in the laboratory during paleointensity experiments, which were not recognized.
 
@@ -45,7 +45,18 @@ Sapienza et al. (2023) used simulations to generalize the idea that, for the sam
 
 The 2022 comment describes these errors, site by site, in the datasets used by Gerritsen et al. (2022):
 
-[Download the 2022 comment (PDF, 1.8 MB)](/paleomagnetisme/articles/Roperch_2022_Comment_Gerritsen.pdf){ download }
+[Download the 2022 comment (PDF, 3.8 MB)](/paleomagnetisme/articles/Roperch_2022_Comment_Gerritsen.pdf){ download }
+
+### The criticisms received
+
+For completeness, here is a summary of the criticisms made by the authors and by the reviewer.
+
+* **The expert's eye.** Both the authors and the reviewer considered that the comment misread the paper: Gerritsen et al. do not say that expertise is useless; on the contrary, they conclude that excluding unreliable directions relies on the expert's judgement rather than on statistical filters. Erroneous directions had been kept on purpose, to test whether these filters remove them.
+* **Examples rather than a demonstration.** The examples of errors detailed in the comment illustrate the expert's work but, in their view, do not show why several samples per site would be needed to obtain a precise paleomagnetic pole. The authors maintain that, for a pole, increasing the number of sites prevails even when erroneous directions are included (Figure 9 of their paper), because between-site scatter, due to secular variation, far exceeds within-site scatter.
+* **Unquantified recommendations.** The reviewer's main criticism was the lack of quantitative justification for the numbers put forward (at least 7 samples per site, 30 to 50 sites per pole), and a text that was too qualitative. The reviewer acknowledged, however, that several samples per site help to detect human errors such as orientation errors, and that some lithologies justify collecting several. Some points of the comment, such as structural corrections, seemed unrelated to the number of samples per site.
+* **The aims of the study.** The authors pointed out that their recommendations concern only the determination of paleomagnetic poles, and that other aims (secular variation, eruption rates) or a lack of available sites may justify several samples per site.
+
+In hindsight, my comment probably focused too much on criticizing the analyses of the four examples chosen by Gerritsen et al. (2022). To me, the errors found in these datasets were enough to disqualify the main conclusion of the paper. It should also have shown, quantitatively, what collecting several samples per site brings.
 
 ### In summary
 
