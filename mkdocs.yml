@@ -63,6 +63,7 @@ plugins:
             "Inversions de polarité en Polynésie": "Polarity reversals in French Polynesia"
             "Auto-inversion de l'aimantation": "Self-reversal of magnetization"
             "Les verres de Pica": "The Pica glasses"
+            "Débats et commentaires": "Debates and comments"
             "Birmanie et collision Inde-Asie": "Myanmar and the India–Asia collision"
             "Logiciels": "Software"
             "Photovoltaïque et nucléaire": "Solar power and nuclear"
@@ -118,6 +119,7 @@ nav:
       - "Conférence : la gyrorémanence": paleomagnetisme/gyroremanence.md
       - "Conférence : ASM induite par une IRM": paleomagnetisme/asm-irm.md
       - "Conférence : paléomagnétisme dans les Andes": paleomagnetisme/andes-latinmag.md
+      - Débats et commentaires: paleomagnetisme/debats.md
       - Publications: paleomagnetisme/publications.md
       - Données (MagIC): paleomagnetisme/donnees.md
       - Le chocolat est-il magnétique ?: paleomagnetisme/chocolat.md
