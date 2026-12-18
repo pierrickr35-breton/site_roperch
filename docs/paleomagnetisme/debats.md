@@ -65,6 +65,12 @@ Avec le recul, mon commentaire s'était sans doute trop concentré sur la critiq
 * Les échantillons aberrants doivent être identifiés et écartés, ce qui suppose plusieurs échantillons par site.
 * Pour un pôle paléomagnétique précis, 30 à 50 sites suffisent probablement, à condition qu'ils soient de véritables enregistrements indépendants du champ et que les corrections tectoniques soient bien documentées.
 
+### Pour conclure
+
+L'échantillonnage est la phase la plus importante d'une étude paléomagnétique, et souvent la plus difficile. Une mission de terrain coûte cher. L'accès aux affleurements est parfois difficile et demande des efforts physiques importants. Les sites où la lithologie se prête bien à l'enregistrement du champ (des argilites plutôt que des grès, par exemple) sont souvent peu nombreux. Aucun traitement statistique ne rattrape ensuite un échantillonnage mal conçu.
+
+Le risque est donc que l'article de Gerritsen et al. (2022) incite de jeunes chercheurs, encore peu expérimentés, à se contenter d'un échantillonnage limité. Il est tellement plus facile d'annoncer 70 sites avec seulement 70 échantillons !
+
 ### Références
 
 * Asefaw H., Tauxe L., Koppers A.A.P., Staudigel H. (2021). Four-dimensional paleomagnetic dataset: Plio-Pleistocene paleodirection and paleointensity results from the Erebus Volcanic Province, Antarctica. *Journal of Geophysical Research: Solid Earth*, 126, e2020JB020834. [doi:10.1029/2020JB020834](https://doi.org/10.1029/2020JB020834)

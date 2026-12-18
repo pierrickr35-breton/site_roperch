@@ -65,6 +65,12 @@ In hindsight, my comment probably focused too much on criticizing the analyses o
 * Outlying samples must be identified and discarded, which requires several samples per site.
 * For an accurate paleomagnetic pole, 30 to 50 sites are probably enough, provided they are truly independent records of the field and the tectonic corrections are well documented.
 
+### To conclude
+
+Sampling is the most important stage of a paleomagnetic study, and often the most difficult one. Fieldwork is expensive. Access to outcrops can be difficult and sometimes requires significant physical effort. Sites whose lithology is well suited to recording the field (mudstones rather than sandstones, for example) are often few. No statistical treatment can later make up for a poorly designed sampling.
+
+The risk, therefore, is that the paper by Gerritsen et al. (2022) encourages young researchers with little experience to settle for limited sampling. It is so much easier to report 70 sites with only 70 samples!
+
 ### References
 
 * Asefaw H., Tauxe L., Koppers A.A.P., Staudigel H. (2021). Four-dimensional paleomagnetic dataset: Plio-Pleistocene paleodirection and paleointensity results from the Erebus Volcanic Province, Antarctica. *Journal of Geophysical Research: Solid Earth*, 126, e2020JB020834. [doi:10.1029/2020JB020834](https://doi.org/10.1029/2020JB020834)
