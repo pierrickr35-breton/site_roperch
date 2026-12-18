@@ -61,7 +61,7 @@ In hindsight, my comment probably focused too much on criticizing the analyses o
 ### In summary
 
 * A well-defined site direction remains the building block of paleomagnetism.
-* Seven samples per site are probably a minimum for most studies; high-resolution secular variation studies and archaeomagnetic dating often require more.
+* Seven samples per site are probably a minimum for most studies; high-resolution secular variation studies and archaeomagnetic dating often require more. This number is probably empirical, but it stems from experience gained over some forty years of sampling: sites with 4 or 5 samples often did not allow a good determination of the characteristic magnetization, the primary component sometimes being well defined in only 2 or 3 samples.
 * Outlying samples must be identified and discarded, which requires several samples per site.
 * For an accurate paleomagnetic pole, 30 to 50 sites are probably enough, provided they are truly independent records of the field and the tectonic corrections are well documented.
 

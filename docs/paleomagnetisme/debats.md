@@ -61,7 +61,7 @@ Avec le recul, mon commentaire s'était sans doute trop concentré sur la critiq
 ### En résumé
 
 * Une direction de site bien définie reste la brique élémentaire du paléomagnétisme.
-* Sept échantillons par site constituent probablement un minimum pour la plupart des études ; les études de variation séculaire à haute résolution et la datation archéomagnétique en demandent souvent davantage.
+* Sept échantillons par site constituent probablement un minimum pour la plupart des études ; les études de variation séculaire à haute résolution et la datation archéomagnétique en demandent souvent davantage. Ce chiffre est sans doute empirique, mais il découle d'une expérience acquise au cours d'une quarantaine d'années d'échantillonnage : souvent, les sites de 4 ou 5 échantillons ne permettaient pas une bonne détermination de l'aimantation caractéristique, la composante primaire n'étant parfois bien définie que dans 2 ou 3 échantillons.
 * Les échantillons aberrants doivent être identifiés et écartés, ce qui suppose plusieurs échantillons par site.
 * Pour un pôle paléomagnétique précis, 30 à 50 sites suffisent probablement, à condition qu'ils soient de véritables enregistrements indépendants du champ et que les corrections tectoniques soient bien documentées.
 
