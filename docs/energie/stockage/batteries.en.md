@@ -8,7 +8,7 @@ The electricity surplus in France has a very regular rhythm: it appears mainly i
 
 - **In France:** the fleet of grid-connected batteries reached about 2.3 GW of power for 3.3 GWh of storable energy in September 2026 (Modo Energy), i.e. less than an hour and a half at full power on average; new sites are mostly planned for 2 hours. The largest installation, at Cernay-lès-Reims, is 240 MW for 480 MWh. Power increased by 77% in one year. About 14 GW of projects were in the grid connection queue at the end of 2025. These batteries are used today mainly to stabilize grid frequency, and still little to shift energy from noon to the evening.
 - **In Germany:** about 3.8 GW and 6.4 GWh of large grid batteries in September 2026, plus more than 20 GWh of home batteries combined with solar panels.
-- **Prices:** after years of decline, the price of stationary storage batteries rose in 2026, by about 23% for systems according to BloombergNEF, because of very strong global demand. Chinese LFP cells remain the cheapest, around $40/kWh.
+- **Prices:** after years of decline, the price of stationary storage batteries rose in 2026, by about 23% for storage racks ($89/kWh) according to BloombergNEF, because of very strong global demand. Chinese LFP cells remain the cheapest, at $58/kWh on average according to BloombergNEF.
 
 ## What could batteries do about load-following and curtailment?
 
@@ -50,6 +50,14 @@ The situation at the end of 2026:
 - **Sodium-ion:** Tiamat's gigafactory project near Amiens was suspended in 2026 for lack of funding; the company continues to have its cells manufactured in Asia. Chinese manufacturers, notably CATL, are announcing the move to mass production. Since 2024, BYD has offered a sodium-ion grid storage container (MC Cube-SIB, 2.3 MWh per 20-foot container, against about 5 MWh in LFP) and is building a plant planned for 30 GWh per year around 2027. Sodium is less dense than lithium, but this matters little for stationary storage; it avoids lithium and copes better with cold.
 - **Solid-state:** Blue Solutions (Bolloré group) is in difficulty. In September 2026, the group announced the end of production of Bluebus electric buses at Ergué-Gabéric (Finistère), which used its batteries, and 41 job cuts at Blue Solutions, "directly affected by the deep difficulties of the battery and automotive sectors in Europe". The company is pursuing its 4th-generation solid battery, but is looking for an investment partner to industrialize it: the gigafactory announced in the Grand Est region has no firm timetable. Saft (TotalEnergies) launched solid-state battery lines in Bordeaux in 2026.
 
+### Will sodium-ion be cheaper than LFP?
+
+In 2026, CATL and BYD clearly accelerated. In June, CATL unveiled its TENER Sodium storage system: over 30 MWh per installation, 15,000 cycles claimed (25 to 30 years of service) and over 92% of capacity retained at −20 °C, according to the manufacturer. First deliveries began in China, with a target of about 1 GWh by the end of 2026 and deliveries abroad from 2027. Orders are multiplying: 60 GWh over three years in China, and agreements of several GWh in Europe, still at the memorandum or project stage.
+
+But sodium-ion is **not yet cheaper** than LFP. According to BloombergNEF's December 2026 survey, a sodium-ion cell costs on average $80/kWh in China, against $58/kWh for an LFP cell. In a Chinese tender in autumn 2026 (Renqiu, Hebei), sodium-ion systems were bid at about 1.03 yuan/Wh, almost twice the LFP price (0.53 yuan/Wh). The $20/kWh figures circulating online are targets, not observed prices.
+
+Everything depends on the price of lithium. Sodium-ion uses abundant materials (sodium, iron, manganese); it becomes competitive when lithium is expensive. Lithium carbonate, which rose to about 200,000 yuan per tonne in spring 2026, fell back to around 85,000 yuan at the end of the year, below the break-even point for sodium (around 150,000 yuan per tonne according to analysts). The cost crossover is now expected around 2027-2029. In the long run, its claimed long life, cold tolerance and better fire safety make it the most promising technology for stationary storage, and a way to reduce dependence on lithium. But it will not lower the cost of storage in Europe for a few years.
+
 ## And European industry?
 
 Europe wanted to create its own cell industry so as not to depend on China. At the end of 2026, the picture is difficult:
@@ -63,4 +71,4 @@ Meanwhile, the cheapest LFP cells come from Chinese manufacturers, often based i
 
 ---
 
-*Data: RTE éCO2mix (2025 final, 2026 consolidated and real time). Daily surplus = daily sum of nuclear load-following (relative to the 3-day maximum) and estimated solar and wind curtailment. Sources: Modo Energy (French fleet, 2.3 GW and 3.3 GWh in September 2026; German fleet, third quarter 2026), BloombergNEF (battery prices, December 2026), installed cost estimates in Europe published by consultancies and specialist websites (2026), trade press for Tiamat, Blue Solutions, Saft, Northvolt/Lyten, ACC and Verkor.*
+*Data: RTE éCO2mix (2025 final, 2026 consolidated and real time). Daily surplus = daily sum of nuclear load-following (relative to the 3-day maximum) and estimated solar and wind curtailment. Sources: Modo Energy (French fleet, 2.3 GW and 3.3 GWh in September 2026; German fleet, third quarter 2026), BloombergNEF (battery prices, December 2026, including sodium-ion), CATL (TENER Sodium, June 2026), Renqiu tender (2026), installed cost estimates in Europe published by consultancies and specialist websites (2026), trade press for Tiamat, Blue Solutions, Saft, Northvolt/Lyten, ACC and Verkor.*
