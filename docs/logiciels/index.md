@@ -34,6 +34,12 @@ Trois programmes libres (licence MIT), écrits en Python 3. Ils fonctionnent sou
 
 Les instructions détaillées (en anglais) se trouvent sur la page GitHub de chaque programme. En résumé : installer Python 3, récupérer le programme avec `git clone` (ou télécharger le fichier zip), installer les bibliothèques indiquées avec `pip`, puis lancer `python3 app.py`. Les mises à jour se font avec `git pull`.
 
+Sous Windows, un manuel pas à pas décrit toute l'installation : Python, GitHub Desktop, environnement virtuel, bibliothèques, lancement d'un double clic et mises à jour. Il est adapté du manuel préparé au LAMP (Universidad de Chile).
+
+- [Manuel d'installation sous Windows (français, PDF)](installation/Manuel_installation_Windows_FR.pdf)
+- [Manual de instalación en Windows (español, PDF)](installation/Manual_instalacion_Windows_ES.pdf)
+- [Installation guide for Windows (English, PDF)](installation/Installation_guide_Windows_EN.pdf)
+
 ## Citer ces logiciels
 
 Chaque programme a un DOI Zenodo. Le DOI indiqué ci-dessus désigne toujours la dernière version ; la page Zenodo donne aussi le DOI de chaque version.
