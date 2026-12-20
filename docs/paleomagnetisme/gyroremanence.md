@@ -2,6 +2,8 @@
 
 *Importance des aimantations gyrorémanentes dans les roches*, Pierrick Roperch, Géosciences Rennes.
 
+Au cours de l'hiver 1984-1985, j'ai fait un séjour dans le laboratoire de John Shaw à Cardiff (pays de Galles) pour faire des déterminations de paléointensité par la méthode de Rolph et Shaw. Des aimantations parasites apparaissaient fréquemment au-dessus de 50 à 100 mT en désaimantation par champ alternatif. Pour l'époque, ce laboratoire était très moderne et original, grâce à l'ingéniosité de John Shaw et de l'ingénieur John Share. John Shaw m'avait fait confiance pour modifier les programmes d'acquisition de l'aimantation rémanente et surtout le contrôle du champ alternatif. J'ai ainsi pu réaliser des expériences originales d'acquisition incrémentale de GRM, avec des mesures après des désaimantations faites à des angles intermédiaires (5,4°, 9°, 18°, 45°, 63° et 90°). À ma connaissance, aucune publication n'a jamais repris ce type d'expérience. C'est dommage.
+
 La désaimantation par champ alternatif (AF) statique sur trois axes est la méthode la plus courante pour éliminer les composantes magnétiques des échantillons de roche. Elle est si répandue que l'une de ses principales limites, l'acquisition d'une aimantation gyrorémanente (GRM), est souvent ignorée.
 
 La conférence présente :

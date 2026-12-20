@@ -2,6 +2,8 @@
 
 *The importance of gyroremanent magnetizations in rocks*, Pierrick Roperch, Géosciences Rennes.
 
+In the winter of 1984-1985, I spent some time in John Shaw's laboratory in Cardiff (Wales) to determine paleointensities with the Rolph and Shaw method. Spurious magnetizations frequently appeared above 50 to 100 mT during alternating field demagnetization. For the time, this laboratory was very modern and original, thanks to the ingenuity of John Shaw and of the engineer John Share. John Shaw trusted me to modify the remanence acquisition programs and, above all, the control of the alternating field. This is how I was able to carry out original experiments on incremental GRM acquisition, with measurements after demagnetizations at intermediate angles (5.4°, 9°, 18°, 45°, 63° and 90°). As far as I know, no publication has ever repeated this kind of experiment. A pity.
+
 Static three-axis alternating field (AF) demagnetization is the most common method for removing magnetic components from rock samples. It is so widely used that one of its main limitations, the acquisition of gyroremanent magnetization (GRM), is often ignored.
 
 The talk covers:
