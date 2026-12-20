@@ -56,7 +56,7 @@ For completeness, here is a summary of the criticisms of **my comment** (not of 
 * **Unquantified recommendations.** The reviewer's main criticism was the lack of quantitative justification for the numbers put forward (at least 7 samples per site, 30 to 50 sites per pole), and a text that was too qualitative. The reviewer acknowledged, however, that several samples per site help to detect human errors such as orientation errors, and that some lithologies justify collecting several. Some points of the comment, such as structural corrections, seemed unrelated to the number of samples per site.
 * **The aims of the study.** The authors pointed out that their recommendations concern only the determination of paleomagnetic poles, and that other aims (secular variation, eruption rates) or a lack of available sites may justify several samples per site.
 
-In hindsight, my comment probably focused too much on criticizing the analyses of the four examples chosen by Gerritsen et al. (2022). To me, the errors found in these datasets were enough to disqualify the main conclusion of the paper. It should also have shown, quantitatively, what collecting several samples per site brings.
+In hindsight, my comment probably focused too much on criticizing the analyses of the four examples chosen by Gerritsen et al. (2022). To me, the errors found in these datasets highlighted the need to collect several samples per site. That alone was enough to undermine the main conclusion of the paper: with a single sample per site, you lose the ability to recognize errors. The comment should also have shown, quantitatively, what collecting several samples per site brings.
 
 ### In summary
 
