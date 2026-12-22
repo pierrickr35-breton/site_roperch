@@ -7,7 +7,7 @@ We are regularly approached to install photovoltaic panels, and information meet
 
 Energy policy is decided at national level, but local authorities, associations and individuals often favour local initiatives. How can these individual choices be reconciled with the operation of the national grid?
 
-France and Germany have made opposite choices. French electricity generation is almost entirely low-carbon thanks to nuclear power. Germany closed its reactors and bet on renewables. This site compares the generation data of these two countries and of a few European neighbours to shed light on several questions:
+France and Germany have made opposite choices. French electricity generation is almost entirely low-carbon thanks to nuclear power. Germany closed its reactors and bet on renewables. This site [compares the generation data of these two countries](france-allemagne/comparaison.md) and of a few European neighbours to shed light on several questions:
 
 * Should solar panels be installed in France when generation already exceeds demand in summer?
 * Can solar and wind be integrated into an electricity system that is already low-carbon and dominated by nuclear?
@@ -16,6 +16,9 @@ France and Germany have made opposite choices. French electricity generation is 
 * How can heating and transport, the main consumers of fossil energy, be electrified efficiently?
 * Does self-consumption have a cost for society?
 * Why not use surpluses to produce hydrogen or to store electricity?
+
+!!! tip "See also: the detailed France – Germany comparison"
+    One page shows, quarter-hour by quarter-hour since September 2024, the consumption and generation of both countries: solar, wind, fossil sources, nuclear, hydropower, biomass and exchanges. It is the best way to see what annual averages hide. [See the France – Germany comparison](france-allemagne/comparaison.md).
 
 ## Main findings
 

@@ -7,7 +7,7 @@ Nous sommes régulièrement démarchés pour installer des panneaux photovoltaï
 
 La politique énergétique se décide à l'échelle nationale, mais les collectivités, les associations et les particuliers privilégient souvent des initiatives locales. Comment articuler ces choix individuels avec le fonctionnement du réseau national ?
 
-La France et l'Allemagne ont fait des choix opposés. La production d'électricité française est presque entièrement décarbonée grâce au nucléaire. L'Allemagne a fermé ses réacteurs et misé sur les énergies renouvelables. Ce site compare les données de production de ces deux pays et de quelques voisins européens pour éclairer plusieurs questions :
+La France et l'Allemagne ont fait des choix opposés. La production d'électricité française est presque entièrement décarbonée grâce au nucléaire. L'Allemagne a fermé ses réacteurs et misé sur les énergies renouvelables. Ce site [compare les données de production de ces deux pays](france-allemagne/comparaison.md) et de quelques voisins européens pour éclairer plusieurs questions :
 
 * Faut-il installer des panneaux solaires en France alors que la production dépasse déjà la demande en été ?
 * Peut-on intégrer le solaire et l'éolien dans un système électrique déjà décarboné et dominé par le nucléaire ?
@@ -16,6 +16,9 @@ La France et l'Allemagne ont fait des choix opposés. La production d'électrici
 * Comment électrifier efficacement le chauffage et les transports, principaux consommateurs d'énergie fossile ?
 * L'autoconsommation a-t-elle un coût pour la collectivité ?
 * Pourquoi ne pas utiliser les excédents pour produire de l'hydrogène ou stocker l'électricité ?
+
+!!! tip "À voir : la comparaison détaillée France – Allemagne"
+    Une page montre, quart d'heure par quart d'heure depuis septembre 2024, la consommation et la production des deux pays : solaire, éolien, sources fossiles, nucléaire, hydraulique, biomasse et échanges. C'est la meilleure façon de voir ce que cachent les moyennes annuelles. [Voir la comparaison France – Allemagne](france-allemagne/comparaison.md).
 
 ## Principaux constats
 

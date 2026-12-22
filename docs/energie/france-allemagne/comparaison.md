@@ -34,7 +34,7 @@ En 2024, il n'y a plus d'énergie nucléaire. L'électricité d'origine fossile 
 
 [Evolution de la part du nucléaire et du renouvelable (éolien + solaire) en Allemagne de 2003 à 2024](fin-nucleaire.md)
 
-**Comparaison détaillée des systèmes de production électrique en France et en Allemagne pour la période allant de Septembre 2024 à Décembre 202** **6** **.**
+**Comparaison détaillée des systèmes de production électrique en France et en Allemagne pour la période allant de septembre 2024 à décembre 2026.**
 
 Analyser les données de production électrique en ne prenant en compte que les valeurs annuelles, et les représenter uniquement sous la forme de diagrammes en camembert, ne permet pas de rendre compte de la complexité d'un tel système. Cela est particulièrement vrai pour la gestion de l'intermittence des énergies renouvelables. Le travail des électriciens, qui maintiennent en permanence l'équilibre entre production et consommation, est d'ailleurs remarquable.
 
