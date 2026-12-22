@@ -1,6 +1,6 @@
 # El Niño 2026 off Peru and Chile: comparison with 1982 and 1997
 
-*Report, December 2026. Sea surface temperature OISST v2.1 (NOAA), monthly, 0.25° grid. Rainfall and air temperature: station measurements, up to 21 December 2026.*
+*Report, December 2026. Sea surface temperature OISST v2.1 (NOAA), monthly, 0.25° grid. Rainfall and air temperature: station measurements, up to 21 December 2026. [Versión en español](/climat/el-nino-2026-es/).*
 
 ## 1. The question
 

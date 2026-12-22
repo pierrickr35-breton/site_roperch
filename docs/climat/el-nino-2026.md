@@ -1,6 +1,6 @@
 # El Niño 2026 au large du Pérou et du Chili : comparaison avec 1982 et 1997
 
-*Compte rendu, décembre 2026. Température de surface de la mer OISST v2.1 (NOAA), mensuelle, maille de 0,25°. Pluies et températures de l'air : mesures de stations, jusqu'au 21 décembre 2026.*
+*Compte rendu, décembre 2026. Température de surface de la mer OISST v2.1 (NOAA), mensuelle, maille de 0,25°. Pluies et températures de l'air : mesures de stations, jusqu'au 21 décembre 2026. [Versión en español](el-nino-2026-es.md).*
 
 ## 1. La question
 
