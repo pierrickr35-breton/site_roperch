@@ -1,6 +1,6 @@
 # El Niño 2026 au large du Pérou et du Chili : comparaison avec 1982 et 1997
 
-*Compte rendu, décembre 2026. Température de surface de la mer OISST v2.1 (NOAA), mensuelle, maille de 0,25°.*
+*Compte rendu, décembre 2026. Température de surface de la mer OISST v2.1 (NOAA), mensuelle, maille de 0,25°. Pluies : stations du SENAMHI et des aéroports, jusqu'au 21 décembre 2026.*
 
 ## 1. La question
 
@@ -43,8 +43,29 @@ On regarde l'anomalie de température de la mer entre 10°N et 30°S, de la côt
 
 ---
 
-## 3. Limites
+## 3. Les pluies sur la côte nord du Pérou
 
-- On ne compare que trois mois. Les El Niño de 1982-83 et de 1997-98 ont culminé plus tard, en décembre-janvier, et celui de 1982-83 est resté fort près de la côte jusqu'au milieu de 1983. Le maximum de 2026 n'est peut-être pas encore atteint.
+Cette côte est un désert : en année normale, il n'y pleut presque pas. Les grands El Niño y apportent des pluies diluviennes. On compare ici la pluie cumulée depuis le 1er octobre dans trois villes de l'extrême nord, à partir de mesures de stations.
+
+![Pluie cumulée depuis le 1er octobre à Tumbes, Talara et Piura en 1982-83, 1997-98 et 2026-27](img/cumul_pluie_el_nino_fr.png)
+
+**Pluie du 1er octobre au 21 décembre :**
+
+| | Tumbes | Talara | Piura |
+|---|---|---|---|
+| 1982 | 98 mm | 0 mm (incomplet) | 15 mm |
+| 1997 | 438 mm | 40 mm | 69 mm |
+| 2026 | **989 mm** | **339 mm** | **332 mm** |
+
+- **Les pluies de 2026 sont très en avance.** En 1997-98, de tels cumuls n'ont été atteints qu'en janvier.
+- **Les fortes pluies restent limitées à l'extrême nord.** Plus au sud, on n'a relevé depuis le 1er octobre que 25 mm à Chiclayo et 9 mm à Trujillo.
+- **Cette avance ne donne pas le total de la saison.** En 1982-83, il n'était presque rien tombé fin décembre, et la saison a pourtant dépassé 2 000 mm à Piura.
+
+---
+
+## 4. Limites
+
+- Pour la mer, on ne compare que trois mois. Les El Niño de 1982-83 et de 1997-98 ont culminé plus tard, en décembre-janvier, et celui de 1982-83 est resté fort près de la côte jusqu'au milieu de 1983. Le maximum de 2026 n'est peut-être pas encore atteint.
 - La normale 1991-2020 est un peu plus chaude que celle des années 1980, ce qui réduit légèrement les anomalies de 1982 par rapport à une normale de l'époque. L'effet est faible dans cette région, où la mer s'est peu réchauffée.
-- La température de la mer ne dit pas tout des effets d'El Niño. Les pluies sur la côte du Pérou, qui font les dégâts, n'ont pas été analysées ici. Les pluies diluviennes y sont attendues plutôt entre décembre et mars ; compte tenu des températures de la mer observées, on peut s'attendre au pire.
+- La température de la mer ne dit pas tout des effets d'El Niño. Ce sont les pluies sur la côte du Pérou qui font les dégâts. Les plus fortes y sont attendues plutôt entre décembre et mars ; compte tenu des températures de la mer observées, on peut s'attendre au pire.
+- Les pluies de 2026 viennent des messages météo des aéroports, qui ne sont pas validés. Celles de 1997-98 viennent des mêmes aéroports (archive de la NOAA). Celles de 1982-83 viennent de stations voisines du SENAMHI, le service météorologique péruvien, à Tumbes et à Piura, et de l'aéroport à Talara. Les jours sans mesure comptent pour zéro.

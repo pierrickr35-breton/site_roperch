@@ -1,6 +1,6 @@
 # El Niño 2026 off Peru and Chile: comparison with 1982 and 1997
 
-*Report, December 2026. Sea surface temperature OISST v2.1 (NOAA), monthly, 0.25° grid.*
+*Report, December 2026. Sea surface temperature OISST v2.1 (NOAA), monthly, 0.25° grid. Rainfall: SENAMHI and airport stations, up to 21 December 2026.*
 
 ## 1. The question
 
@@ -43,8 +43,29 @@ We look at the sea temperature anomaly between 10°N and 30°S, from the coast t
 
 ---
 
-## 3. Limitations
+## 3. Rainfall on the northern coast of Peru
 
-- Only three months are compared. The 1982-83 and 1997-98 El Niño events peaked later, in December-January, and the 1982-83 event remained strong near the coast until mid-1983. The 2026 maximum may not have been reached yet.
+This coast is a desert: in a normal year, it hardly rains there. Major El Niño events bring torrential rain. Here we compare the rainfall accumulated since 1 October in three cities of the far north, using station measurements.
+
+![Cumulative rainfall since 1 October at Tumbes, Talara and Piura in 1982-83, 1997-98 and 2026-27](img/cumul_pluie_el_nino_en.png)
+
+**Rainfall from 1 October to 21 December:**
+
+| | Tumbes | Talara | Piura |
+|---|---|---|---|
+| 1982 | 98 mm | 0 mm (incomplete) | 15 mm |
+| 1997 | 438 mm | 40 mm | 69 mm |
+| 2026 | **989 mm** | **339 mm** | **332 mm** |
+
+- **The 2026 rains are well ahead.** In 1997-98, such totals were only reached in January.
+- **Heavy rain is still confined to the far north.** Further south, only 25 mm at Chiclayo and 9 mm at Trujillo have been recorded since 1 October.
+- **This lead does not tell us the season total.** In 1982-83, almost nothing had fallen by late December, yet the season exceeded 2,000 mm at Piura.
+
+---
+
+## 4. Limitations
+
+- For the sea, only three months are compared. The 1982-83 and 1997-98 El Niño events peaked later, in December-January, and the 1982-83 event remained strong near the coast until mid-1983. The 2026 maximum may not have been reached yet.
 - The 1991-2020 normal is slightly warmer than that of the 1980s, which slightly reduces the 1982 anomalies compared with a normal of that time. The effect is small in this region, where the sea has warmed little.
-- Sea temperature does not tell the whole story of El Niño's impacts. Rainfall on the Peruvian coast, which causes the damage, was not analysed here. Torrential rains are expected there mainly between December and March; given the sea temperatures observed, the worst may be expected.
+- Sea temperature does not tell the whole story of El Niño's impacts. It is rainfall on the Peruvian coast that causes the damage. The heaviest rain is expected there mainly between December and March; given the sea temperatures observed, the worst may be expected.
+- The 2026 rainfall comes from airport weather reports, which are not validated. The 1997-98 values come from the same airports (NOAA archive). Those of 1982-83 come from nearby stations of SENAMHI, the Peruvian weather service, at Tumbes and Piura, and from the airport at Talara. Days without a measurement count as zero.
