@@ -53,10 +53,32 @@ NOTES = {
     "Perou": (
         "Séries issues de la réanalyse ERA5 (Open-Meteo), et non de mesures en station. "
         "Sur la côte, les pluies y sont nettement surestimées ; voir la page "
-        "[El Niño 2026](../el-nino-2026.md) pour les pluies mesurées.",
+        "[El Niño 2026](../el-nino-2026.md) pour les pluies mesurées. Dans les Andes et en Amazonie, "
+        "les températures maximales sont sous-estimées de 2 à 6 °C.",
         "These series come from the ERA5 reanalysis (Open-Meteo), not from station measurements. "
         "On the coast, they strongly overestimate rainfall; see the "
-        "[El Niño 2026](../el-nino-2026.md) page for measured rainfall."),
+        "[El Niño 2026](../el-nino-2026.md) page for measured rainfall. In the Andes and Amazonia, "
+        "maximum temperatures are underestimated by 2 to 6 °C."),
+    "Espagne": (
+        "Séries issues de la réanalyse ERA5 (Open-Meteo), et non de mesures en station. "
+        "Les températures maximales y sont en général sous-estimées, d'environ 1 °C en moyenne.",
+        "These series come from the ERA5 reanalysis (Open-Meteo), not from station measurements. "
+        "They generally underestimate maximum temperatures, by about 1 °C on average."),
+    "Irlande": (
+        "Séries issues de la réanalyse ERA5 (Open-Meteo), et non de mesures en station. "
+        "Les températures maximales y sont en général sous-estimées, d'environ 1 °C en moyenne.",
+        "These series come from the ERA5 reanalysis (Open-Meteo), not from station measurements. "
+        "They generally underestimate maximum temperatures, by about 1 °C on average."),
+    "Islande": (
+        "Séries issues de la réanalyse ERA5 (Open-Meteo), et non de mesures en station. "
+        "Les températures maximales y sont en général sous-estimées, de 1 à 3 °C en moyenne, et les pluies peuvent y être surestimées.",
+        "These series come from the ERA5 reanalysis (Open-Meteo), not from station measurements. "
+        "They generally underestimate maximum temperatures, by 1 to 3 °C on average, and may overestimate rainfall."),
+    "Sahara": (
+        "Séries issues de la réanalyse ERA5 (Open-Meteo), et non de mesures en station. "
+        "Les températures maximales y sont en général sous-estimées, de 1 à 3 °C en moyenne. Les fortes pluies des années 1960 à Assouan, Kharga, Dongola et Wadi Halfa ne sont pas crédibles.",
+        "These series come from the ERA5 reanalysis (Open-Meteo), not from station measurements. "
+        "They generally underestimate maximum temperatures, by 1 to 3 °C on average. The heavy rains of the 1960s at Aswan, Kharga, Dongola and Wadi Halfa are not credible."),
 }
 TYPES = [  # (suffixe, clé, légende)
     ("_plot_temp-1.jpg", "temp", "Températures"),
