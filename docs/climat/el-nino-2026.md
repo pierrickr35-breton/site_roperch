@@ -81,6 +81,28 @@ La mer chaude réchauffe aussi l'air de la côte, bien au-delà du nord du Péro
 | 1997 | 22,4 °C | 21,0 °C | 18,6 °C | 14,0 °C |
 | 2026 | **26,3 °C** | **23,6 °C** | **21,1 °C** | **17,0 °C** |
 
+### La chaleur humide
+
+L'air de la côte est aussi très humide, et c'est ce qui le rend pénible : la sueur s'évapore mal et refroidit moins le corps. On le mesure par la **température du thermomètre mouillé**, la plus basse que l'évaporation permette d'atteindre. Nous l'avons calculée avec la température et le point de rosée des messages météo des aéroports.
+
+**Température du thermomètre mouillé, moyenne des maximums quotidiens du 1er au 21 décembre :**
+
+| | 2026 | Moyenne 2015-2025 | Année la plus élevée de 2015-2025 | Valeur la plus haute en décembre 2026 |
+|---|---|---|---|---|
+| Tumbes | **27,2 °C** | 23,5 °C | 25,5 °C | 27,9 °C |
+| Talara | **26,5 °C** | 21,7 °C | 23,2 °C | 27,2 °C |
+| Piura | **26,8 °C** | 22,0 °C\* | 23,1 °C\* | 27,7 °C |
+| Chiclayo | **25,8 °C** | 20,3 °C | 21,9 °C | 26,3 °C |
+| Trujillo | **26,4 °C** | 18,9 °C | 20,3 °C | 27,0 °C |
+| Lima | **24,8 °C** | 19,2 °C | 20,0 °C | 25,3 °C |
+
+\* À Piura, trois années seulement.
+
+- **Ces valeurs sont très inhabituelles pour un mois de décembre.** Trujillo dépasse la moyenne de 7,5 °C, Lima de 5,6 °C. À Lima, le 20 décembre a dépassé tout ce qui a été mesuré de 2015 à 2025, été compris.
+- **Les nuits soulagent peu.** Entre minuit et 6 h, le thermomètre mouillé reste vers 25 °C de Talara à Trujillo et 24 °C à Lima.
+- **On reste loin des extrêmes mondiaux.** La limite théorique de survie est de 35 °C pendant plusieurs heures ; quelques stations côtières subtropicales l'ont [déjà atteinte brièvement](https://pmc.ncbi.nlm.nih.gov/articles/PMC7209987). Des essais sur de jeunes adultes en bonne santé situent la limite réelle [plus bas, vers 30-31 °C](https://pmc.ncbi.nlm.nih.gov/articles/PMC8799385) en air chaud et humide. La côte du Pérou est encore 3 °C environ sous ce niveau dans l'extrême nord, et plus de 5 °C à Lima. Les personnes âgées ou malades sont vulnérables bien avant.
+- **La saison la plus chaude est à venir**, en février-mars. Si la mer reste aussi chaude, ces valeurs peuvent encore monter.
+
 ---
 
 ## 5. Limites
@@ -90,3 +112,4 @@ La mer chaude réchauffe aussi l'air de la côte, bien au-delà du nord du Péro
 - La température de la mer ne dit pas tout des effets d'El Niño. Ce sont les pluies sur la côte du Pérou qui font les dégâts. Les plus fortes y sont attendues plutôt entre décembre et mars ; compte tenu des températures de la mer observées, on peut s'attendre au pire.
 - Les pluies de 2026 viennent des messages météo des aéroports, qui ne sont pas validés. Celles de 1997-98 viennent des mêmes aéroports (archive de la NOAA). Celles de 1982-83 viennent de stations voisines du SENAMHI, le service météorologique péruvien, à Tumbes et à Piura, et de l'aéroport à Talara. Les jours sans mesure comptent pour zéro.
 - Au Pérou, les températures de l'air de 2026 viennent des messages météo des aéroports, qui ne sont pas validés, et la normale repose parfois sur peu d'années : 8 à Lima pour les maximales. Au Chili, la série de Caldera ne commence qu'en 2005. La cohérence de la tendance avec les données officielles des stations du Chili confirme cependant la réalité des anomalies.
+- La chaleur humide est calculée avec des températures et des points de rosée arrondis au degré, d'où une incertitude de 0,5 à 1 °C. Les aéroports sont ventilés par la brise de mer : dans les maisons, la situation peut être pire.

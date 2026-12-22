@@ -81,6 +81,28 @@ The warm sea also heats the air along the coast, well beyond northern Peru. The 
 | 1997 | 22.4 °C | 21.0 °C | 18.6 °C | 14.0 °C |
 | 2026 | **26.3 °C** | **23.6 °C** | **21.1 °C** | **17.0 °C** |
 
+### Humid heat
+
+The air along the coast is also very humid, which is what makes it hard to bear: sweat evaporates poorly and cools the body less. This is measured by the **wet-bulb temperature**, the lowest that evaporation can reach. We calculated it from the temperature and dew point in the airport weather reports.
+
+**Wet-bulb temperature, mean of daily maxima from 1 to 21 December:**
+
+| | 2026 | 2015-2025 mean | Highest year of 2015-2025 | Highest value in December 2026 |
+|---|---|---|---|---|
+| Tumbes | **27.2 °C** | 23.5 °C | 25.5 °C | 27.9 °C |
+| Talara | **26.5 °C** | 21.7 °C | 23.2 °C | 27.2 °C |
+| Piura | **26.8 °C** | 22.0 °C\* | 23.1 °C\* | 27.7 °C |
+| Chiclayo | **25.8 °C** | 20.3 °C | 21.9 °C | 26.3 °C |
+| Trujillo | **26.4 °C** | 18.9 °C | 20.3 °C | 27.0 °C |
+| Lima | **24.8 °C** | 19.2 °C | 20.0 °C | 25.3 °C |
+
+\* At Piura, only three years.
+
+- **These values are very unusual for December.** Trujillo is 7.5 °C above the mean, Lima 5.6 °C. At Lima, 20 December exceeded everything measured from 2015 to 2025, summers included.
+- **Nights bring little relief.** Between midnight and 6 am, the wet-bulb temperature stays around 25 °C from Talara to Trujillo and 24 °C at Lima.
+- **This is still far from the world's extremes.** The theoretical survival limit is 35 °C for several hours; a few subtropical coastal stations have [already reached it briefly](https://pmc.ncbi.nlm.nih.gov/articles/PMC7209987). Tests on healthy young adults place the real limit [lower, around 30-31 °C](https://pmc.ncbi.nlm.nih.gov/articles/PMC8799385) in warm, humid air. The coast of Peru is still about 3 °C below this level in the far north, and more than 5 °C below it at Lima. Elderly or ill people are vulnerable well before that.
+- **The hottest season is still to come**, in February-March. If the sea stays this warm, these values may rise further.
+
 ---
 
 ## 5. Limitations
@@ -90,3 +112,4 @@ The warm sea also heats the air along the coast, well beyond northern Peru. The 
 - Sea temperature does not tell the whole story of El Niño's impacts. It is rainfall on the Peruvian coast that causes the damage. The heaviest rain is expected there mainly between December and March; given the sea temperatures observed, the worst may be expected.
 - The 2026 rainfall comes from airport weather reports, which are not validated. The 1997-98 values come from the same airports (NOAA archive). Those of 1982-83 come from nearby stations of SENAMHI, the Peruvian weather service, at Tumbes and Piura, and from the airport at Talara. Days without a measurement count as zero.
 - In Peru, the 2026 air temperatures come from airport weather reports, which are not validated, and the normal is sometimes based on few years: 8 at Lima for maxima. In Chile, the Caldera series only starts in 2005. However, the consistency of the trend with the official data from the Chilean stations confirms that the anomalies are real.
+- Humid heat is calculated from temperatures and dew points rounded to the degree, hence an uncertainty of 0.5 to 1 °C. Airports are ventilated by the sea breeze: inside houses, conditions may be worse.
