@@ -1,6 +1,6 @@
 # El Niño 2026 off Peru and Chile: comparison with 1982 and 1997
 
-*Report, December 2026. Sea surface temperature OISST v2.1 (NOAA), monthly, 0.25° grid. Rainfall: SENAMHI and airport stations, up to 21 December 2026.*
+*Report, December 2026. Sea surface temperature OISST v2.1 (NOAA), monthly, 0.25° grid. Rainfall and air temperature: station measurements, up to 21 December 2026.*
 
 ## 1. The question
 
@@ -63,9 +63,30 @@ This coast is a desert: in a normal year, it hardly rains there. Major El Niño 
 
 ---
 
-## 4. Limitations
+## 4. Heat along the coast, from Peru to Chile
+
+The warm sea also heats the air along the coast, well beyond northern Peru. The map shows how far temperatures from 1 to 21 December 2026 were from the 1991-2020 normal at 12 stations, from Tumbes to Santo Domingo, near Valparaíso.
+
+![Departure from normal of minimum and maximum temperatures, 1-21 December 2026, from Tumbes to Santo Domingo](img/anomalies_decembre_en.png)
+
+- **Nights are the warmest in the series at all 12 stations** for this time of year. The departure reaches +9.4 °C at Trujillo and +8.2 °C at Chiclayo. It is still +4.5 °C at La Serena, at 30° south.
+- **Days are also the warmest at 8 stations**, from Chiclayo to La Serena, with up to +6.2 °C at Trujillo. The departure is smaller in the far north, where it is already hot in a normal year.
+- **2026 clearly exceeds 1997**, especially at night:
+
+**Mean minimum temperature from 1 to 21 December:**
+
+| | Trujillo | Arica | Antofagasta | La Serena |
+|---|---|---|---|---|
+| 1991-2020 normal | 16.9 °C | 18.2 °C | 15.9 °C | 12.5 °C |
+| 1997 | 22.4 °C | 21.0 °C | 18.6 °C | 14.0 °C |
+| 2026 | **26.3 °C** | **23.6 °C** | **21.1 °C** | **17.0 °C** |
+
+---
+
+## 5. Limitations
 
 - For the sea, only three months are compared. The 1982-83 and 1997-98 El Niño events peaked later, in December-January, and the 1982-83 event remained strong near the coast until mid-1983. The 2026 maximum may not have been reached yet.
 - The 1991-2020 normal is slightly warmer than that of the 1980s, which slightly reduces the 1982 anomalies compared with a normal of that time. The effect is small in this region, where the sea has warmed little.
 - Sea temperature does not tell the whole story of El Niño's impacts. It is rainfall on the Peruvian coast that causes the damage. The heaviest rain is expected there mainly between December and March; given the sea temperatures observed, the worst may be expected.
 - The 2026 rainfall comes from airport weather reports, which are not validated. The 1997-98 values come from the same airports (NOAA archive). Those of 1982-83 come from nearby stations of SENAMHI, the Peruvian weather service, at Tumbes and Piura, and from the airport at Talara. Days without a measurement count as zero.
+- In Peru, the 2026 air temperatures come from airport weather reports, which are not validated, and the normal is sometimes based on few years: 8 at Lima for maxima. In Chile, the Caldera series only starts in 2005. However, the consistency of the trend with the validated data from the Chilean stations confirms that the anomalies are real.

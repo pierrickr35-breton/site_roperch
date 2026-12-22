@@ -1,6 +1,6 @@
 # El Niño 2026 au large du Pérou et du Chili : comparaison avec 1982 et 1997
 
-*Compte rendu, décembre 2026. Température de surface de la mer OISST v2.1 (NOAA), mensuelle, maille de 0,25°. Pluies : stations du SENAMHI et des aéroports, jusqu'au 21 décembre 2026.*
+*Compte rendu, décembre 2026. Température de surface de la mer OISST v2.1 (NOAA), mensuelle, maille de 0,25°. Pluies et températures de l'air : mesures de stations, jusqu'au 21 décembre 2026.*
 
 ## 1. La question
 
@@ -63,9 +63,30 @@ Cette côte est un désert : en année normale, il n'y pleut presque pas. Les gr
 
 ---
 
-## 4. Limites
+## 4. La chaleur sur la côte, du Pérou au Chili
+
+La mer chaude réchauffe aussi l'air de la côte, bien au-delà du nord du Pérou. La carte montre l'écart à la normale 1991-2020 des températures du 1er au 21 décembre 2026, dans 12 stations, de Tumbes à Santo Domingo, près de Valparaíso.
+
+![Écart à la normale des températures minimales et maximales du 1er au 21 décembre 2026, de Tumbes à Santo Domingo](img/anomalies_decembre_fr.png)
+
+- **Les nuits sont les plus chaudes de la série dans les 12 stations** pour cette période de l'année. L'écart atteint +9,4 °C à Trujillo et +8,2 °C à Chiclayo. Il est encore de +4,5 °C à La Serena, à 30° de latitude sud.
+- **Les journées sont aussi les plus chaudes dans 8 stations**, de Chiclayo à La Serena, avec jusqu'à +6,2 °C à Trujillo. L'écart est plus faible dans l'extrême nord, où il fait déjà chaud en année normale.
+- **2026 dépasse nettement 1997**, surtout la nuit :
+
+**Température minimale moyenne du 1er au 21 décembre :**
+
+| | Trujillo | Arica | Antofagasta | La Serena |
+|---|---|---|---|---|
+| Normale 1991-2020 | 16,9 °C | 18,2 °C | 15,9 °C | 12,5 °C |
+| 1997 | 22,4 °C | 21,0 °C | 18,6 °C | 14,0 °C |
+| 2026 | **26,3 °C** | **23,6 °C** | **21,1 °C** | **17,0 °C** |
+
+---
+
+## 5. Limites
 
 - Pour la mer, on ne compare que trois mois. Les El Niño de 1982-83 et de 1997-98 ont culminé plus tard, en décembre-janvier, et celui de 1982-83 est resté fort près de la côte jusqu'au milieu de 1983. Le maximum de 2026 n'est peut-être pas encore atteint.
 - La normale 1991-2020 est un peu plus chaude que celle des années 1980, ce qui réduit légèrement les anomalies de 1982 par rapport à une normale de l'époque. L'effet est faible dans cette région, où la mer s'est peu réchauffée.
 - La température de la mer ne dit pas tout des effets d'El Niño. Ce sont les pluies sur la côte du Pérou qui font les dégâts. Les plus fortes y sont attendues plutôt entre décembre et mars ; compte tenu des températures de la mer observées, on peut s'attendre au pire.
 - Les pluies de 2026 viennent des messages météo des aéroports, qui ne sont pas validés. Celles de 1997-98 viennent des mêmes aéroports (archive de la NOAA). Celles de 1982-83 viennent de stations voisines du SENAMHI, le service météorologique péruvien, à Tumbes et à Piura, et de l'aéroport à Talara. Les jours sans mesure comptent pour zéro.
+- Au Pérou, les températures de l'air de 2026 viennent des messages météo des aéroports, qui ne sont pas validés, et la normale repose parfois sur peu d'années : 8 à Lima pour les maximales. Au Chili, la série de Caldera ne commence qu'en 2005. La cohérence de la tendance avec les données validées des stations du Chili confirme cependant la réalité des anomalies.
