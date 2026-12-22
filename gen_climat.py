@@ -48,6 +48,16 @@ LEGENDES_EN = {
     "temp": "Temperature", "tmaxmin": "Maximum and minimum temperature", "pluie": "Rainfall",
     "pdf_temp": "Temperature summary (PDF)", "pdf_pluie": "Rainfall summary (PDF)",
 }
+# note affichée en haut de certaines pages : (français, anglais)
+NOTES = {
+    "Perou": (
+        "Séries issues de la réanalyse ERA5 (Open-Meteo), et non de mesures en station. "
+        "Sur la côte, les pluies y sont nettement surestimées ; voir la page "
+        "[El Niño 2026](../el-nino-2026.md) pour les pluies mesurées.",
+        "These series come from the ERA5 reanalysis (Open-Meteo), not from station measurements. "
+        "On the coast, they strongly overestimate rainfall; see the "
+        "[El Niño 2026](../el-nino-2026.md) page for measured rainfall."),
+}
 TYPES = [  # (suffixe, clé, légende)
     ("_plot_temp-1.jpg", "temp", "Températures"),
     ("_plot_temp_max_min-1.jpg", "tmaxmin", "Températures maximales et minimales"),
@@ -113,6 +123,9 @@ def main():
                   f"{n} station{'s' if n > 1 else ''}. Cliquer sur une figure pour l'agrandir.", ""]
         en = [f"# {REGIONS_EN.get(region, REGIONS[region])}", "",
               f"{n} station{'s' if n > 1 else ''}. Click on a figure to enlarge it.", ""]
+        if region in NOTES:
+            lignes += [NOTES[region][0], ""]
+            en += [NOTES[region][1], ""]
         for station, d in liste:
             lignes += [f"## {nom_station(station)}", ""]
             en += [f"## {nom_station(station)}", ""]
