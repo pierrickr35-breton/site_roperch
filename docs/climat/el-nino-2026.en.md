@@ -35,11 +35,11 @@ We look at the sea temperature anomaly between 10°N and 30°S, from the coast t
 - **The anomaly hugs the coast** of Peru and Ecuador, which is typical of a "coastal" or "eastern" El Niño.
 - **A natural oscillation of this size**, within a few months, far exceeds a decade of background warming. This is a useful order of magnitude to put global warming in perspective, which is about 0.25 °C per decade worldwide.
 
-![Sea temperature anomaly in May, August and November 2026, relative to 1991-2020](img/anomalie_sst_perou_chili_2026.png)
+![Sea temperature anomaly in May, August and November 2026, relative to 1991-2020](img/anomalie_sst_perou_chili_2026_en.png)
 
-![Same for 1997](img/anomalie_sst_perou_chili_1997.png)
+![Same for 1997](img/anomalie_sst_perou_chili_1997_en.png)
 
-![Same for 1982](img/anomalie_sst_perou_chili_1982.png)
+![Same for 1982](img/anomalie_sst_perou_chili_1982_en.png)
 
 ---
 

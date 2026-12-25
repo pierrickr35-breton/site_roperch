@@ -64,6 +64,7 @@ plugins:
             "Auto-inversion de l'aimantation": "Self-reversal of magnetization"
             "Les verres de Pica": "The Pica glasses"
             "Débats et commentaires": "Debates and comments"
+            "L'orocline bolivien": "The Bolivian orocline"
             "Birmanie et collision Inde-Asie": "Myanmar and the India–Asia collision"
             "Logiciels": "Software"
             "Photovoltaïque et nucléaire": "Solar power and nuclear"
@@ -115,6 +116,7 @@ nav:
       - Inversions de polarité en Polynésie: paleomagnetisme/inversions.md
       - Auto-inversion de l'aimantation: paleomagnetisme/auto-inversion.md
       - Les verres de Pica: paleomagnetisme/verres-pica.md
+      - L'orocline bolivien: paleomagnetisme/orocline-bolivien.md
       - Birmanie et collision Inde-Asie: paleomagnetisme/birmanie.md
       - "Conférence : la gyrorémanence": paleomagnetisme/gyroremanence.md
       - "Conférence : ASM induite par une IRM": paleomagnetisme/asm-irm.md
