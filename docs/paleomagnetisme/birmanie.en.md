@@ -16,6 +16,12 @@ A synthesis published in 2025 brings together all our paleomagnetic results, wit
 
 These data support collision models involving a Trans-Tethyan subduction zone in the Late Cretaceous and Paleocene. This arc would have incorporated the Burmese volcanic arc and continental fragments of Argoland, before drifting north with India. This model, which refines our 2019 proposal, implies less oblique subduction of India beneath Myanmar than previously thought, and is consistent with an India–Asia collision around 50 million years ago.
 
+**The reconstruction as a video**, from 95 million years ago (Ma) to the present, after Westerweel et al. (2025).
+
+<video controls muted loop playsinline preload="metadata" poster="/paleomagnetisme/videos/inde_birmanie_asie_en.jpg" style="width:100%; max-width:700px"><source src="/paleomagnetisme/videos/inde_birmanie_asie_en.mp4" type="video/mp4"></video>
+
+*The reference frame is that of the article, based on paleomagnetic data from Australia; with another frame, the latitudes change. Plate boundaries are drawn at 16 ages and interpolated between them; the interval from 95 to 70 Ma is the least constrained. The advance of the deformation front within Greater India between 50 and 45 Ma is an assumption. Red dots: magmatism dated within ±2.5 Myr, database of Chapman and Kapp (2017).*
+
 **The slides.** Six figures from Westerweel et al. (2025): detrital zircon ages and sediment provenance, the position of the Burma Terrane in the Late Jurassic, then reconstructions of its drift from 95 to 20 million years ago. Click inside the presentation, then advance with the arrow keys or a click.
 
 <iframe src="/paleomagnetisme/conferences/burma/index.html" title="Slides on the drift of the Burma Terrane" style="width:100%; aspect-ratio:16/9; border:0;" allowfullscreen></iframe>
