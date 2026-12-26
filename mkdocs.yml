@@ -65,6 +65,7 @@ plugins:
             "Les verres de Pica": "The Pica glasses"
             "Débats et commentaires": "Debates and comments"
             "L'orocline bolivien": "The Bolivian orocline"
+            "Le Pamir": "The Pamir"
             "Birmanie et collision Inde-Asie": "Myanmar and the India–Asia collision"
             "Logiciels": "Software"
             "Photovoltaïque et nucléaire": "Solar power and nuclear"
@@ -118,6 +119,7 @@ nav:
       - Les verres de Pica: paleomagnetisme/verres-pica.md
       - L'orocline bolivien: paleomagnetisme/orocline-bolivien.md
       - Birmanie et collision Inde-Asie: paleomagnetisme/birmanie.md
+      - Le Pamir: paleomagnetisme/pamir.md
       - "Conférence : la gyrorémanence": paleomagnetisme/gyroremanence.md
       - "Conférence : ASM induite par une IRM": paleomagnetisme/asm-irm.md
       - "Conférence : paléomagnétisme dans les Andes": paleomagnetisme/andes-latinmag.md
