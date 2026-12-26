@@ -28,6 +28,35 @@ These data support collision models involving a Trans-Tethyan subduction zone in
 
 [Open the presentation full screen](/paleomagnetisme/conferences/burma/index.html){ target=_blank } · [Download the slides (PDF, 5 MB)](/paleomagnetisme/conferences/burma/Roperch_Burma.pdf){ download }
 
+### The Sagaing Fault, a major plate boundary
+
+**The 28 March 2025 earthquake.** On that day, a magnitude 7.7 earthquake ruptured the Sagaing Fault near Mandalay. It killed several thousand people in Myanmar (from 3,800 to more than 5,000 [depending on the source](https://en.wikipedia.org/wiki/2025_Myanmar_earthquake)) and about a hundred in Thailand, mostly in the collapse of a tower under construction in Bangkok, about 1,000 km away. The true toll in Myanmar is probably higher: within days, the [UN](https://www.unocha.org/publications/report/myanmar/myanmar-earthquake-flash-update-2-31-march-2025) warned of likely underreporting, in a country at civil war with communications cut.
+
+The rupture extended over 475 km, more than twice the length expected for this magnitude, at a speed greater than that of S waves ([Goldberg et al., 2025](https://doi.org/10.1126/science.ady3581)). The average slip was 3.3 m, and the central part of the fault had not ruptured since 1839 ([Antoine et al., 2025](https://doi.org/10.1073/pnas.2514378122)). According to GPS data, the fault slips at 18 mm per year ([Socquet et al., 2006](https://doi.org/10.1029/2005JB003877)): over 186 years, this also amounts to 3.3 m. The earthquake therefore released roughly the motion accumulated since 1839. Such a long and regular rupture is typical of an old, well-localized fault, as expected for a plate boundary.
+
+**Its role in our reconstruction.** The Burma Terrane travelled north with India. This requires a major strike-slip boundary to the east, between the terrane and Indochina. The video shows a trial deforming model from India to Sumatra, from 60 Ma to the present, based on the rotations of Westerweel et al. (2025). The Sagaing Fault is drawn in red from 20 Ma onwards.
+
+<video controls muted loop playsinline preload="metadata" poster="/paleomagnetisme/videos/inde_tibet_indochine_en.jpg" style="width:100%; max-width:800px"><source src="/paleomagnetisme/videos/inde_tibet_indochine_en.mp4" type="video/mp4"></video>
+
+*Working model, unpublished. Colours: surface loss since 60 Ma; blue marks stretched areas, largely an effect of how the model is built. The opening of the Andaman Sea is not modelled; Java and Borneo are rigid blocks.*
+
+The next figure shows the northward displacement of the Burma Terrane and India relative to Indochina.
+
+[![Northward displacement of the Burma Terrane and India relative to Indochina](/paleomagnetisme/sagaing_deplacement_en.png)](/paleomagnetisme/sagaing_deplacement_en.png)
+
+*The coloured bands show the range obtained with different Indochina reference blocks and latitudes (17 to 21°N).*
+
+* **Since 20 Ma**, India has moved 700 to 930 km relative to Indochina, and the Burma Terrane 610 to 760 km. More than 80% of the motion was therefore taken up east of the Burma Terrane.
+* **Since 5 Ma**, this share falls to a little over half, close to what GPS measures today. The rest is absorbed further west, towards the Indo-Burman Ranges.
+* **Before 20 Ma**, the model already requires large strike-slip motion. The present fault would be the recent form of an older boundary: dating of a nearby basin places the onset of motion after 28–27 Ma ([Morley and Arboit, 2019](https://doi.org/10.1130/G46321.1)).
+
+**Open questions.**
+
+* *The total offset.* Published values for the fault mostly range from 330 to 500 km (for example [Curray, 2005](https://doi.org/10.1016/j.jseaes.2004.09.001)), without a secure geological marker ([Sloan et al., 2017](https://doi.org/10.1144/M48.2)). The model requires more since 20 Ma. Other faults, or deformation of the Shan Plateau, may account for the difference.
+* *The gap between 20 and 5 Ma.* In the model, a space of up to 140 km separates the Burma Terrane from the fault. Is it crust that has since disappeared, a terrane position that needs revising, or a fault that has migrated? This is one of the major open questions.
+
+The 2025 earthquake shows that the boundary between the Burma Terrane and Indochina is now concentrated on a single fault. It does not prove that this was the case in the Miocene: for that period, the evidence comes from paleomagnetism and plate motions.
+
 ### A difficulty: remagnetizations and interpretations in Tibet
 
 Reconstructing the paleogeographic evolution of the Lhasa Terrane and the Tethyan Himalaya (the northern margin of "Greater India") is much harder than it looks. Remagnetizations are common there, especially when the magnetization is carried by pyrrhotite; some of them may be linked to Early Miocene volcanism. But the main problem lies in the interpretation of the paleomagnetic data:
@@ -77,8 +106,14 @@ Click inside the presentation, then advance with the arrow keys or a click.
 
 ## References
 
+* Antoine S.L., Shrestha R., Milliner C., Im K., Rollins C., et al. (2025). The 2025 Mw7.7 Mandalay, Myanmar, earthquake reveals a complex earthquake cycle with clustering and variable segmentation on the Sagaing Fault. *PNAS*, 122(33). [doi:10.1073/pnas.2514378122](https://doi.org/10.1073/pnas.2514378122)
+* Curray J.R. (2005). Tectonics and history of the Andaman Sea region. *Journal of Asian Earth Sciences*, 25, 187-232. [doi:10.1016/j.jseaes.2004.09.001](https://doi.org/10.1016/j.jseaes.2004.09.001)
+* Goldberg D.E., Yeck W.L., Hanagan C.E., Atterholt J., Kehoe H., et al. (2025). Ultralong, supershear rupture of the 2025 Mw 7.7 Mandalay earthquake reveals unaccounted risk. *Science*, 390, 458-462. [doi:10.1126/science.ady3581](https://doi.org/10.1126/science.ady3581)
 * Licht A., Dupont-Nivet G., Win Z., Swe H.H., Kaythi M., **Roperch P.**, et al. (2018). Paleogene evolution of the Burmese forearc basin and implications for the history of India-Asia convergence. *GSA Bulletin*, 131, 730-748. [doi:10.1130/B35002.1](https://doi.org/10.1130/B35002.1)
+* Morley C.K., Arboit F. (2019). Dating the onset of motion on the Sagaing fault: Evidence from detrital zircon and titanite U-Pb geochronology from the North Minwun Basin, Myanmar. *Geology*, 47, 581-585. [doi:10.1130/G46321.1](https://doi.org/10.1130/G46321.1)
 * Poblete F., Dupont-Nivet G., Licht A., …, **Roperch P.**, et al. (2021). Towards interactive global paleogeographic maps, new reconstructions at 60, 40 and 20 Ma. *Earth-Science Reviews*, 214, 103508. [doi:10.1016/j.earscirev.2021.103508](https://doi.org/10.1016/j.earscirev.2021.103508)
+* Sloan R.A., Elliott J.R., Searle M.P., Morley C.K. (2017). Active tectonics of Myanmar and the Andaman Sea. *Geological Society, London, Memoirs*, 48, 19-52. [doi:10.1144/M48.2](https://doi.org/10.1144/M48.2)
+* Socquet A., Vigny C., Chamot-Rooke N., Simons W., Rangin C., Ambrosius B. (2006). India and Sunda plates motion and deformation along their boundary in Myanmar determined by GPS. *Journal of Geophysical Research: Solid Earth*, 111. [doi:10.1029/2005JB003877](https://doi.org/10.1029/2005JB003877)
 * Westerweel J., **Roperch P.**, Licht A., Dupont-Nivet G., Win Z., Poblete F., et al. (2019). Burma Terrane part of the Trans-Tethyan arc during collision with India according to palaeomagnetic data. *Nature Geoscience*, 12, 863-868. [doi:10.1038/s41561-019-0443-2](https://doi.org/10.1038/s41561-019-0443-2)
 * Westerweel J., Licht A., Cogné N., **Roperch P.**, Dupont-Nivet G., et al. (2020). Burma Terrane collision and northward indentation in the Eastern Himalayas recorded in the Eocene-Miocene Chindwin Basin (Myanmar). *Tectonics*, 39, e2020TC006413. [doi:10.1029/2020TC006413](https://doi.org/10.1029/2020TC006413)
 * Westerweel J., **Roperch P.**, Win Z., Dupont-Nivet G. (2025). Northward drift of the Burma Terrane with India during the Cenozoic and implications for the India–Asia collision. *Geological Society, London, Special Publications*, 549, 11-54 (synthesis; published online in 2024). [doi:10.1144/sp549-2024-18](https://doi.org/10.1144/sp549-2024-18)

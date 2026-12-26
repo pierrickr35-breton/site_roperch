@@ -28,6 +28,35 @@ Ces données soutiennent les modèles de collision faisant intervenir une zone d
 
 [Ouvrir la présentation en plein écran](/paleomagnetisme/conferences/burma/index.html){ target=_blank } · [Télécharger les diapositives (PDF, 5 Mo)](conferences/burma/Roperch_Burma.pdf){ download }
 
+### La faille de Sagaing, une limite de plaque majeure
+
+**Le séisme du 28 mars 2025.** Ce jour-là, un séisme de magnitude 7,7 a rompu la faille de Sagaing près de Mandalay. Il a fait plusieurs milliers de morts en Birmanie (de 3 800 à plus de 5 000 [selon les sources](https://en.wikipedia.org/wiki/2025_Myanmar_earthquake)) et une centaine en Thaïlande, surtout dans l'effondrement d'une tour en construction à Bangkok, à environ 1 000 km de là. Le bilan réel en Birmanie est sans doute plus lourd : dès les premiers jours, l'[ONU](https://www.unocha.org/publications/report/myanmar/myanmar-earthquake-flash-update-2-31-march-2025) signalait des chiffres probablement sous-estimés, dans un pays en guerre civile aux communications coupées.
+
+La rupture s'est étendue sur 475 km, plus du double de la longueur attendue pour cette magnitude, à une vitesse supérieure à celle des ondes S ([Goldberg et al., 2025](https://doi.org/10.1126/science.ady3581)). Le glissement moyen est de 3,3 m, et la partie centrale de la faille n'avait pas rompu depuis 1839 ([Antoine et al., 2025](https://doi.org/10.1073/pnas.2514378122)). Or, d'après le GPS, la faille coulisse de 18 mm par an ([Socquet et al., 2006](https://doi.org/10.1029/2005JB003877)) : en 186 ans, cela fait aussi 3,3 m. Le séisme a donc libéré à peu près le mouvement accumulé depuis 1839. Une rupture aussi longue et régulière est celle d'une faille ancienne et bien localisée, comme on l'attend d'une limite de plaque.
+
+**Son rôle dans notre reconstruction.** Le bloc birman a voyagé vers le nord avec l'Inde. Il a donc fallu une grande limite coulissante à l'est, entre ce bloc et l'Indochine. La vidéo montre un essai de modèle déformable de l'Inde à Sumatra, de 60 Ma à aujourd'hui, fondé sur les rotations de Westerweel et al. (2025). La faille de Sagaing y est tracée en rouge à partir de 20 Ma.
+
+<video controls muted loop playsinline preload="metadata" poster="/paleomagnetisme/videos/inde_tibet_indochine.jpg" style="width:100%; max-width:800px"><source src="/paleomagnetisme/videos/inde_tibet_indochine.mp4" type="video/mp4"></video>
+
+*Modèle de travail, non publié. Couleurs : perte de surface depuis 60 Ma ; en bleu, les zones étirées, dues en grande partie à la construction du modèle. L'ouverture de la mer d'Andaman n'est pas modélisée ; Java et Bornéo sont des blocs rigides.*
+
+La figure suivante donne le déplacement vers le nord, par rapport à l'Indochine, du bloc birman et de l'Inde.
+
+[![Déplacement vers le nord du bloc birman et de l'Inde par rapport à l'Indochine](sagaing_deplacement.png)](sagaing_deplacement.png)
+
+*Les bandes de couleur donnent l'écart selon le bloc indochinois choisi comme référence et la latitude (17 à 21°N).*
+
+* **Depuis 20 Ma**, l'Inde a avancé de 700 à 930 km par rapport à l'Indochine, et le bloc birman de 610 à 760 km. Plus de 80 % du mouvement est donc passé à l'est du bloc birman.
+* **Depuis 5 Ma**, cette part tombe à un peu plus de la moitié, proche de ce que mesure le GPS aujourd'hui. Le reste est absorbé plus à l'ouest, vers les chaînes indo-birmanes.
+* **Avant 20 Ma**, le modèle demande déjà un grand coulissage. La faille actuelle serait la forme récente d'une limite plus ancienne : les datations d'un bassin voisin placent le début du mouvement après 28-27 Ma ([Morley et Arboit, 2019](https://doi.org/10.1130/G46321.1)).
+
+**Les questions ouvertes.**
+
+* *Le décalage total.* Les valeurs publiées pour la faille vont le plus souvent de 330 à 500 km (par exemple [Curray, 2005](https://doi.org/10.1016/j.jseaes.2004.09.001)), sans repère géologique sûr ([Sloan et al., 2017](https://doi.org/10.1144/M48.2)). Le modèle demande davantage depuis 20 Ma. D'autres failles, ou la déformation du plateau Shan, ont pu prendre la différence.
+* *Le vide entre 20 et 5 Ma.* Dans le modèle, un espace allant jusqu'à 140 km sépare le bloc birman de la faille. Croûte aujourd'hui disparue, position du bloc à revoir, ou faille qui s'est déplacée ? C'est l'une des grandes interrogations.
+
+Le séisme de 2025 montre que la limite entre le bloc birman et l'Indochine est aujourd'hui concentrée sur une seule faille. Il ne prouve pas qu'il en était ainsi au Miocène : pour cette époque, les arguments viennent du paléomagnétisme et du mouvement des plaques.
+
 ### Une difficulté : réaimantations et interprétations au Tibet
 
 Reconstituer l'évolution paléogéographique du bloc de Lhasa et de l'Himalaya téthysien (la marge nord de la « Grande Inde ») est beaucoup plus difficile qu'il n'y paraît. Les réaimantations y sont fréquentes, en particulier quand l'aimantation est portée par la pyrrhotite ; une partie d'entre elles pourrait être liée au volcanisme du Miocène inférieur. Mais le problème tient surtout à l'interprétation des données paléomagnétiques :
@@ -77,8 +106,14 @@ Cliquez dans la présentation, puis avancez avec les flèches du clavier ou un c
 
 ## Références
 
+* Antoine S.L., Shrestha R., Milliner C., Im K., Rollins C., et al. (2025). The 2025 Mw7.7 Mandalay, Myanmar, earthquake reveals a complex earthquake cycle with clustering and variable segmentation on the Sagaing Fault. *PNAS*, 122(33). [doi:10.1073/pnas.2514378122](https://doi.org/10.1073/pnas.2514378122)
+* Curray J.R. (2005). Tectonics and history of the Andaman Sea region. *Journal of Asian Earth Sciences*, 25, 187-232. [doi:10.1016/j.jseaes.2004.09.001](https://doi.org/10.1016/j.jseaes.2004.09.001)
+* Goldberg D.E., Yeck W.L., Hanagan C.E., Atterholt J., Kehoe H., et al. (2025). Ultralong, supershear rupture of the 2025 Mw 7.7 Mandalay earthquake reveals unaccounted risk. *Science*, 390, 458-462. [doi:10.1126/science.ady3581](https://doi.org/10.1126/science.ady3581)
 * Licht A., Dupont-Nivet G., Win Z., Swe H.H., Kaythi M., **Roperch P.**, et al. (2018). Paleogene evolution of the Burmese forearc basin and implications for the history of India-Asia convergence. *GSA Bulletin*, 131, 730-748. [doi:10.1130/B35002.1](https://doi.org/10.1130/B35002.1)
+* Morley C.K., Arboit F. (2019). Dating the onset of motion on the Sagaing fault: Evidence from detrital zircon and titanite U-Pb geochronology from the North Minwun Basin, Myanmar. *Geology*, 47, 581-585. [doi:10.1130/G46321.1](https://doi.org/10.1130/G46321.1)
 * Poblete F., Dupont-Nivet G., Licht A., …, **Roperch P.**, et al. (2021). Towards interactive global paleogeographic maps, new reconstructions at 60, 40 and 20 Ma. *Earth-Science Reviews*, 214, 103508. [doi:10.1016/j.earscirev.2021.103508](https://doi.org/10.1016/j.earscirev.2021.103508)
+* Sloan R.A., Elliott J.R., Searle M.P., Morley C.K. (2017). Active tectonics of Myanmar and the Andaman Sea. *Geological Society, London, Memoirs*, 48, 19-52. [doi:10.1144/M48.2](https://doi.org/10.1144/M48.2)
+* Socquet A., Vigny C., Chamot-Rooke N., Simons W., Rangin C., Ambrosius B. (2006). India and Sunda plates motion and deformation along their boundary in Myanmar determined by GPS. *Journal of Geophysical Research: Solid Earth*, 111. [doi:10.1029/2005JB003877](https://doi.org/10.1029/2005JB003877)
 * Westerweel J., **Roperch P.**, Licht A., Dupont-Nivet G., Win Z., Poblete F., et al. (2019). Burma Terrane part of the Trans-Tethyan arc during collision with India according to palaeomagnetic data. *Nature Geoscience*, 12, 863-868. [doi:10.1038/s41561-019-0443-2](https://doi.org/10.1038/s41561-019-0443-2)
 * Westerweel J., Licht A., Cogné N., **Roperch P.**, Dupont-Nivet G., et al. (2020). Burma Terrane collision and northward indentation in the Eastern Himalayas recorded in the Eocene-Miocene Chindwin Basin (Myanmar). *Tectonics*, 39, e2020TC006413. [doi:10.1029/2020TC006413](https://doi.org/10.1029/2020TC006413)
 * Westerweel J., **Roperch P.**, Win Z., Dupont-Nivet G. (2025). Northward drift of the Burma Terrane with India during the Cenozoic and implications for the India–Asia collision. *Geological Society, London, Special Publications*, 549, 11-54 (synthèse ; publié en ligne en 2024). [doi:10.1144/sp549-2024-18](https://doi.org/10.1144/sp549-2024-18)
