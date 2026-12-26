@@ -38,7 +38,7 @@ La rupture s'est étendue sur 475 km, plus du double de la longueur attendue pou
 
 <video controls muted loop playsinline preload="metadata" poster="/paleomagnetisme/videos/inde_tibet_indochine.jpg" style="width:100%; max-width:800px"><source src="/paleomagnetisme/videos/inde_tibet_indochine.mp4" type="video/mp4"></video>
 
-*Modèle de travail, non publié. Couleurs : perte de surface depuis 60 Ma. À l'est de la faille de Sagaing, la marge Shan est en raccourcissement. En bleu, les zones étirées restantes, dues en grande partie à la construction du modèle. L'ouverture de la mer d'Andaman n'est pas modélisée ; Java et Bornéo sont des blocs rigides.*
+*Modèle de travail, non publié. Couleurs : perte de surface depuis 60 Ma. À l'est de la faille de Sagaing, la marge Shan est en raccourcissement. En bleu, les zones étirées restantes, dues en grande partie à la construction du modèle. Lignes à dents : subductions et fronts de chevauchement, d'après Westerweel et al. (2025) ; entre 50 et 45 Ma, la position du front est interpolée. L'ouverture de la mer d'Andaman n'est pas modélisée ; Java et Bornéo sont des blocs rigides.*
 
 La figure suivante donne le déplacement vers le nord, par rapport à l'Indochine, du bloc birman et de l'Inde.
 

@@ -38,7 +38,7 @@ The rupture extended over 475 km, more than twice the length expected for this m
 
 <video controls muted loop playsinline preload="metadata" poster="/paleomagnetisme/videos/inde_tibet_indochine_en.jpg" style="width:100%; max-width:800px"><source src="/paleomagnetisme/videos/inde_tibet_indochine_en.mp4" type="video/mp4"></video>
 
-*Working model, unpublished. Colours: surface loss since 60 Ma. East of the Sagaing Fault, the Shan margin is shortened. Blue marks the remaining stretched areas, largely an effect of how the model is built. The opening of the Andaman Sea is not modelled; Java and Borneo are rigid blocks.*
+*Working model, unpublished. Colours: surface loss since 60 Ma. East of the Sagaing Fault, the Shan margin is shortened. Blue marks the remaining stretched areas, largely an effect of how the model is built. Toothed lines: subductions and thrust fronts, after Westerweel et al. (2025); between 50 and 45 Ma the position of the front is interpolated. The opening of the Andaman Sea is not modelled; Java and Borneo are rigid blocks.*
 
 The next figure shows the northward displacement of the Burma Terrane and India relative to Indochina.
 
