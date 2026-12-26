@@ -20,5 +20,3 @@ Cliquez dans la présentation, puis avancez avec les flèches du clavier ou un c
 
 * **Roperch P.**, Duncan R. A. (1990). Records of geomagnetic reversals from volcanic islands of French Polynesia: 1. Paleomagnetic study of a polarity transition in a lava sequence from the Island of Huahine. *Journal of Geophysical Research: Solid Earth*, 95, 2713-2726. [doi:10.1029/jb095ib03p02713](https://doi.org/10.1029/jb095ib03p02713)
 * Chauvin A., **Roperch P.**, Duncan R. A. (1990). Records of geomagnetic reversals from volcanic islands of French Polynesia: 2. Paleomagnetic study of a flow sequence (1.2–0.6 Ma) from the Island of Tahiti and discussion of reversal models. *Journal of Geophysical Research: Solid Earth*, 95, 2727-2752. [doi:10.1029/jb095ib03p02727](https://doi.org/10.1029/jb095ib03p02727)
-
-Les données de ces études sont disponibles dans la base [MagIC](https://www.earthref.org/MagIC) (voir la page [Données](donnees.md)).

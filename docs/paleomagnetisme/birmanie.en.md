@@ -92,7 +92,7 @@ In the Chindwin Basin, late Eocene to early Miocene sediments show two unconform
 
 ### The data
 
-As for my other work, the paleomagnetic data of these studies are available in the [MagIC](https://www.earthref.org/MagIC) database (see the [Data](donnees.md) page).
+The paleomagnetic data of these studies are available in the [MagIC](https://www.earthref.org/MagIC) database (see the [Data](donnees.md) page).
 
 ## The talk at the Geological Society of London (2022)
 
