@@ -24,33 +24,40 @@ Les deux côtés du Pamir tournent en sens opposés. À l'ouest, les plis de l'e
 
 <video controls muted loop playsinline preload="metadata" poster="/paleomagnetisme/videos/pamir_vecteurs.jpg" style="width:100%; max-width:800px"><source src="/paleomagnetisme/videos/pamir_vecteurs.mp4" type="video/mp4"></video>
 
-*Vitesses du modèle par rapport à l'Eurasie, en moyenne sur 10 Ma.*
+*Vitesses du modèle par rapport à l'Eurasie. Elles changent à 2 Ma, quand le modèle est ajusté au GPS.*
 
 Le GPS mesure le mouvement actuel. Wang et al. (2024) ont réuni 547 vitesses GPS pour le Pamir et ses environs ; 462 de ces stations se trouvent dans le modèle.
 
 [![Vitesses GPS et vitesses du modèle](pamir_gps_modele.png)](pamir_gps_modele.png)
 
-*À gauche, vitesses GPS (bleu) et vitesses du modèle (rouge). À droite, leur différence. Pour rester lisible, la carte montre 149 stations. Cliquer pour agrandir.*
+*À gauche, vitesses GPS (bleu) et vitesses du modèle pour les 2 derniers Ma (rouge). À droite, leur différence. Pour rester lisible, la carte montre 149 stations. Cliquer pour agrandir.*
 
-Les deux s'accordent bien : l'écart médian est de 2,4 mm/an, alors que les vitesses dépassent 20 mm/an. Le Pamir avance donc aujourd'hui à peu près à sa vitesse moyenne des 10 derniers millions d'années.
+Construit sans le GPS, avec une vitesse constante pendant 10 Ma, le modèle en était déjà proche : l'écart médian était de 2,4 mm/an, alors que les vitesses dépassent 20 mm/an. Le Pamir avance donc aujourd'hui à peu près à sa vitesse moyenne des 10 derniers millions d'années.
 
-| Zone | GPS (mm/an) | Modèle (mm/an) |
-|---|---|---|
-| Tarim | 17 vers le nord | 16 vers le nord |
-| Centre du Pamir | 20 vers le nord, 5 vers l'ouest | 23 vers le nord, 4 vers l'ouest |
-| Tien Shan, 78-80°E | 11 vers le nord | 8 vers le nord |
-| Tien Shan, 72-75°E | 4 vers le nord | 6 vers le nord |
-| Badakhshan | 15 vers le nord, 9 vers l'ouest | 22 vers le nord, 4 vers l'ouest |
+J'ai ensuite ajusté les vitesses des blocs au GPS pour les 2 derniers millions d'années, avec la plus petite correction possible. L'écart médian descend à 1,5 mm/an. Les positions à 10 Ma restent celles du modèle de 2020 : la correction est compensée entre 10 et 2 Ma et déplace les blocs de 22 km au plus. Le raccourcissement et les rotations accumulés depuis 10 Ma ne changent presque pas.
 
-Les écarts les plus forts se trouvent à l'ouest du Pamir. Au Badakhshan, le mouvement actuel vers le bassin tadjik est plus fort que dans le modèle.
+| Zone | GPS (mm/an) | Modèle, moyenne sur 10 Ma | Modèle, 2 derniers Ma |
+|---|---|---|---|
+| Tarim | 18 N | 17 N, 1 O | 18 N, 1 O |
+| Centre du Pamir | 20 N, 5 O | 23 N, 4 O | 20 N, 5 O |
+| Tien Shan, 78-80°E | 10 N, 1 E | 7 N, 1 E | 8 N, 1 E |
+| Tien Shan, 72-75°E | 4 N, 1 O | 6 N | 5 N |
+| Badakhshan | 14 N, 10 O | 22 N, 4 O | 16 N, 7 O |
+| Est du bassin tadjik | 5 N, 10 O | 9 N, 9 O | 6 N, 10 O |
+
+*Vitesses médianes par zone. N : vers le nord ; E : vers l'est ; O : vers l'ouest.*
+
+Le changement le plus fort concerne le Badakhshan : son mouvement récent est plus lent vers le nord et plus rapide vers l'ouest, vers le bassin tadjik, que sa moyenne sur 10 Ma.
 
 ## Limites
 
 * Cette reconstruction n'a pas été publiée dans une revue.
-* Seules les positions à 10 Ma et aujourd'hui sont définies. Entre les deux, le mouvement est supposé régulier.
+* Seules les positions à 10 Ma et aujourd'hui sont définies. Le mouvement est supposé régulier de 10 à 2 Ma, puis de 2 Ma à aujourd'hui.
+* L'âge de 2 Ma est un choix, et non une donnée géologique.
+* Après l'ajustement, l'accord avec le GPS n'est plus un test indépendant du modèle.
 * Les couleurs donnent la rotation de chaque maille de la grille. Au centre du bassin tadjik, elle est plus faible que celle des blocs du modèle (8 à 17° au lieu de 18 à 32°), car les réseaux répartissent la déformation entre les plis.
 * La bande étroite de forte rotation au nord du Pamir traduit surtout un cisaillement, et non la rotation d'un bloc.
-* Le GPS mesure quelques années, souvent entre deux séismes. Près d'une faille bloquée, il diffère normalement d'une moyenne sur 10 Ma.
+* Le GPS mesure quelques années, souvent entre deux séismes. Près d'une faille bloquée, il diffère normalement du mouvement à long terme.
 
 ## Articles sur le Pamir
 

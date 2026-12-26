@@ -24,33 +24,40 @@ The two sides of the Pamir rotate in opposite directions. To the west, the folds
 
 <video controls muted loop playsinline preload="metadata" poster="/paleomagnetisme/videos/pamir_vecteurs_en.jpg" style="width:100%; max-width:800px"><source src="/paleomagnetisme/videos/pamir_vecteurs_en.mp4" type="video/mp4"></video>
 
-*Model velocities relative to Eurasia, averaged over 10 Myr.*
+*Model velocities relative to Eurasia. They change at 2 Ma, when the model is adjusted to GPS.*
 
 GPS measures present-day motion. Wang et al. (2024) compiled 547 GPS velocities for the Pamir and its surroundings; 462 of these stations lie within the model.
 
 [![GPS and model velocities](pamir_gps_modele_en.png)](pamir_gps_modele_en.png)
 
-*Left: GPS velocities (blue) and model velocities (red). Right: their difference. For legibility, the map shows 149 stations. Click to enlarge.*
+*Left: GPS velocities (blue) and model velocities for the last 2 Myr (red). Right: their difference. For legibility, the map shows 149 stations. Click to enlarge.*
 
-The two agree well: the median difference is 2.4 mm/yr, while velocities exceed 20 mm/yr. The Pamir is therefore advancing today at roughly its average rate over the last 10 million years.
+Built without GPS data, with a constant velocity over 10 Myr, the model was already close: the median difference was 2.4 mm/yr, while velocities exceed 20 mm/yr. The Pamir is therefore advancing today at roughly its average rate over the last 10 million years.
 
-| Area | GPS (mm/yr) | Model (mm/yr) |
-|---|---|---|
-| Tarim | 17 northward | 16 northward |
-| Central Pamir | 20 northward, 5 westward | 23 northward, 4 westward |
-| Tien Shan, 78-80°E | 11 northward | 8 northward |
-| Tien Shan, 72-75°E | 4 northward | 6 northward |
-| Badakhshan | 15 northward, 9 westward | 22 northward, 4 westward |
+I then adjusted the block velocities to GPS for the last 2 million years, with the smallest possible correction. The median difference drops to 1.5 mm/yr. The positions at 10 Ma remain those of the 2020 model: the correction is compensated between 10 and 2 Ma and moves the blocks by 22 km at most. The shortening and rotations accumulated since 10 Ma hardly change.
 
-The largest differences are west of the Pamir. In Badakhshan, the present-day motion toward the Tajik Basin is stronger than in the model.
+| Area | GPS (mm/yr) | Model, 10 Myr average | Model, last 2 Myr |
+|---|---|---|---|
+| Tarim | 18 N | 17 N, 1 W | 18 N, 1 W |
+| Central Pamir | 20 N, 5 W | 23 N, 4 W | 20 N, 5 W |
+| Tien Shan, 78-80°E | 10 N, 1 E | 7 N, 1 E | 8 N, 1 E |
+| Tien Shan, 72-75°E | 4 N, 1 W | 6 N | 5 N |
+| Badakhshan | 14 N, 10 W | 22 N, 4 W | 16 N, 7 W |
+| Eastern Tajik Basin | 5 N, 10 W | 9 N, 9 W | 6 N, 10 W |
+
+*Median velocities by area. N: northward; E: eastward; W: westward.*
+
+The largest change is in Badakhshan: its recent motion is slower northward and faster westward, toward the Tajik Basin, than its 10 Myr average.
 
 ## Limitations
 
 * This reconstruction has not been published in a journal.
-* Only the positions at 10 Ma and today are defined. Between them, the motion is assumed to be steady.
+* Only the positions at 10 Ma and today are defined. The motion is assumed to be steady from 10 to 2 Ma, then from 2 Ma to today.
+* The age of 2 Ma is a choice, not a geological observation.
+* After the adjustment, the agreement with GPS is no longer an independent test of the model.
 * The colours give the rotation of each grid cell. In the central Tajik Basin it is smaller than that of the model blocks (8 to 17° instead of 18 to 32°), because the networks spread the deformation between the folds.
 * The narrow band of strong rotation north of the Pamir mainly reflects shear, not the rotation of a block.
-* GPS covers a few years, often between two earthquakes. Near a locked fault, it normally differs from a 10 Myr average.
+* GPS covers a few years, often between two earthquakes. Near a locked fault, it normally differs from the long-term motion.
 
 ## Articles on the Pamir
 
