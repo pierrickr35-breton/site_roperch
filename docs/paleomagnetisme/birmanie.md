@@ -40,11 +40,13 @@ La rupture s'est étendue sur 475 km, plus du double de la longueur attendue pou
 
 *Modèle de travail, non publié. Couleurs : perte de surface depuis 60 Ma. À l'est de la faille de Sagaing, la marge Shan est en raccourcissement. En bleu, les zones étirées restantes, dues en grande partie à la construction du modèle. Lignes à dents : subductions et fronts de chevauchement, d'après Westerweel et al. (2025) ; le front himalayen apparaît à l'intérieur de la Grande Inde, à sa position de 45 Ma. L'ouverture de la mer d'Andaman n'est pas modélisée ; Java et Bornéo sont des blocs rigides.*
 
-La figure suivante donne le déplacement vers le nord, par rapport à l'Indochine, du bloc birman et de l'Inde.
+La vidéo suivante montre le même modèle, coloré selon la rotation de chaque maille depuis 60 Ma par rapport à l'Eurasie. Le bloc birman a tourné d'environ 40° dans le sens horaire, presque entièrement avant 40 Ma. L'ouest de l'Indochine tourne d'un angle comparable, mais plus tard, surtout entre 40 et 20 Ma. L'Inde tourne d'environ 20° dans le sens antihoraire.
 
-[![Déplacement vers le nord du bloc birman et de l'Inde par rapport à l'Indochine](sagaing_deplacement.png)](sagaing_deplacement.png)
+<video controls muted loop playsinline preload="metadata" poster="/paleomagnetisme/videos/inde_tibet_indochine_rotation.jpg" style="width:100%; max-width:800px"><source src="/paleomagnetisme/videos/inde_tibet_indochine_rotation.mp4" type="video/mp4"></video>
 
-*Les bandes de couleur donnent l'écart selon le bloc indochinois choisi comme référence et la latitude (17 à 21°N).*
+*Même modèle de travail, non publié. Jaune à rouge : rotation horaire ; bleu : rotation antihoraire. Les rotations de Bornéo, de Java et de Sulawesi n'ont pas été réexaminées ici.*
+
+Le modèle donne aussi le déplacement vers le nord, par rapport à l'Indochine, du bloc birman et de l'Inde. Les fourchettes dépendent du bloc indochinois choisi comme référence et de la latitude (17 à 21°N).
 
 * **Depuis 20 Ma**, l'Inde a avancé de 700 à 930 km par rapport à l'Indochine, et le bloc birman de 610 à 760 km. Plus de 80 % du mouvement est donc passé à l'est du bloc birman.
 * **Depuis 5 Ma**, cette part tombe à un peu plus de la moitié, proche de ce que mesure le GPS aujourd'hui. Le reste est absorbé plus à l'ouest, vers les chaînes indo-birmanes.

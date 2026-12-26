@@ -40,11 +40,13 @@ The rupture extended over 475 km, more than twice the length expected for this m
 
 *Working model, unpublished. Colours: surface loss since 60 Ma. East of the Sagaing Fault, the Shan margin is shortened. Blue marks the remaining stretched areas, largely an effect of how the model is built. Toothed lines: subductions and thrust fronts, after Westerweel et al. (2025); the Himalayan front appears within Greater India, at its 45 Ma position. The opening of the Andaman Sea is not modelled; Java and Borneo are rigid blocks.*
 
-The next figure shows the northward displacement of the Burma Terrane and India relative to Indochina.
+The next video shows the same model, coloured by the rotation of each cell since 60 Ma relative to Eurasia. The Burma Terrane rotated about 40° clockwise, almost entirely before 40 Ma. Western Indochina rotates by a similar angle, but later, mostly between 40 and 20 Ma. India rotates about 20° counterclockwise.
 
-[![Northward displacement of the Burma Terrane and India relative to Indochina](/paleomagnetisme/sagaing_deplacement_en.png)](/paleomagnetisme/sagaing_deplacement_en.png)
+<video controls muted loop playsinline preload="metadata" poster="/paleomagnetisme/videos/inde_tibet_indochine_rotation_en.jpg" style="width:100%; max-width:800px"><source src="/paleomagnetisme/videos/inde_tibet_indochine_rotation_en.mp4" type="video/mp4"></video>
 
-*The coloured bands show the range obtained with different Indochina reference blocks and latitudes (17 to 21°N).*
+*Same working model, unpublished. Yellow to red: clockwise rotation; blue: counterclockwise rotation. The rotations of Borneo, Java and Sulawesi have not been re-examined here.*
+
+The model also gives the northward displacement of the Burma Terrane and India relative to Indochina. The ranges depend on the Indochina reference block and the latitude chosen (17 to 21°N).
 
 * **Since 20 Ma**, India has moved 700 to 930 km relative to Indochina, and the Burma Terrane 610 to 760 km. More than 80% of the motion was therefore taken up east of the Burma Terrane.
 * **Since 5 Ma**, this share falls to a little over half, close to what GPS measures today. The rest is absorbed further west, towards the Indo-Burman Ranges.
