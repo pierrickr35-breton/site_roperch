@@ -20,7 +20,7 @@ These data support collision models involving a Trans-Tethyan subduction zone in
 
 <video controls muted loop playsinline preload="metadata" poster="/paleomagnetisme/videos/inde_birmanie_asie_en.jpg" style="width:100%; max-width:700px"><source src="/paleomagnetisme/videos/inde_birmanie_asie_en.mp4" type="video/mp4"></video>
 
-*The reference frame is that of the article, based on paleomagnetic data from Australia; with another frame, the latitudes change. Plate boundaries are drawn at 16 ages and interpolated between them; the interval from 95 to 70 Ma is the least constrained. The advance of the deformation front within Greater India between 50 and 45 Ma is an assumption. Red dots: magmatism dated within ±2.5 Myr, database of Chapman and Kapp (2017).*
+*The reference frame is that of the article, based on paleomagnetic data from Australia; with another frame, the latitudes change. Plate boundaries are drawn at 16 ages and interpolated between them; the interval from 95 to 70 Ma is the least constrained. The Himalayan front appears within Greater India, at its 45 Ma position; its gradual appearance between 48 and 45 Ma is a drawing choice. Red dots: magmatism dated within ±2.5 Myr, database of Chapman and Kapp (2017).*
 
 **The slides.** Six figures from Westerweel et al. (2025): detrital zircon ages and sediment provenance, the position of the Burma Terrane in the Late Jurassic, then reconstructions of its drift from 95 to 20 million years ago. Click inside the presentation, then advance with the arrow keys or a click.
 
@@ -38,7 +38,7 @@ The rupture extended over 475 km, more than twice the length expected for this m
 
 <video controls muted loop playsinline preload="metadata" poster="/paleomagnetisme/videos/inde_tibet_indochine_en.jpg" style="width:100%; max-width:800px"><source src="/paleomagnetisme/videos/inde_tibet_indochine_en.mp4" type="video/mp4"></video>
 
-*Working model, unpublished. Colours: surface loss since 60 Ma. East of the Sagaing Fault, the Shan margin is shortened. Blue marks the remaining stretched areas, largely an effect of how the model is built. Toothed lines: subductions and thrust fronts, after Westerweel et al. (2025); between 50 and 45 Ma the position of the front is interpolated. The opening of the Andaman Sea is not modelled; Java and Borneo are rigid blocks.*
+*Working model, unpublished. Colours: surface loss since 60 Ma. East of the Sagaing Fault, the Shan margin is shortened. Blue marks the remaining stretched areas, largely an effect of how the model is built. Toothed lines: subductions and thrust fronts, after Westerweel et al. (2025); the Himalayan front appears within Greater India, at its 45 Ma position. The opening of the Andaman Sea is not modelled; Java and Borneo are rigid blocks.*
 
 The next figure shows the northward displacement of the Burma Terrane and India relative to Indochina.
 
