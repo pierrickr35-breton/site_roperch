@@ -18,7 +18,7 @@ In this model, the Pamir moves 200 to 230 km relative to Eurasia, and the Tarim 
 
 *Rotation accumulated since 10 Ma. Blue: counterclockwise. Yellow to red: clockwise.*
 
-The two sides of the Pamir rotate in opposite directions. To the west, the folds of the eastern Tajik Basin and Badakhshan rotate counterclockwise, by 25 to more than 40°. To the east, between the Pamir and the Tarim, the rotation is clockwise, by 10 to 30°. It is small in the central Pamir and in the Tien Shan.
+The two sides of the Pamir rotate in opposite directions. To the west, the folds of the eastern Tajik Basin and the western edge of the Pamir, on either side of the Darvaz fault, rotate counterclockwise, by 25 to more than 40°. To the east, between the Pamir and the Tarim, the rotation is clockwise, by 10 to 30°. It is small in the central Pamir and in the Tien Shan.
 
 ## Velocities compared with GPS measurements
 
@@ -42,12 +42,12 @@ I then adjusted the block velocities to GPS for the last 2 million years, with t
 | Central Pamir | 20 N, 5 W | 23 N, 4 W | 20 N, 5 W |
 | Tien Shan, 78-80°E | 10 N, 1 E | 7 N, 1 E | 8 N, 1 E |
 | Tien Shan, 72-75°E | 4 N, 1 W | 6 N | 5 N |
-| Badakhshan | 14 N, 10 W | 22 N, 4 W | 16 N, 7 W |
-| Eastern Tajik Basin | 5 N, 10 W | 9 N, 9 W | 6 N, 10 W |
+| Western Pamir, east of the Darvaz fault | 14 N, 10 W | 22 N, 4 W | 16 N, 7 W |
+| Eastern Tajik Basin, up to the Darvaz fault | 5 N, 10 W | 9 N, 9 W | 6 N, 10 W |
 
 *Median velocities by area. N: northward; E: eastward; W: westward.*
 
-The largest change is in Badakhshan: its recent motion is slower northward and faster westward, toward the Tajik Basin, than its 10 Myr average.
+The largest change is at the transition between the Pamir and the eastern margin of the Tajik Basin, marked by the sinistral Darvaz fault (Wang et al., 2024). East of this fault, the recent motion of the western Pamir is slower northward and faster westward, toward the Tajik Basin, than its 10 Myr average. From one area to the other, the northward velocity decreases by about 10 mm/yr according to GPS, by 13 mm/yr in the 10 Myr average model and by 9 to 10 mm/yr after the adjustment. This difference includes slip on the fault and deformation around it.
 
 ## Limitations
 

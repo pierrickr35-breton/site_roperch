@@ -18,7 +18,7 @@ Dans ce modèle, le Pamir avance de 200 à 230 km par rapport à l'Eurasie, et l
 
 *Rotation accumulée depuis 10 Ma. Bleu : sens antihoraire. Jaune à rouge : sens horaire.*
 
-Les deux côtés du Pamir tournent en sens opposés. À l'ouest, les plis de l'est du bassin tadjik et le Badakhshan tournent dans le sens antihoraire, de 25 à plus de 40°. À l'est, entre le Pamir et le Tarim, la rotation est horaire, de 10 à 30°. Elle est faible au centre du Pamir et dans le Tien Shan.
+Les deux côtés du Pamir tournent en sens opposés. À l'ouest, les plis de l'est du bassin tadjik et le bord occidental du Pamir, de part et d'autre de la faille de Darvaz, tournent dans le sens antihoraire, de 25 à plus de 40°. À l'est, entre le Pamir et le Tarim, la rotation est horaire, de 10 à 30°. Elle est faible au centre du Pamir et dans le Tien Shan.
 
 ## Les vitesses, comparées aux mesures GPS
 
@@ -42,12 +42,12 @@ J'ai ensuite ajusté les vitesses des blocs au GPS pour les 2 derniers millions 
 | Centre du Pamir | 20 N, 5 O | 23 N, 4 O | 20 N, 5 O |
 | Tien Shan, 78-80°E | 10 N, 1 E | 7 N, 1 E | 8 N, 1 E |
 | Tien Shan, 72-75°E | 4 N, 1 O | 6 N | 5 N |
-| Badakhshan | 14 N, 10 O | 22 N, 4 O | 16 N, 7 O |
-| Est du bassin tadjik | 5 N, 10 O | 9 N, 9 O | 6 N, 10 O |
+| Pamir occidental, à l'est de la faille de Darvaz | 14 N, 10 O | 22 N, 4 O | 16 N, 7 O |
+| Est du bassin tadjik, jusqu'à la faille de Darvaz | 5 N, 10 O | 9 N, 9 O | 6 N, 10 O |
 
 *Vitesses médianes par zone. N : vers le nord ; E : vers l'est ; O : vers l'ouest.*
 
-Le changement le plus fort concerne le Badakhshan : son mouvement récent est plus lent vers le nord et plus rapide vers l'ouest, vers le bassin tadjik, que sa moyenne sur 10 Ma.
+Le changement le plus fort concerne la transition entre le Pamir et la bordure orientale du bassin tadjik, que marque la faille sénestre de Darvaz (Wang et al., 2024). À l'est de cette faille, le mouvement récent du Pamir occidental est plus lent vers le nord et plus rapide vers l'ouest, vers le bassin tadjik, que sa moyenne sur 10 Ma. D'une zone à l'autre, la vitesse vers le nord diminue d'environ 10 mm/an d'après le GPS, de 13 mm/an dans le modèle moyen sur 10 Ma et de 9 à 10 mm/an après l'ajustement. Cette différence comprend le glissement sur la faille et la déformation de ses abords.
 
 ## Limites
 
