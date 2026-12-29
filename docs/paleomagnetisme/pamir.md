@@ -12,6 +12,14 @@ J'ai construit en 2020, avec GPlates, un modèle de cette déformation pour les 
 
 Dans ce modèle, le Pamir avance de 200 à 230 km par rapport à l'Eurasie, et le Tarim de 160 km. Le Tien Shan se raccourcit d'environ 90 km à la longitude de 76°E, et le bassin tadjik d'environ 110 km à la latitude de 38°N. Au total, les zones déformées perdent 22 % de leur surface.
 
+### Axes de la déformation
+
+[![Déformation finie depuis 10 Ma](pamir_strain_finie.png)](pamir_strain_finie.png)
+
+*Déformation accumulée depuis 10 Ma, sur la carte actuelle. Couleurs : variation de surface. Flèches noires : raccourcissement ; violettes : extension. La tache bleue vers 70°E, 36,5°N est un défaut du bord du réseau. Cliquer pour agrandir.*
+
+GPlates calcule aussi la déformation (*strain*) en chaque point des réseaux. Elle se concentre sur le front nord du Pamir, près de la faille de Darvaz et au nord du Tarim. L'intérieur du Pamir se déforme peu : environ 7 % de raccourcissement, contre 20 % dans le Tien Shan et 30 % dans le bassin tadjik. Le raccourcissement est presque nord-sud dans le Tien Shan et presque est-ouest dans le bassin tadjik.
+
 ## Les rotations
 
 <video controls muted loop playsinline preload="metadata" poster="/paleomagnetisme/videos/pamir_rotation.jpg" style="width:100%; max-width:800px"><source src="/paleomagnetisme/videos/pamir_rotation.mp4" type="video/mp4"></video>
@@ -49,6 +57,31 @@ J'ai ensuite ajusté les vitesses des blocs au GPS pour les 2 derniers millions 
 
 Le changement le plus fort concerne la transition entre le Pamir et la bordure orientale du bassin tadjik, que marque la faille sénestre de Darvaz (Wang et al., 2024). À l'est de cette faille, le mouvement récent du Pamir occidental est plus lent vers le nord et plus rapide vers l'ouest, vers le bassin tadjik, que sa moyenne sur 10 Ma. D'une zone à l'autre, la vitesse vers le nord diminue d'environ 10 mm/an d'après le GPS, de 13 mm/an dans le modèle moyen sur 10 Ma et de 9 à 10 mm/an après l'ajustement. Cette différence comprend le glissement sur la faille et la déformation de ses abords.
 
+## La déformation actuelle, comparée au GPS
+
+Le GPS permet de calculer directement le taux de déformation, sans passer par le modèle. En chaque point, la vitesse et ses variations sont ajustées sur les stations voisines, selon le principe de Shen et al. (2015). La résolution est d'environ 100 km. Pour que la comparaison soit juste, le même calcul est appliqué aux vitesses du modèle, aux mêmes stations.
+
+[![Taux de déformation GPS et modèle](pamir_strain_gps_modele.png)](pamir_strain_gps_modele.png)
+
+*Taux de déformation actuel. En haut, GPS ; en bas, modèle pour les 2 derniers Ma. Points : stations. En blanc : zones où les stations ne suffisent pas. Cliquer pour agrandir.*
+
+| Zone | GPS | Modèle, moyenne sur 10 Ma | Modèle, 2 derniers Ma |
+|---|---|---|---|
+| Front nord du Pamir | 66 / 16 | 77 / 14 | 66 / 17 |
+| Abords de la faille de Darvaz | 62 / 16 | 49 / 7 | 49 / 11 |
+| Bassin tadjik | 40 / 13 | 38 / 0 | 39 / 8 |
+| Intérieur du Pamir | 17 / 19 | 14 / 5 | 17 / 15 |
+| Tien Shan, 73-76°E | 35 / 7 | 26 / 3 | 33 / 2 |
+| Tien Shan, 77-81°E | 30 / 6 | 24 / 3 | 28 / 2 |
+
+*Raccourcissement / extension, en milliardièmes par an (médianes par zone). 10 milliardièmes par an correspondent à 1 mm/an sur 100 km.*
+
+Le modèle moyen sur 10 Ma, construit sans le GPS, donne déjà la bonne direction de raccourcissement, à 7° près (écart médian). Trois différences ressortent :
+
+* L'intérieur du Pamir s'étire aujourd'hui d'est en ouest, ou plus exactement vers l'est-nord-est. Cette extension est bien plus forte que dans le modèle moyen sur 10 Ma.
+* Près de la faille de Darvaz, le raccourcissement mesuré est plus fort que dans le modèle.
+* Dans le Tien Shan, le GPS place la déformation la plus forte à l'intérieur de la chaîne, vers 77-78°E. Le modèle la répartit plus régulièrement.
+
 ## Limites
 
 * Cette reconstruction n'a pas été publiée dans une revue.
@@ -58,6 +91,8 @@ Le changement le plus fort concerne la transition entre le Pamir et la bordure o
 * Les couleurs donnent la rotation de chaque maille de la grille. Au centre du bassin tadjik, elle est plus faible que celle des blocs du modèle (8 à 17° au lieu de 18 à 32°), car les réseaux répartissent la déformation entre les plis.
 * La bande étroite de forte rotation au nord du Pamir traduit surtout un cisaillement, et non la rotation d'un bloc.
 * Le GPS mesure quelques années, souvent entre deux séismes. Près d'une faille bloquée, il diffère normalement du mouvement à long terme.
+* Les réseaux déformables sont continus : le glissement sur une faille y est réparti sur la largeur des mailles.
+* Le taux de déformation GPS dépend du lissage choisi. Les directions changent peu, mais les valeurs varient, par exemple de 57 à 78 sur le front nord du Pamir. Elles sont les moins sûres dans le bassin tadjik.
 
 ## Articles sur le Pamir
 
@@ -68,3 +103,4 @@ Le changement le plus fort concerne la transition entre le Pamir et la bordure o
 ## Données GPS
 
 * Wang D., Zhao B., Li J., Metzger S., et al. (2024). Recent Block Kinematics and Fault Slip Rates in the Pamir, Central Asia, From an Integrated GNSS Velocity Field. *Tectonics*, 43, e2024TC008475. [doi:10.1029/2024TC008475](https://doi.org/10.1029/2024TC008475) · données : [doi:10.5281/zenodo.13870599](https://doi.org/10.5281/zenodo.13870599) (CC-BY 4.0)
+* Shen Z.-K., Wang M., Zeng Y., Wang F. (2015). Optimal Interpolation of Spatially Discretized Geodetic Data. *Bulletin of the Seismological Society of America*, 105, 2117-2127. [doi:10.1785/0120140247](https://doi.org/10.1785/0120140247)
