@@ -22,6 +22,14 @@ Ces données soutiennent les modèles de collision faisant intervenir une zone d
 
 *Le référentiel est celui de l'article, fondé sur les données paléomagnétiques d'Australie ; avec un autre référentiel, les latitudes changent. Les limites de plaques sont dessinées à 16 âges et interpolées entre ces âges ; l'intervalle de 95 à 70 Ma est le moins contraint. Le front himalayen apparaît à l'intérieur de la Grande Inde, à sa position de 45 Ma ; son apparition progressive entre 48 et 45 Ma est un choix de représentation. Points rouges : magmatisme daté à ±2,5 Ma, base de données de Chapman et Kapp (2017).*
 
+**Les océans disparus, de 200 Ma à aujourd'hui.**
+
+<video controls muted loop playsinline preload="metadata" poster="/paleomagnetisme/videos/inde_birmanie_ocean.jpg" style="width:100%; max-width:800px"><source src="/paleomagnetisme/videos/inde_birmanie_ocean.mp4" type="video/mp4"></video>
+
+*Âge des fonds océaniques au cours du temps, en millions d'années. Les positions des continents et des blocs suivent les rotations de Westerweel et al. (2025). Seule la croûte encore présente aujourd'hui est datée par les anomalies magnétiques ([Seton et al., 2020](https://doi.org/10.1029/2020GC009214)) ; sa limite est en tireté blanc. **Tout le reste est une hypothèse :** ces fonds ont disparu par subduction, et leurs âges sont déduits du mouvement des plaques, en supposant une ouverture symétrique.*
+
+Dans ce scénario, un bassin océanique étroit s'ouvre au Jurassique, entre 170 et 160 Ma, entre la Birmanie centrale et la chaîne indo-birmane, où l'on retrouve aujourd'hui des ophiolites. À partir de 120 Ma, sa croûte plonge sous la Birmanie centrale, ce qui pourrait expliquer le magmatisme daté d'environ 100 Ma.
+
 **Les diapositives (en anglais).** Six figures tirées de Westerweel et al. (2025) : âges des zircons détritiques et provenance des sédiments, position du bloc birman au Jurassique supérieur, puis reconstructions de sa dérive de 95 à 20 millions d'années. Cliquez dans la présentation, puis avancez avec les flèches du clavier ou un clic.
 
 <iframe src="/paleomagnetisme/conferences/burma/index.html" title="Diapositives sur la dérive du bloc birman" style="width:100%; aspect-ratio:16/9; border:0;" allowfullscreen></iframe>

@@ -22,6 +22,14 @@ These data support collision models involving a Trans-Tethyan subduction zone in
 
 *The reference frame is that of the article, based on paleomagnetic data from Australia; with another frame, the latitudes change. Plate boundaries are drawn at 16 ages and interpolated between them; the interval from 95 to 70 Ma is the least constrained. The Himalayan front appears within Greater India, at its 45 Ma position; its gradual appearance between 48 and 45 Ma is a drawing choice. Red dots: magmatism dated within ±2.5 Myr, database of Chapman and Kapp (2017).*
 
+**The vanished oceans, from 200 Ma to the present.**
+
+<video controls muted loop playsinline preload="metadata" poster="/paleomagnetisme/videos/inde_birmanie_ocean_en.jpg" style="width:100%; max-width:800px"><source src="/paleomagnetisme/videos/inde_birmanie_ocean_en.mp4" type="video/mp4"></video>
+
+*Age of the ocean floor through time, in millions of years. The positions of continents and blocks follow the rotations of Westerweel et al. (2025). Only the crust still present today is dated by magnetic anomalies ([Seton et al., 2020](https://doi.org/10.1029/2020GC009214)); its limit is the dashed white line. **Everything else is hypothetical:** this ocean floor has been lost to subduction, and its age is inferred from plate motions, assuming symmetric spreading.*
+
+In this scenario, a narrow ocean basin opens in the Jurassic, between 170 and 160 Ma, between Central Burma and the Indo-Burman Ranges, where ophiolites are found today. From 120 Ma onwards, its crust sinks beneath Central Burma, which could explain the magmatism dated to about 100 Ma.
+
 **The slides.** Six figures from Westerweel et al. (2025): detrital zircon ages and sediment provenance, the position of the Burma Terrane in the Late Jurassic, then reconstructions of its drift from 95 to 20 million years ago. Click inside the presentation, then advance with the arrow keys or a click.
 
 <iframe src="/paleomagnetisme/conferences/burma/index.html" title="Slides on the drift of the Burma Terrane" style="width:100%; aspect-ratio:16/9; border:0;" allowfullscreen></iframe>
