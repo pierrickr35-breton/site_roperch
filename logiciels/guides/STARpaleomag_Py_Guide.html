@@ -1,0 +1,1396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STARpaleomag_Py Guide</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+
+<style>
+  :root {
+    --bg: #f1ede3;
+    --surface: #fbf9f4;
+    --surface-2: #e9e2d2;
+    --ink: #2b2620;
+    --ink-soft: #6b6152;
+    --ink-faint: #948a78;
+    --line: #ddd4bf;
+    --accent: #2b4c8c;
+    --accent-ink: #ffffff;
+    --accent-soft: #e3e9f4;
+    --rust: #9a4520;
+    --rust-soft: #f3e3da;
+    --code-bg: #eae3d3;
+    --shadow: 0 1px 2px rgba(43,38,32,0.06), 0 8px 24px -12px rgba(43,38,32,0.18);
+    --radius: 10px;
+  }
+
+  :root:not([data-theme="light"]) {
+    @media (prefers-color-scheme: dark) {
+      --bg: #1c1a16;
+      --surface: #242019;
+      --surface-2: #2d2820;
+      --ink: #ece6d8;
+      --ink-soft: #b3a891;
+      --ink-faint: #8a8070;
+      --line: #3c362b;
+      --accent: #7fa0e0;
+      --accent-ink: #14213d;
+      --accent-soft: #263252;
+      --rust: #e0895f;
+      --rust-soft: #3a2620;
+      --code-bg: #2a251d;
+      --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px -12px rgba(0,0,0,0.5);
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #1c1a16;
+    --surface: #242019;
+    --surface-2: #2d2820;
+    --ink: #ece6d8;
+    --ink-soft: #b3a891;
+    --ink-faint: #8a8070;
+    --line: #3c362b;
+    --accent: #7fa0e0;
+    --accent-ink: #14213d;
+    --accent-soft: #263252;
+    --rust: #e0895f;
+    --rust-soft: #3a2620;
+    --code-bg: #2a251d;
+    --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px -12px rgba(0,0,0,0.5);
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Public Sans", system-ui, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3 {
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 600;
+    text-wrap: balance;
+    color: var(--ink);
+  }
+
+  code, .mono {
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+  }
+
+  a { color: var(--accent); }
+
+  .layout {
+    display: grid;
+    grid-template-columns: 260px minmax(0, 1fr);
+    gap: 0;
+    max-width: 1180px;
+    margin: 0 auto;
+  }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    grid-column: 1 / -1;
+    padding: 4rem 2.5rem 2.5rem;
+    border-bottom: 1px solid var(--line);
+    display: flex;
+    align-items: flex-end;
+    gap: 2rem;
+    flex-wrap: wrap;
+  }
+
+  .hero-mark {
+    width: 64px;
+    height: 64px;
+    flex: none;
+  }
+
+  .hero-text .eyebrow {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 0.78rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--rust);
+    margin: 0 0 0.6rem;
+  }
+
+  .hero-text h1 {
+    font-size: clamp(2rem, 4vw, 2.75rem);
+    margin: 0 0 0.5rem;
+    letter-spacing: -0.01em;
+  }
+
+  .hero-text p {
+    margin: 0;
+    max-width: 60ch;
+    color: var(--ink-soft);
+    font-size: 1.05rem;
+  }
+
+  /* ---------- Nav ---------- */
+  nav.toc {
+    padding: 2.5rem 1.5rem 3rem 2.5rem;
+    position: sticky;
+    top: 0;
+    align-self: start;
+    max-height: 100vh;
+    overflow-y: auto;
+  }
+
+  nav.toc .toc-title {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    margin: 0 0 0.9rem;
+  }
+
+  nav.toc ul {
+    list-style: none;
+    margin: 0 0 1.75rem;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+
+  nav.toc a {
+    display: block;
+    text-decoration: none;
+    color: var(--ink-soft);
+    font-size: 0.92rem;
+    padding: 0.3rem 0.6rem;
+    border-radius: 7px;
+    border-left: 2px solid transparent;
+  }
+
+  nav.toc a:hover {
+    background: var(--surface-2);
+    color: var(--ink);
+  }
+
+  nav.toc .toc-sub a {
+    padding-left: 1.1rem;
+    font-size: 0.85rem;
+  }
+
+  /* ---------- Main ---------- */
+  main {
+    padding: 2.5rem 2.5rem 6rem 1.5rem;
+    min-width: 0;
+  }
+
+  .intro {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 1.75rem 2rem;
+    margin-bottom: 3rem;
+    box-shadow: var(--shadow);
+  }
+
+  .intro h2 { margin-top: 0; font-size: 1.3rem; }
+
+  .workflow {
+    list-style: none;
+    counter-reset: step;
+    margin: 1.2rem 0 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 0.9rem;
+  }
+
+  .workflow li {
+    counter-increment: step;
+    position: relative;
+    padding: 0.9rem 1rem 0.9rem 2.4rem;
+    background: var(--surface-2);
+    border-radius: 8px;
+    font-size: 0.92rem;
+  }
+
+  .workflow li::before {
+    content: counter(step);
+    position: absolute;
+    left: 0.75rem;
+    top: 0.85rem;
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 500;
+    font-size: 0.8rem;
+    color: var(--accent);
+  }
+
+  .workflow strong { display: block; color: var(--ink); margin-bottom: 0.15rem; }
+  .workflow span { color: var(--ink-soft); }
+
+  section.menu {
+    margin-bottom: 3.5rem;
+    scroll-margin-top: 1.5rem;
+  }
+
+  section.menu > h2 {
+    font-size: 1.6rem;
+    display: flex;
+    align-items: baseline;
+    gap: 0.6rem;
+    margin-bottom: 0.3rem;
+  }
+
+  section.menu > h2 .menu-tag {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 0.85rem;
+    color: var(--accent);
+    background: var(--accent-soft);
+    padding: 0.15rem 0.55rem;
+    border-radius: 999px;
+    font-weight: 500;
+  }
+
+  section.menu > .menu-desc {
+    color: var(--ink-soft);
+    margin: 0 0 1.5rem;
+    max-width: 68ch;
+  }
+
+  h3.group {
+    font-family: "Public Sans", sans-serif;
+    font-size: 0.78rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    font-weight: 600;
+    margin: 2rem 0 0.75rem;
+    scroll-margin-top: 1.5rem;
+  }
+
+  h3.group:first-of-type { margin-top: 0.5rem; }
+
+  .item {
+    display: grid;
+    grid-template-columns: minmax(180px, 260px) 1fr;
+    gap: 0.4rem 1.4rem;
+    padding: 0.85rem 0;
+    border-top: 1px solid var(--line);
+    align-items: baseline;
+  }
+
+  .item:last-child { border-bottom: 1px solid var(--line); }
+
+  .item .label {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 0.88rem;
+    color: var(--ink);
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+  }
+
+  .item .desc {
+    color: var(--ink-soft);
+    font-size: 0.95rem;
+  }
+
+  .item .desc strong { color: var(--ink); font-weight: 600; }
+  .item .desc code {
+    background: var(--code-bg);
+    padding: 0.1rem 0.4rem;
+    border-radius: 4px;
+    font-size: 0.85em;
+  }
+
+  .shortcut {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 0.72rem;
+    color: var(--rust);
+    background: var(--rust-soft);
+    padding: 0.08rem 0.4rem;
+    border-radius: 5px;
+    white-space: nowrap;
+  }
+
+  .badge-new {
+    font-family: "Public Sans", sans-serif;
+    font-size: 0.68rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    padding: 0.03rem 0.4rem;
+    border-radius: 5px;
+    font-weight: 600;
+  }
+
+  .badge-todo {
+    font-family: "Public Sans", sans-serif;
+    font-size: 0.68rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--ink-faint);
+    border: 1px solid var(--line);
+    padding: 0.03rem 0.4rem;
+    border-radius: 5px;
+  }
+
+  .callout {
+    background: var(--accent-soft);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    padding: 0.9rem 1.1rem;
+    margin: 1rem 0;
+    font-size: 0.92rem;
+  }
+
+  .callout strong { color: var(--ink); }
+
+  .codeblock {
+    background: var(--code-bg);
+    border-radius: 8px;
+    padding: 0.9rem 1.1rem;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 0.8rem;
+    line-height: 1.55;
+    overflow-x: auto;
+    margin: 0.7rem 0 1.3rem;
+    color: var(--ink);
+    white-space: pre;
+  }
+
+  .table-wrap {
+    overflow-x: auto;
+    margin: 0.5rem 0 2rem;
+  }
+
+  table.maptable {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.87rem;
+    min-width: 640px;
+  }
+
+  table.maptable th, table.maptable td {
+    text-align: left;
+    padding: 0.55rem 0.9rem 0.55rem 0;
+    border-top: 1px solid var(--line);
+    vertical-align: top;
+  }
+
+  table.maptable th {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 0.7rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    font-weight: 600;
+  }
+
+  table.maptable td:first-child, table.maptable th:first-child {
+    font-family: "IBM Plex Mono", monospace;
+    white-space: nowrap;
+    color: var(--ink);
+  }
+
+  table.maptable td code {
+    background: var(--code-bg);
+    padding: 0.08rem 0.35rem;
+    border-radius: 4px;
+    font-size: 0.85em;
+  }
+
+  table.maptable td:last-child, table.maptable th:last-child {
+    color: var(--ink-soft);
+  }
+
+  footer {
+    grid-column: 1 / -1;
+    padding: 2.5rem;
+    border-top: 1px solid var(--line);
+    color: var(--ink-faint);
+    font-size: 0.85rem;
+    text-align: center;
+  }
+
+  @media (max-width: 900px) {
+    .layout { grid-template-columns: 1fr; }
+    nav.toc {
+      position: static;
+      max-height: none;
+      padding: 1.5rem 1.5rem 0;
+      border-bottom: 1px solid var(--line);
+    }
+    nav.toc ul { flex-direction: row; flex-wrap: wrap; margin-bottom: 0.5rem; }
+    nav.toc .toc-sub { display: none; }
+    main { padding: 2rem 1.5rem 4rem; }
+    .item { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="layout">
+
+  <header class="hero">
+    <svg class="hero-mark" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="32" cy="32" r="29" stroke="var(--ink-faint)" stroke-width="1.2"/>
+      <circle cx="32" cy="32" r="2" fill="var(--ink)"/>
+      <path d="M32 8 L37 30 L32 32 L27 30 Z" fill="var(--rust)"/>
+      <path d="M32 56 L27 34 L32 32 L37 34 Z" fill="var(--ink-faint)"/>
+      <text x="32" y="6" text-anchor="middle" font-family="IBM Plex Mono" font-size="5" fill="var(--ink-faint)">N</text>
+    </svg>
+    <div class="hero-text">
+      <p class="eyebrow">Menu reference</p>
+      <h1>STARpaleomag_Py</h1>
+      <p>Paleomagnetic data processing software — demagnetization, direction fitting, paleointensity, MagIC import/export. This guide describes what each entry in the seven menus (PmagFile, Pmag&nbsp;data, Results, Paleointensity, Calcul, Graphics, Help) does, in the same order they appear on screen — one section per menu, one entry per item, top to bottom exactly as in the menu bar.</p>
+    </div>
+  </header>
+
+  <nav class="toc">
+    <p class="toc-title">About</p>
+    <ul>
+      <li><a href="#history">History and foreword</a></li>
+      <li><a href="#philosophy">A way of working</a></li>
+    </ul>
+    <p class="toc-title">Contents</p>
+    <ul>
+      <li><a href="#intro">Data formats</a></li>
+      <li><a href="#workflow">Typical session flow</a></li>
+    </ul>
+    <p class="toc-title">Menus</p>
+    <ul>
+      <li><a href="#pmagfile">PmagFile</a>
+        <ul class="toc-sub">
+          <li><a href="#pmagfile-import">Import</a></li>
+          <li><a href="#pmagfile-export">Export</a></li>
+        </ul>
+      </li>
+      <li><a href="#pmagdata">Pmag data</a>
+        <ul class="toc-sub">
+          <li><a href="#pmagdata-selection">Selection</a></li>
+          <li><a href="#pmagdata-listes">Lists &amp; info</a></li>
+          <li><a href="#pmagdata-orientation">Orientation</a></li>
+        </ul>
+      </li>
+      <li><a href="#results">Results</a>
+        <ul class="toc-sub">
+          <li><a href="#results-manage">Manage</a></li>
+          <li><a href="#results-fitting">Fitting</a></li>
+          <li><a href="#results-quality">Quality</a></li>
+        </ul>
+      </li>
+      <li><a href="#paleointensity">Paleointensity</a></li>
+      <li><a href="#calcul">Calcul</a>
+        <ul class="toc-sub">
+          <li><a href="#calcul-fisher">Fisher</a></li>
+          <li><a href="#calcul-statistiques">Demagnetization statistics</a></li>
+          <li><a href="#calcul-corrections">Corrections &amp; tools</a></li>
+        </ul>
+      </li>
+      <li><a href="#graphics">Graphics</a>
+        <ul class="toc-sub">
+          <li><a href="#graphics-traces">Plots</a></li>
+          <li><a href="#graphics-session">Session tools</a></li>
+        </ul>
+      </li>
+      <li><a href="#help">Help</a></li>
+    </ul>
+    <p class="toc-title">Reference</p>
+    <ul>
+      <li><a href="#format">.prmag file format</a>
+        <ul class="toc-sub">
+          <li><a href="#format-structure">Record structure</a></li>
+          <li><a href="#format-magic">MagIC mapping</a></li>
+        </ul>
+      </li>
+      <li><a href="#pmagres">.pmagres file format</a>
+        <ul class="toc-sub">
+          <li><a href="#pmagres-specimen">Specimen results</a></li>
+          <li><a href="#pmagres-mean">Site mean results</a></li>
+        </ul>
+      </li>
+      <li><a href="#pmagani">.pmagani file format</a>
+        <ul class="toc-sub">
+          <li><a href="#pmagani-columns">Columns</a></li>
+          <li><a href="#pmagani-ams">AMS_Py &amp; the Kappabridge</a></li>
+        </ul>
+      </li>
+      <li><a href="#pmagint">.pmagint file format</a>
+        <ul class="toc-sub">
+          <li><a href="#pmagint-columns">Columns</a></li>
+          <li><a href="#pmagint-f1f2">f1 / f2 explained</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <section class="intro" id="history">
+      <h2>History and foreword</h2>
+      <p>This program (STAR, for <em>Système de Traitement des Aimantations Rémanentes</em> — remanent magnetization processing system) has been built up over more than four decades.</p>
+      <p>In the early 1980s, researchers at the paleomagnetism laboratory of the Institut de Géologie de Rennes (N. Bonhommet, H. Perroud, P. Roperch, J-P. Cogné, A. Chauvin, among others) helped develop in-house programs for processing paleomagnetic data, which at the time was stored in binary formats. The growing power of computers eventually made it possible to leave those binary formats behind.</p>
+      <p>With the arrival of the Mac II in the late 1980s, I began building a Mac application (Starmac, for "star on Mac") with menus and graphics, first written in C. It wasn't until the 2000s that I returned to Fortran, because Absoft's Fortran compilers made it possible to build applications with graphical windows and menus (the MRWE, then AWE, environments).</p>
+      <p>When the Absoft company closed its doors in 2022, these applications were on track to disappear.</p>
+      <p>The rise of AI opened up a new way of working for me, and it was Anthropic's Claude that made it possible to rebuild and modernize these applications.</p>
+      <p>Concretely, the rebuild means the Fortran/AWE codebase (Absoft-only, tied to a compiler and a windowing toolkit that no longer exist) has become a plain <strong>Python 3</strong> application: <strong>Tkinter</strong> for the menus, dialogs and windows (in place of AWE), <strong>Matplotlib</strong> for every plot (Zijderveld, stereonet, Arai diagram, IRM/susceptibility curves), and a direct dependency on <strong>PmagPy</strong> — the community paleomagnetism library — wherever a MagIC-standard statistic is involved (Hext F-test for anisotropy, MAD/DANG/FRAC/f<sub>vds</sub> for paleointensity), so those numbers match what any other MagIC-aware tool would compute. The result runs unmodified on macOS, Windows and Linux, with no Absoft runtime or licence to install. Wherever the original Fortran encoded a real scientific choice — an algorithm, a convention — the port follows it deliberately rather than silently "modernizing" the numbers.</p>
+      <p>None of this is something a user of the software ever needs to know. Being written in Python matters for whoever wants to read, extend or fix the code — it has no bearing on how the program is used day to day: you launch it, get the same menus, dialogs and plots described in this guide, and work through them exactly as before, with no Python (or Fortran) knowledge required.</p>
+      <div class="callout">
+        <strong>Open source, and an invitation.</strong> The source code is available on GitHub, alongside its sibling application for anisotropy of magnetic susceptibility, <strong>AMS_Py</strong>. I strongly encourage researchers and students who wish to use and modify these programs to do so through Claude — above all, it is what opened up a whole new world of programming for me.
+      </div>
+      <p style="color:var(--ink-soft); font-size:0.9rem; max-width:68ch;">— P. Roperch</p>
+    </section>
+
+    <section class="intro" id="philosophy">
+      <h2>A way of working</h2>
+      <p>This software covers most of what <strong>Demag_GUI</strong> and <strong>Thellier_GUI</strong> offer, and for a lot of everyday processing it's arguably a simpler way to work with the data than going through Jupyter notebooks. <a href="https://paleomagnetism.org">paleomagnetism.org</a> can also visualize some of the same data, but not paleointensity data.</p>
+      <p>Demag_GUI and paleomagnetism.org both take a fundamentally <em>specimen-by-specimen</em> approach: one specimen loaded, interpreted, and moved past before the next. STARpaleomag_Py can work that way too — select, visualize and process one specimen at a time is the default rhythm of <code>best lines…</code>, the Arai diagram, and so on. But <code>Select site…</code> combined with <code>Select data…</code>'s step-range filter (see <a href="#pmagdata-selection">Selection</a>) lets you build a selection spanning an entire <em>site</em>, narrowed to one particular temperature or AF interval — and several plots in the Graphics menu then draw that whole group together on one plot rather than one specimen at a time: <code>Stereo data</code>, <code>XYgraph</code> and <code>Susceptibility</code> each take the full selection and plot one curve or point set per specimen. The Zijderveld plot is the exception — it's deliberately per-specimen, one diagram at a time, since it's where you actually pick step ranges and fit a line or plane.</p>
+      <div class="callout">
+        <strong>Why look at a site all at once.</strong> That group view works in every orientation — specimen coordinates as well as in-situ and tilt-corrected (see <a href="#pmagdata-orientation">Orientation (SC/IS/TC)</a>) — and specimen coordinates specifically are where equipment-level problems tend to become visible: a magnetization systematically picked up during AF demagnetization (see <a href="#calcul-corrections">GRM</a>), or a strong residual field left in a thermal furnace, both show up as a shared, non-random pattern across specimens in the <em>instrument's own frame</em> — a pattern easy to miss specimen by specimen, but obvious once several specimens are plotted together in the frame where the equipment itself operates.
+      </div>
+      <p>Selecting a whole site within one temperature or field interval also gives a fast read on how a group of specimens actually behaves during demagnetization — not the fine detail of any one specimen's fit, but the shared shape of the group's response, which is its own kind of useful signal in paleomagnetism, not just a shortcut for going through specimens faster one by one.</p>
+      <div class="callout">
+        <strong>Recording susceptibility at every thermal step.</strong> It's worth measuring magnetic susceptibility when measuring the NRM, and including after each thermal-demagnetization step, not only at the start — <code>.prmag</code> has always carried a susceptibility column (<code>s</code>) per measurement, and <code>Susceptibility</code> in the Graphics menu plots it against step for the whole selection at once. Few laboratories actually measure it this systematically, but it's genuinely worth the extra reading. Magnetic susceptibility is a good proxy for the amount and nature of the magnetic minerals in the sample. A susceptibility jump partway through a heating sequence is often the clearest sign that a mineralogical transformation happened during that heating step, before the direction or intensity data alone would show anything unusual. This matters particularly in sedimentary rocks carrying sulfides (which readily alter to magnetite on heating) and in volcanic rocks carrying maghemite (which inverts to hematite at a characteristic temperature, with a strong decrease in magnetic susceptibility) — cases where the susceptibility curve can flag exactly which chemical changes happened in the sample.
+      </div>
+      <p style="color:var(--ink-soft); font-size:0.9rem; max-width:68ch;">— P. Roperch</p>
+    </section>
+
+    <section class="intro" id="intro">
+      <h2>Data formats: .prmag, MagIC, and Utrecht/PMAG2</h2>
+      <p>STARpaleomag_Py works internally on a single, uniform format — <code>.prmag</code> — no matter where the data originally came from. <strong>MagIC</strong> and <strong>Utrecht/PMAG2</strong> are external formats you <em>import from</em>: STARpaleomag_Py converts them to <code>.prmag</code> once, on load, and never touches their original files again. <code>.prmag</code> is not "the MagIC format" renamed — it is STARpaleomag_Py's own working format, close enough to MagIC's conventions to make round-tripping straightforward, but with its own header, units, and one-block-per-specimen layout (full column reference: <a href="#format">.prmag file format</a>).</p>
+
+      <div class="table-wrap">
+        <table class="maptable">
+          <thead><tr><th>Format</th><th>What it is</th><th>Structure</th><th>Relationship to STARpaleomag_Py</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>.prmag</td>
+              <td>STARpaleomag_Py's own internal working format</td>
+              <td>Plain text, one block per specimen (4 header lines + a tab-separated measurement table), angles in degrees, fields in mT/µT, temperatures in °C</td>
+              <td><strong>Native.</strong> Everything in the app — fitting, plots, paleointensity, anisotropy — reads and writes this format directly. Every other format is converted <em>to</em> this one before STARpaleomag_Py can use it.</td>
+            </tr>
+            <tr>
+              <td>MagIC</td>
+              <td>The community's shared archival/publication database (<a href="https://earthref.org/MagIC/">earthref.org/MagIC</a>) — the standard for depositing and re-using published paleomagnetic data</td>
+              <td>Several separate tables (<code>sites.txt</code>, <code>samples.txt</code>, <code>specimens.txt</code>, <code>measurements.txt</code>, <code>locations.txt</code>), one row per record, SI units (Tesla, Kelvin)</td>
+              <td><strong>Import and export.</strong> <code>Import MagIC contribution file…</code> converts a downloaded contribution to <code>.prmag</code> (see the field-mapping table under <a href="#format-magic">.ren file format</a>); <code>export Rennes to Magic…</code> goes the other way, to deposit results.</td>
+            </tr>
+            <tr>
+              <td>Utrecht / PMAG2</td>
+              <td>The file format of <a href="https://paleomagnetism.org">paleomagnetism.org</a>'s PMAG2 interpretation tool (Utrecht University) — despite the <code>.col</code> extension, it is JSON</td>
+              <td>One file per batch (often several sites at once), specimens already resolved to x/y/z in the specimen frame, optionally carrying PMAG2's own line/plane interpretations</td>
+              <td><strong>Import only.</strong> Converts to <code>.prmag</code>, plus a companion <code>.pmagres</code> when the file carries interpretations — see the notes below.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <strong>Why not just use MagIC everywhere?</strong> MagIC's table-per-record layout is built for archiving and exchange, not for the interactive, one-specimen-at-a-time work STARpaleomag_Py is built around — Zijderveld fitting, Arai diagrams, removing a bad step and re-numbering the rest. <code>.prmag</code> keeps everything about one specimen together in one readable block, in the units actually read off the lab instruments (mT/µT/°C, not Tesla/Kelvin) — the MagIC/Utrecht conversion happens once, at the file boundary, not throughout the app.
+      </div>
+
+      <p style="color:var(--ink-soft); font-size:0.95rem; max-width:70ch; margin-top:1.5rem;"><strong style="color:var(--ink);">Utrecht/PMAG2 conversion notes</strong> — three points worth knowing if you compare a re-imported specimen against PMAG2's own display:</p>
+      <ul style="color:var(--ink-soft); max-width:70ch;">
+        <li><strong>No site concept.</strong> PMAG2 dropped the notion of "site" entirely (one sample = one site, by design — not a STARpaleomag_Py choice), and a specimen name like <code>BN4.1A</code> carries no reliable site separator. STARpaleomag_Py uses the <code>.col</code> file's own name as the site (a file can bundle several real sites, e.g. <code>SR1-3-4-10-11.col</code> — split manually afterwards in STARpaleomag_Py if that matters for your dataset).</li>
+        <li><strong>Core orientation.</strong> PMAG2's <code>coreAzimuth</code>/<code>coreDip</code> use a different convention from STARpaleomag_Py's own <code>caz</code>/<code>cin</code>: <code>caz = coreAzimuth + 90</code> (same rule as the MagIC azimuth convention below), <code>cin = 90 − coreDip</code>. This rule reproduces PMAG2's own geographic-frame vectors.</li>
+        <li><strong>Magnetization units.</strong> PMAG2 stores x/y/z already divided by volume (µA/m, a magnetization) rather than the raw moment in Am² that <code>.prmag</code> expects — reconverted on import (moment = µA/m × volume(cm³) × 10⁻¹²).</li>
+      </ul>
+      <p style="color:var(--ink-soft); font-size:0.95rem; max-width:70ch;"><strong style="color:var(--ink);">MagIC conversion notes</strong> — the conventions applied when importing (see the full column table under <a href="#format-magic">.prmag file format</a> for every field): azimuth in <code>.prmag</code> is the azimuth of the specimen's X axis <em>plus 90°</em> relative to MagIC's own <code>azimuth</code>; dip is the negative of the X axis's dip from horizontal; and MagIC's <code>bed_dip_direction</code> becomes STARpaleomag_Py's <code>bed_dip_strike + 90</code>. The per-measurement <code>quality</code> column (<code>g</code>/<code>b</code>) is read straight from MagIC's own <code>quality</code> field in <code>measurements.txt</code> — MagIC already carries this exact <code>g</code>/<code>b</code> convention per measurement, so a specimen already flagged <code>b</code> on some steps in the source contribution arrives into <code>.prmag</code> already flagged, ready for <code>Remove bad-quality (b) steps…</code> without having to re-identify the problem steps by hand; only when MagIC's own field is absent does it fall back to <code>n.d</code>. Utrecht/PMAG2 carries no such flag at all, so that import path has nothing to read and marks every step <code>g</code> unconditionally — mark individual steps <code>b</code> afterwards in STARpaleomag_Py as you identify problems (see <a href="#pmagint">.pmagint</a>).</p>
+    </section>
+
+    <section class="intro" id="workflow">
+      <h2>Typical session flow</h2>
+      <p>Most interpretations follow the same sequence, whatever the dataset:</p>
+      <ol class="workflow">
+        <li><strong>Load</strong><span>PmagFile → Open pmag file… (or a MagIC import)</span></li>
+        <li><strong>Select</strong><span>Pmag data → Select data… / Select site…</span></li>
+        <li><strong>Visualize</strong><span>Graphics → Zijderveld / Stereo data</span></li>
+        <li><strong>Interpret</strong><span>Calcul → best lines… / best planes…</span></li>
+        <li><strong>Export</strong><span>PmagFile → export… or Graphics → Export SVG…</span></li>
+      </ol>
+      <div class="callout">
+        <strong>Current orientation (SC / IS / TC).</strong> All displayed directions — in plots as well as in <code>List results</code> — are recomputed live according to the orientation selected in Pmag&nbsp;data: <em>Sample</em> (raw specimen frame), <em>In situ</em> (drilling correction) or <em>Tilt cor.</em> (plus bedding-tilt correction). Values are always stored in the specimen frame; changing the orientation changes nothing in memory, only the display.
+      </div>
+      <div class="callout">
+        <strong>Keyboard shortcuts.</strong> Shown in parentheses after some labels, e.g. <span class="shortcut">Cmd+E</span>. Always <code>Cmd</code> or <code>Cmd+Ctrl</code> — never <code>Ctrl</code> alone, to avoid conflicting with the input field's own editing shortcuts.
+      </div>
+    </section>
+
+    <!-- ========================= PMAGFILE ========================= -->
+    <section class="menu" id="pmagfile">
+      <h2>PmagFile <span class="menu-tag">files</span></h2>
+      <p class="menu-desc">Load data, import from MagIC, export to various formats.</p>
+
+      <h3 class="group" id="pmagfile-import">Import</h3>
+      <div class="item" id="pmagfile-open">
+        <div class="label">Open Pmag file… <span class="shortcut">Cmd+O</span></div>
+        <div class="desc">Loads a <code>.prmag</code> file (or a legacy <code>.ren</code>, read as-is — see <a href="#format">.prmag file format</a>). Locates the associated <code>.pmagres</code> file (results) in the same folder. The text window is not cleared and the sample list is not written into it; the selection and the results already in memory are kept (the console says how many), so specimens and results from several files can be combined. Use <em>Init selection</em> / <em>Init results</em> to clear them. A fit on a specimen selected from a previously opened file is archived in that file's own <code>.pmagres</code>, and the automatic interpretations refuse a selection that mixes files.</div>
+      </div>
+      <div class="item" id="pmagfile-list">
+        <div class="label">List samples of the open file…</div>
+        <div class="desc">Opens a separate window listing the samples of the open file (ID, number of measurements, dip and azimuth of the core). The window can stay open while you work.</div>
+      </div>
+      <div class="item" id="pmagfile-legacy">
+        <div class="label">Import Starmac legacy files…</div>
+        <div class="desc">Upgrades an old Rennes-format data file — 1, 2 or 3 header lines per specimen, even mixed within the same file — straight to the current 3-line header format, then on to <code>.prmag</code>, in a single step. An external "complement" table can fill in Site/Formation/Age/Lithology alongside, but it's optional: without one, or for a specimen it doesn't cover, the conversion still proceeds, with <code>Not Specified</code> in the geology fields rather than blocking the import — exactly what <code>Complete sample information…</code> is for afterwards. Each measurement's one- or two-character legacy instrument code is spelled out into a readable <code>instrument</code> field: <code>S</code>→Schonstedt, <code>M…</code>→Molspin spinner, <code>C1</code>→2G magnetometer one position, <code>C4</code>→2G magnetometer 4 positions, <code>J</code>/<code>J?</code>→Agico Spinner, <code>J5</code>/<code>J6</code>→Agico Spinner Jr5/Jr6 (distinct from <code>JA</code>/<code>J2</code>, which name the measurement <em>protocol</em> — automatic vs. 2-position — not the instrument model). A susceptibility of 10&nbsp;000 or more, glued to the instrument code in the old fixed-column files (<code>C121511.0</code>), is read correctly. The companion <code>.r</code> results file is converted to <code>.pmagres</code> as well, whether or not its lines start with the old <code>c: &lt;number&gt;</code> prefix; AF steps written in Oersted are brought back to mT by matching each fit against the specimen's measurements (a fit running from 350&nbsp;°C to 20&nbsp;mT is recognized), and each site mean keeps its k, its number of lines and planes (column <code>L/P</code>) and gets its VGP dp/dm. Old <code>.r</code> means without a list of specimens get one rebuilt by calculation: the subset of the site's specimen results whose Fisher mean gives back the same direction, a95, n and lines/planes; the <em>site</em> selection mode (<code>s</code>) does the same on the fly. A result already selected is never added twice.</div>
+      </div>
+      <div class="item" id="pmagfile-formats">
+        <div class="label">Import MagIC contribution to .prmag format…</div>
+        <div class="desc">Converts a <strong>combined</strong> MagIC contribution file (as downloaded from earthref.org — all tables in a single <code>.txt</code>) into a <code>.prmag</code> file. Site/Formation/Age/Lithology fields (and, when present, <code>stratigraphic_height</code>) are decoded automatically and remain available on each specimen. Several companion files are generated in the same pass, whenever the contribution actually carries the corresponding data: the <a href="#pmagres">.pmagres</a> file (already-interpreted directions from <code>specimens.txt</code>/<code>sites.txt</code>, re-fit through STARpaleomag_Py's own native fit rather than copied as-is, plus site means archived as given), a <code>redo_pint_contribution_&lt;num&gt;.txt</code> file — one <code>specimen tmin tmax cooling aniso_corr</code> line per quality-<code>g</code> paleointensity determination found in <code>specimens.txt</code> (method_codes carrying <code>LP-PI-TRM</code>, or the generic <code>LP-PI</code> tag some contributions use instead for the very same thermal Thellier/IZZI protocol), directly usable with <code>View batch of Paleoint Results…</code> to replay every paleointensity interval the contribution already reports — and, when <code>specimens.txt</code> already carries a pre-computed anisotropy tensor (<code>aniso_s</code>, from an ATRM/AARM/AMS experiment run by any lab or software, not just this one), a matching <a href="#pmagani">.pmagani</a> row (<code>A0</code> for TRM, <code>AA</code> for ARM, <code>N0</code> for susceptibility).
+          <div class="callout" style="margin-top:0.6rem;"><strong>Rebuilding sites from coordinates.</strong> Many contributions exported from Utrecht/PMAG2 declare one site per sample, so the real site only survives as a shared lat/lon. When several sites of the file have exactly the same coordinate, the dialog says how many coordinates would group how many sites, and asks <code>Group the sites with the same lat/lon into one site? y/N</code>. Only sites that also share the same geologic class and type (<code>geologic_classes</code>/<code>geologic_types</code>, compared regardless of case and term order) are grouped: a lava flow and a sediment sampled at the same point stay two sites, the coordinate name then being followed by the class (<code>-20.32_14.13_extrusive</code>). The new site is named after the original site when it is alone, otherwise after the common prefix of the grouped names (<code>HO01.1</code>, <code>HO01.2</code> → <code>HO01</code>) when it is unambiguous, otherwise after the coordinate itself (<code>44.2546_102.1861</code>); a table <code>&lt;file&gt;_sites_from_coordinates.txt</code> next to the <code>.prmag</code> lists every new site with the original sites it contains. The default is <strong>No</strong>: a stratigraphic section is often given a single coordinate for all its levels (280 levels at one coordinate in one real contribution), and coordinates rounded to one or two decimals (≈10 km / 1 km) can merge distinct sites — check the table before computing site means. Site means already present in the contribution keep their original names in the <code>.pmagres</code>. <strong>Paleointensities:</strong> when the contribution carries published paleointensity intervals, they are written to <code>redo_pint_contribution_NUM.txt</code> and then <strong>recomputed automatically</strong> on the imported measurements — the same calculation as <em>Rapid view/recompute from redo file…</em> (native fit, anisotropy and cooling-rate factors of the contribution, parallel PmagPy computation), without any question — and written to the <code>.pmagint</code> of the new file, ready for <em>Evaluate paleointensity estimates</em> or the automatic overview. The import message gives how many intervals were recomputed and how many could not be (specimen or interval missing in the measurements, or no lab field). The anchored directions are not added to <code>.pmagres</code>. <strong>Site means:</strong> the site directions of the contribution are archived in <code>.pmagres</code> in the frame given by <code>dir_tilt_correction</code> (0 = geographic, 100 = tilt corrected). When <code>dir_tilt_correction</code> is missing and the site has no bedding dip (<code>bed_dip</code> 0 or absent) — typically young volcanics — the mean is taken as geographic = tilt corrected and archived in both frames. An explicit <code>-1</code> (specimen coordinates), or a missing value on a tilted site, is still skipped.</div></div>
+      </div>
+      <div class="item" id="magic-check">
+        <div class="label">Check a MagIC contribution (detailed report)… <span class="badge-new">new</span></div>
+        <div class="desc">Checks a MagIC contribution without importing it and prints a detailed report (also saved as <code>&lt;contribution&gt;_MagIC_check.txt</code>). The same check runs automatically at every <code>Import MagIC contribution…</code>: its report is written next to the <code>.prmag</code> and the end-of-import message lists the errors found. Nothing is changed in the file. The report starts with the <strong>orientation</strong> problems (sample azimuth/dip and bedding: values out of range, contradictory orientations for the same sample, positive dips, measurement directions in the wrong frame, bedding strike entered as dip direction), since they make every in situ and tilt-corrected direction wrong; then the other problems sorted by severity (<strong>ERROR</strong>, <strong>WARNING</strong>, <strong>INFO</strong>), each with its number of occurrences and a few examples (table, line number in the file, name). In the console, errors are written in red and bold. Two families of checks:
+          <ul>
+            <li><strong>The MagIC 3.0 data model itself</strong>, in its official version published by EarthRef (<code>magic.earthref.org/MagIC/data-models/3.0</code>): a copy is shipped with STARpaleomag_Py and refreshed from EarthRef at most once a month when the computer is online (the report says which version was used). The method codes and controlled vocabularies are the official ones as well, taken from the MagIC website's own repository (<code>github.com/earthref/MagIC</code>, the lists the MagIC upload tool validates against), with the same monthly refresh and shipped copy. The older copies distributed with PmagPy are not used. Checked: unknown tables and columns, repeated tables or columns, rows with a wrong number of fields, required columns missing or empty (a latitude, longitude or geologic class, type or lithology given at the site level counts for its samples and specimens, as in MagIC practice and in the import itself), values that are not numbers, values outside their bounds (e.g. a latitude above 90°, a negative longitude), terms outside the controlled vocabularies (geologic classes, lithologies, polarity, quality flags…), unknown method codes, and links between tables that point to nothing (a specimen whose sample does not exist…).</li>
+            <li><strong>Problems actually met in published contributions</strong>: <em>duplicates</em> of sites, samples and specimens — identical rows, the same name described with contradictory values (two coordinates, two locations, two beddings…), names identical except for quotes, spaces or case; suspicious names (quotes, <code>0.0</code>); a sample attached to two sites; one site per sample with shared coordinates; the same treatment step measured several times; measurements without any <code>LT-</code> treatment code (ignored by PmagPy's Demag GUI) or with <code>LT-HT-Z</code>; measurement directions that are not in specimen coordinates — the check recomputes them from <code>magn_x/y/z</code>, the sample orientation and the bedding to tell in which frame they are, and detects a bedding <em>strike</em> entered as dip direction; <code>magn_moment</code> inconsistent with the components; suspicious units (volume in cm³, weight in g, temperature in °C, field in mT); positive sample dips (Utrecht convention); coordinates at 0,0 or rounded to ~10 km; samples away from their site; <code>age_low</code> &gt; <code>age_high</code>; results without coordinate system; field-oriented samples classed as extraterrestrial.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="item">
+        <div class="label">Check all MagIC contributions in a folder… <span class="badge-new">new</span></div>
+        <div class="desc">Runs the same check on every MagIC contribution of a folder (sub-folders not included) and writes one report per contribution plus a summary table <code>00_summary.tsv</code> into <code>&lt;folder&gt;/MagIC_checks</code>. It also compares the contributions with each other and lists those that share the same reference (DOI) or most of their specimen names — usually the same data deposited twice.</div>
+      </div>
+      <div class="item">
+        <div class="label">Import Utrecht/PMAG2 .col to .prmag format…</div>
+        <div class="desc">Converts one or more <code>.col</code> files from <a href="https://paleomagnetism.org">paleomagnetism.org</a>'s PMAG2 tool (Utrecht University — JSON despite the extension) into a single combined <code>.prmag</code>, plus a companion <code>.pmagres</code> for any interpretations PMAG2 already computed. See <a href="#intro">Data formats</a> above for the conventions this conversion relies on (site naming, core-orientation formula, magnetization units).</div>
+      </div>
+      <div class="item">
+        <div class="label">Import IPGP measurements/results to .prmag format… <span class="badge-new">new</span></div>
+        <div class="desc">Converts raw specimen-orientation measurement files from IPGP (Johan Guyodo's format, and the closely related CryoMag/PaleoMac <code>.pmd</code> export) and/or a separate "Results" CSV of already-interpreted directions (Dragomir Dragomirov's format) into <code>.prmag</code>/<code>.pmagres</code>. Core azimuth/dip conventions are verified numerically against the file's own Dg/Ig/Ds/Is columns rather than assumed; AF vs. thermal demagnetization is read straight from a step-label prefix (<code>T…</code>/<code>A…</code>) when present, falling back to a majority-of-steps heuristic otherwise.</div>
+      </div>
+      <div class="item">
+        <div class="label">Import Montpellier .montpellier to .prmag format… <span class="badge-new">new</span></div>
+        <div class="desc">Converts the flat Montpellier table format (one row per measurement: <code>Sample Step Intensity Dec Inc Azimuth Plunge Strike Dip</code>) to <code>.prmag</code>. This format carries no per-specimen volume, so a default (10.8 cm³, the same standard core-plug value used elsewhere in this app) is assumed and can be overridden at import time — it only affects the displayed absolute intensity, never the fitted directions.</div>
+      </div>
+      <div class="item">
+        <div class="label">Import a folder of .pmd files to .prmag format… <span class="badge-new">new</span></div>
+        <div class="desc">Converts a whole folder of <code>.pmd</code> files — one file per specimen, sub-folders included — into a single <code>.prmag</code>, the usual layout of a published demagnetization dataset. It reads the blank-separated variant of the format, with steps written <code>NRM</code>, <code>100C</code> or as a bare number (the prefixed <code>T020</code>/<code>A10</code> forms are accepted too; the fixed-column CryoMag export goes through <code>Import IPGP measurements/results…</code> above). The specimen name is the <strong>file name</strong> (the name inside the file is often truncated), and the site is the part of that name before the last <code>-</code> (<code>JC100-1A</code> and <code>JC100-2</code> → site <code>JC100</code>). Orientation follows <code>azimuth = a + 90</code>, <code>dip = b</code>, bedding <code>s</code>/<code>d</code> unchanged, and <code>Xc</code>/<code>Yc</code>/<code>Zc</code> are taken as moments in Am² with the volume from <code>v=</code> — the file's own Dg/Ig/Ds/Is columns are recovered within their rounding. <strong>Steps measured several times:</strong> the dialog asks whether to keep only the last measurement of each step (default, the usual practice) or to keep them all, the earlier ones marked quality <code>b</code> so they can be reviewed and then removed with <code>Remove bad-quality (b) steps…</code>. A second <code>NRM</code> line in the middle of a sequence is treated as an unlabelled measurement replaced by the step that follows it. The file order is never changed; the report lists the specimens where a step was redone out of order, unknown step labels, and ignored lines (e.g. a sample-holder measurement).</div>
+      </div>
+      <div class="item">
+        <div class="label">Import JR6 paleointensity file to .prmag format… <span class="badge-new">new</span></div>
+        <div class="desc">Converts an AGICO JR6 file (<code>.jr6</code>, fixed columns) from a Thellier-type paleointensity experiment to <code>.prmag</code>. Heating steps are grouped by temperature <em>T</em>: <code>TD<em>T</em></code> is the <strong>R</strong> step (in-field, +Z), <code>TD<em>T</em>+1</code> the <strong>V</strong> step (reversed field, −Z) and <code>TD<em>T</em>+2</code> a <strong>pTRM check</strong> (<strong>P</strong>) re-testing <em>T</em>; a step repeating the temperature of an earlier R is also read as a pTRM check. The applied laboratory field is not in the JR6 file, so it is asked on opening, together with whether it applies to all specimens (otherwise one value per specimen). Core azimuth/dip come from the file; the site is left <code>n.d</code> and the volume is the nominal 10 cm³ of the JR6 pipeline (the paleointensity ratio does not depend on it). Only the R/V/P protocol is handled, not IZZI.</div>
+      </div>
+      <div class="item" id="pmagfile-orient">
+        <div class="label">Orientation: field notes orientation to prmag file… <span class="badge-new">new</span></div>
+        <div class="desc">Turns a raw field-orientation notebook — one line per core, with a magnetic-compass azimuth and, whenever a sun sight was also taken, a sun-compass azimuth and the clock time it was read at — into a ready <code>.prmag</code> (no measurements yet, an instrument hasn't touched these cores), a single <code>.ged</code> file combining every site for AGICO instruments, and a per-core diagnostic report. An empty companion <code>.pmagani</code> (header only) is created alongside the <code>.prmag</code> if one doesn't already exist — ready to archive AMS data into (AMS_Py's <code>Archive ASC into .pmagani…</code>) as soon as it's measured, without waiting for that first archive to bring the file into existence.</div>
+      </div>
+      <div class="callout">
+        <strong>Why sight the same core twice.</strong> On the outcrop, the same reference mark on a core is sighted with two independent methods: a magnetic compass, and — when conditions allow — a sun-compass reading against a known clock time. The sun-compass azimuth is purely astronomical: it depends only on the site's latitude/longitude and the date/time, never on the Earth's magnetic field, so comparing it to the magnetic-compass reading gives the <em>actual local magnetic declination</em> at that spot on that day. That's valuable precisely where a global model can't help: a metal tool near the compass, or a real magnetic anomaly in the outcrop itself, would bias the magnetic-only reading without ever showing up as a discrepancy against a smooth model — only a second, independent sighting catches it. This locally-measured declination is a diagnostic, never applied automatically to correct a magnetic-only core.
+      </div>
+      <div class="callout">
+        <strong>IGRF: correction when there's no sun sight, cross-check when there is.</strong> For every core, the import also computes the declination predicted by the <strong>IGRF</strong> (International Geomagnetic Reference Field, the standard global geomagnetic model) for that site's coordinates and sampling date. The two data-availability cases are handled differently: for a core with <em>no</em> sun sight at all, there's nothing to compare against, so the IGRF declination is applied directly to the magnetic-compass azimuth to get the true geographic orientation — the best available estimate, not a diagnostic. For a core that <em>does</em> have a sun sight, the geographic azimuth is instead computed purely astronomically from the sun sighting itself, and IGRF is only held up against that independent result for comparison — it is never allowed to override a real sun-sight measurement. Close agreement in that second case confirms the compass reading, the sun sight, and the recorded date/time are all consistent; a sizeable gap usually flags a data-entry mistake rather than a real anomaly — most often a wrong UT time-zone offset on the sun sight, which the import checks automatically by testing whether a different offset would have matched IGRF far better, and reports as a warning when it finds one. The diagnostic report lists every sun-sighted core by increasing severity (<code>err&gt;3/5/10</code>°) so the worst offenders are easy to spot. This build already uses IGRF-14 (2025) — via PmagPy, which loads its coefficients from a plain text file refreshed every five years, rather than hard-coded values that would need a recompile to update.
+      </div>
+      <div class="item">
+        <div class="label">Create prmag from AGICO .ged file… <span class="badge-new">new</span></div>
+        <div class="desc">An alternative starting point when only a <code>.ged</code> is available — received from a colleague, or produced by the AGICO instrument's own software — rather than the raw field-orientation notebook above. Reads each specimen's id, core azimuth/dip and bedding strike/dip straight from the <code>.ged</code>'s fixed-column layout and writes a <code>.prmag</code> with no measurements yet; site, date, geology, volume/mass are left as <code>n.d</code>/defaults (fill them in afterwards with <code>Complete sample information…</code>). Same empty companion <code>.pmagani</code> creation as the field-notes import above. The natural next step is <code>Archive new laboratory measurements</code> below, which attaches the instrument's real measurements to these specimens — it requires them to already exist in the target <code>.prmag</code>, which is exactly what this command prepares.
+          <div class="callout" style="margin-top:0.6rem;"><strong>Verify the orientation convention.</strong> AGICO instruments record azimuth/dip against a configurable convention (REMA6W manual §12.2's P1–P4 parameters — arrow direction, which angle counts as inclination, which compass direction counts as azimuth, dip-direction vs. strike/dip for bedding), declared in the <code>.ged</code>'s own header. This command reads that declaration and transforms accordingly, warning explicitly whenever it finds a value it can't fully verify or doesn't recognize — but a <strong>plain "no warning" only means the file's own declared convention looked internally consistent</strong>, not that the file actually used this lab's usual convention correctly in the first place. For a <code>.ged</code> that didn't come from this app — a colleague's file, or one exported straight from the AGICO instrument — check the header's declared parameters against the manual by hand before trusting the result, especially for an older file: this is exactly the kind of mismatch that has caused real errors before (a past Utrecht-to-MagIC export).</div>
+        </div>
+      </div>
+      <div class="item" id="pmagfile-complete">
+        <div class="label">Complete sample information…</div>
+        <div class="desc">Patches geology, coordinates and stratigraphic position into a <code>.prmag</code> already loaded, from an external tab-separated table — filled in progressively as more becomes known, in as many passes as you like, rather than requiring everything up front at import time or re-doing the original import. Three modes, keyed by site, specimen or sample (see below). Only patches the raw text of the four header lines directly: whatever isn't in the table (measurements, <code>method_codes</code>, formatting of untouched values) stays byte-for-byte as it was. A <code>.bak</code> backup of the whole file is written once, the first time this command changes anything — never overwritten afterwards, so it always holds the state from before the very first completion pass. Reports, in a companion <code>_completion_report.txt</code> file (the full list, not truncated), both the specimens that had no matching row in the table and — separately — any specimen that still has at least one field left at <code>n.d</code> after this pass, whether from a missing match or a table that only supplied some of its columns.</div>
+      </div>
+      <div class="callout">
+        <strong>Three independent modes, three table shapes.</strong> Which one to use depends on how much you already trust the <code>.prmag</code>'s own <code>sample:</code>/<code>site:</code> fields, and whether you're filling shared metadata or a per-sample position.
+        <ul style="margin: 0.5rem 0 0;">
+          <li style="margin-bottom:0.6rem;"><strong>Site mode</strong> — assumes <code>sample</code>/<code>site</code> are already correct in the <code>.prmag</code> (typically true after a MagIC import, or a legacy conversion that derived the site cleanly from the specimen name). One row per <em>site</em>, applied to every specimen of that site at once:
+            <div class="codeblock" style="margin-top:0.4rem;">#site	lat	lon	formation	age	geologic_classes	geologic_types	lithologies	location	obs</div>
+          </li>
+          <li style="margin-bottom:0.6rem;"><strong>Specimen mode</strong> — assumes nothing reliable about <code>sample</code>/<code>site</code>; the table supplies (and overwrites) those too, and also accepts a <code>stratigraphic_height</code> column, one row per specimen:
+            <div class="codeblock" style="margin-top:0.4rem;">#specimen	sample	site	lat	lon	stratigraphic_height	formation	age	geologic_classes	geologic_types	lithologies	location	obs</div>
+          </li>
+          <li><strong>Sample mode <span class="badge-new">new</span></strong> — a narrow special case for exactly one field, <code>stratigraphic_height</code>: several specimens (A/B/C…) are routinely cut from the very same physical sample, and necessarily share the very same position in the section, so repeating that value specimen by specimen in a table is pure duplication. This mode takes one row per <em>sample</em> instead, and applies it to every specimen sharing that sample:
+            <div class="codeblock" style="margin-top:0.4rem;">#sample	stratigraphic_height</div>
+          </li>
+        </ul>
+        <p style="margin: 0.6rem 0 0;">In all three modes, every column may be left empty for any given row — only cells that actually carry a value overwrite anything, so a table can supply just <code>formation</code> and <code>age</code> today and <code>lithologies</code> next month without disturbing what was already filled in. The leading <code>#</code> on the header line is optional, and column names tolerate spaces in place of underscores (<code>"geologic classes"</code> reads the same as <code>geologic_classes</code>). Site mode never accepts <code>stratigraphic_height</code> — a site combines multiple samples at different positions, so a single site-wide value would be wrong by construction.</p>
+      </div>
+      <div class="callout">
+        <strong>Building the table: several ways to get there.</strong> Nothing requires typing a table from a blank page.
+        <ul style="margin: 0.5rem 0 0;">
+          <li style="margin-bottom:0.6rem;"><strong>Start from the specimen list already on screen.</strong> Loading any <code>.prmag</code>/<code>.ren</code> prints one line per specimen straight into the console (<code>ID: … | Measurements: … | Inc: … | Az: …</code>) — select and copy that block into a text editor or spreadsheet and it's already one row per specimen, in the file's own order. Strip the columns you don't need, add <code>site</code> and whatever geology columns you're ready to fill, and you have the start of a specimen-mode table without retyping a single specimen name by hand.</li>
+          <li style="margin-bottom:0.6rem;"><strong>Two passes instead of one.</strong> Use specimen mode first for the one thing only a per-specimen table can do — assigning (or correcting) the <code>site</code> each specimen belongs to. Once every specimen has the right site, switch to site mode for a second, much shorter table: one row per <em>site</em> rather than repeating the same <code>formation</code>/<code>age</code>/<code>lithologies</code> string on every specimen that shares it.</li>
+          <li><strong>Let a spreadsheet do the repetitive part.</strong> With the specimen list in a spreadsheet, sort or filter by whatever the specimen naming convention already encodes (a site prefix, a sampling-day block…) and fill the <code>site</code> column down a whole contiguous group at once, instead of assigning it specimen by specimen.</li>
+        </ul>
+      </div>
+      <div class="callout">
+        <strong>The single most valuable step before a MagIC export.</strong> <code>export to Magic database</code> (below) can only export what the <code>.prmag</code> already knows — a site with no <code>formation</code>/<code>age</code>/<code>lithologies</code>, or a specimen with no <code>stratigraphic_height</code>, exports exactly that gap into MagIC. Since none of this metadata has to be known at import time (see <a href="#format">"Nothing has to be filled in"</a>), <code>Complete sample information…</code> is what actually closes those gaps afterwards, from whatever table you can put together — field notebooks, a spreadsheet from a colleague, literature values for a formation's age — without re-importing anything or hand-editing the <code>.prmag</code> text. Run it as many times as new information arrives, right up until the export.
+      </div>
+      <div class="item" id="pmagfile-archive">
+        <div class="label">Archive new laboratory measurements</div>
+        <div class="desc">Attaches measurements acquired <em>after</em> a <code>.prmag</code> was already created — the same specimens went back on the magnetometer, JR6 spinner or Minispin, for another round — without rebuilding the file from scratch. Accepts a new legacy Rennes-format file, a raw JR6 file, or a raw Minispin CSV export (one or several at once, merged before archiving); a measurement whose (step, cod1, cod2) already exists for that specimen is skipped rather than duplicated, so re-running the import on a file that partly overlaps earlier data is safe. A specimen in the new data with no match in the target <code>.prmag</code> is logged and left out — this command only ever adds measurements to specimens that already exist, never creates new ones. Patches the file in place (new lines only ever appended at the end of the right specimen's block; a <code>.bak</code> backup is written once, the first time). Minispin's own step codes (cod1/cod2, e.g. <code>N0</code>/<code>D=</code>/<code>X+</code>/<code>Z-</code>…) are read directly from the file's own trailing column rather than re-derived, and its real per-step quality metric ("NH factor") is kept as the <code>error</code> column — unlike JR6 import, which always writes 0 there (the format never carries a comparable value).</div>
+      </div>
+      <div class="item" id="pmagfile-dupes">
+        <div class="label">Check files for duplicate entries… <span class="badge-new">new</span></div>
+        <div class="desc">Scans the loaded <code>.prmag</code> and its companion <code>.pmagres</code>/<code>.pmagani</code>/<code>.pmagint</code> files for duplicate rows (same specimen/step for measurements, same specimen for an archived result or anisotropy tensor) — a common symptom of re-running an import or archive step twice. Reports what it finds; nothing is deleted automatically.</div>
+      </div>
+
+      <h3 class="group" id="pmagfile-export">Export</h3>
+      <div class="item">
+        <div class="label">export to Magic database</div>
+        <div class="desc">Generates the MagIC tables (<code>sites</code>, <code>samples</code>, <code>specimens</code>, <code>measurements</code>, <code>locations</code>) from the current selection and saved results. Each <code>sites</code> row gets one line per archived mean (in situ <em>and</em> tilt-corrected, if both were saved: when the selection holds a mean in one orientation only, as <em>mean</em> and <em>site</em> modes do, the export finds its line in the other orientation in the <code>.pmagres</code> and reports the means that have none), and the site mean anisotropy tensors of the <code>.pmagani</code> are exported in every frame saved there, each merged into the direction line with the same tilt correction (a frame with no matching direction gets its own line). The geologic classes, types and lithologies of a <code>sites</code> row combine those of all the site's specimens in the loaded file, selected or not (a limestone site cut by a dike gets <code>Sedimentary:Igneous</code>), while <code>samples</code> and <code>specimens</code> keep their own values. A <code>locations</code> row likewise combines the geologic classes and lithologies of all its exported sites (the MagIC <code>locations</code> table has no geologic types column). Its <code>age_low</code> and <code>age_high</code> give the interval covering the ages of those sites, and <code>age</code> stays empty unless they all share the same age. Specimen anisotropy tensors (<code>aniso_s</code>, trace-normalized) are written in the three frames, like PmagPy's own AMS converters: specimen coordinates (<code>aniso_tilt_correction</code> −1), geographic (0) and tilt-corrected (100, only when the bedding dip is not zero), rotated with the same sample orientation and bedding as the directions; each goes on the specimen's first direction line of the same frame, or on a line of its own. PmagPy's <code>ipmag.aniso_magic</code> does not rotate tensors itself and only plots the frames present in the table. Each <code>sites</code> row's <code>specimens</code> column lists the real specimen names contributing to that mean — see <a href="#results-manage">Select results…</a> for how that list is resolved, and why <em>site</em> mode is the more exact choice on a legacy file. Any <code>.pmagani</code> specimen or site-mean tensor marked <code>export=N</code> (see <a href="#pmagani-columns">.pmagani columns</a>) is skipped here — the curated selection made in AMS_Py's own <strong>Mark selection for MagIC export…</strong> is respected without needing an intermediate file. The dialog starts with two checks on the current selection, before any other question: the <a href="#pmagfile-dupes">duplicate-entry check</a> (you can stop there and clean the files first) and the review of the site metadata ("Are the specimen metadata OK", with the optional complement file) — so a problem that would interrupt the export anyway is known up front. The export is then strictly restricted to the selection: the "Include … results for <em>n</em> specimen(s)" prompts show the count actually inside the selection next to the file total, and site means or AMS-only specimens outside a partial selection are not written. Paleointensity experiments are tagged so that the contribution loads directly in PmagPy's Thellier GUI — NRM step, <code>LP-PI-TRM</code>/<code>LP-PI-II</code> on the R/V steps of a classic Thellier experiment, <code>LP-AN-TRM</code> with explicit field and phi/theta on the ATRM steps, <code>meas_step_min</code>/<code>meas_step_max</code> on each paleointensity result, and cooling rates (K/min) when known. <strong>Rock-magnetic data.</strong> The export also asks whether to add a MagIC file of rock-magnetic data made by StereoUtils_Py (<code>K-T → Export to MagIC...</code>, <code>Hysteresis → Export Hysteresis to MagIC (AGM, VSM, VFTB)...</code>, <code>MPMS → Export MPMS to MagIC...</code>); several files can be selected at once. Their <code>specimens</code> and <code>measurements</code> rows (K-T curves <code>LP-X-T</code>, hysteresis loops <code>LP-HYS</code> and remanence curves <code>LP-IRM-DCD</code>, low-temperature curves <code>LP-CW-SIRM</code>, <code>LP-ZFC</code>, <code>LP-FC</code>) are merged into the two tables, with the geologic class, lithology and type copied from a paleomag specimen of the same sample. A sample with rock-magnetic data but no exported paleomag specimen (for example a hysteresis sample with no demagnetization data, hence not selected) still gets its <code>samples</code> row, and its <code>sites</code> row if needed, from the loaded <code>.prmag</code>; only samples missing from the <code>.prmag</code> altogether are reported, since MagIC would reject them.</div>
+      </div>
+      <div class="item" id="pmagfile-textexport">
+        <div class="label">export pmag content as a text file</div>
+        <div class="desc">Detailed text file: a full parameter block per specimen (site, orientation, age, geology…) followed by the measurement table in all three frames (specimen / in-situ / after tilt correction). Includes each specimen's magnetostratigraphic height whenever it's known — from <code>stratigraphic_height</code> in the <code>.prmag</code> when any selected specimen has it set, otherwise (older files) by asking "with magnetostratigraphic data" and offering a one-off sample/height file, same as before.</div>
+      </div>
+      <div class="item">
+        <div class="label">export results to Stereo_Py…</div>
+        <div class="desc">Writes one "Stereo Project" file, loadable as-is by StereoUtils_Py's <code>Project → Load Project…</code>, with three blocks, each with its own column header: <em>individual directions</em> (specimen lines and planes, planes kept as great circles), grouped into a layer per site; <em>mean directions</em> (site means), grouped into a layer per location (the site's <code>location</code>, or <code>Site_Means</code> when no location is given); and <em>VGP</em> (the site means that carry a pole, with their dp/dm and the site coordinates, for <code>Plot VGPs on Map</code>). Each block has a <code>tilt_correction</code> column (0 in situ, 100 tilt-corrected), editable <code>symbol</code>, <code>color</code> and <code>size</code> columns, and an empty <code>info</code> column for your own notes. A layer lets "Fisher Project" recompute a mean from its directions and becomes its own named, independently toggleable layer once the plot is exported to SVG.</div>
+      </div>
+      <div class="item">
+        <div class="label">create KML file from prmag… <span class="badge-new">new</span></div>
+        <div class="desc">Writes a Google Earth <code>.kml</code> with one placemark per site of the whole loaded <code>.prmag</code> (not just the current selection). Each placemark's balloon lists the number of cores, sampling date, bedding strike/dip, number of specimens demagnetized (AF, thermal or Thellier paleointensity, at least two steps), lithology, geologic type, age and location. Sites without a latitude/longitude are skipped and reported.</div>
+      </div>
+      <div class="item" id="pmagfile-quit">
+        <div class="label">Quit STARpaleomag_Py <span class="shortcut">Cmd+Ctrl+X</span></div>
+        <div class="desc">Closes the application.</div>
+      </div>
+    </section>
+
+    <!-- ========================= PMAG DATA ========================= -->
+    <section class="menu" id="pmagdata">
+      <h2>Pmag data <span class="menu-tag">selection</span></h2>
+      <p class="menu-desc">Choose which specimens/measurements are active for the Results, Paleointensity, Calcul and Graphics menus, and in which orientation they are displayed.</p>
+
+      <h3 class="group" id="pmagdata-selection">Selection</h3>
+      <div class="item" id="pmagdata-location">
+        <div class="label">Location <span class="badge-new">new</span></div>
+        <div class="desc">The drop-down list above the plot and the console holds the location names of the loaded file and <code>* (all)</code>. With a location chosen, the program works only on that location's data: data and site selections, result selections, listings and exports (the MagIC export included, with its anisotropy and rock-magnetic data). Changing location removes from the current selections whatever lies outside it; going back to <code>* (all)</code> gives access to the whole file again but does not restore what was removed. Specimens with no location appear only under <code>* (all)</code>. Loading a file resets the list to <code>* (all)</code>. The files themselves are never reduced, and the result file listing still shows the whole file.</div>
+      </div>
+      <div class="item" id="pmagdata-select">
+        <div class="label">Select data… <span class="shortcut">Cmd+E</span></div>
+        <div class="desc">Filters by specimen number (<code>*</code>/<code>?</code> wildcards), demagnetization code, and step range. <strong>Adds</strong> to the existing selection rather than replacing it — use <code>Init list</code> to start over. The demagnetization code is asked <em>before</em> the step range so the Step min/max prompts can label and accept the right unit: <code>mT</code> for an AF code (<code>A</code>/<code>F</code>), <code>degC</code> for a thermal code (<code>D</code>/<code>S</code>/<code>T</code>/<code>K</code>) — type the same value you'd see in <code>List data</code>, no conversion needed on your end.</div>
+      </div>
+      <div class="item">
+        <div class="label">Select site… <span class="badge-new">new</span></div>
+        <div class="desc">Selects all specimens from a given MagIC site (decoded from import metadata). Lists available sites, also adds to the existing selection. Same demag-code-first, unit-aware Step min/max prompts as <code>Select data…</code>.</div>
+      </div>
+      <div class="item">
+        <div class="label">Select header… <span class="shortcut">Cmd+Ctrl+E</span></div>
+        <div class="desc">Sets a prefix automatically applied to every specimen number subsequently entered in <code>Select data…</code>.</div>
+      </div>
+      <div class="item" id="pmagdata-edit">
+        <div class="label">Delete some data… <span class="shortcut">Cmd+D</span></div>
+        <div class="desc">Removes specific measurements from the current selection (by step/range), without touching the loaded file. Same demag-code-first, unit-aware Step min/max prompts as <code>Select data…</code>.</div>
+      </div>
+      <div class="item">
+        <div class="label">Init list <span class="shortcut">Cmd+I</span></div>
+        <div class="desc">Clears the current selection.</div>
+      </div>
+
+      <h3 class="group" id="pmagdata-listes">Lists &amp; info</h3>
+      <div class="item">
+        <div class="label">List data <span class="shortcut">Cmd+L</span></div>
+        <div class="desc">Text table of the selection's measurements: specimen, step (with its unit — °C thermal, mT AF — and treatment code), total moment, a single intensity column normalized by volume (A/m) or mass (Am2/kg) — whichever the selection actually uses, not both with a placeholder for the one that doesn't apply — declination/inclination, quality, instrument, and susceptibility (<code>K</code>, unit following the same volume/mass choice).</div>
+      </div>
+      <div class="item" id="pmagdata-lists">
+        <div class="label">List in XYZ</div>
+        <div class="desc">Same measurements, presented in raw X/Y/Z Cartesian coordinates (normalized by volume or mass — whichever the selection uses — with the resulting unit stated once, next to Z, rather than repeated per column).</div>
+      </div>
+      <div class="item">
+        <div class="label">List and depth…</div>
+        <div class="desc">Lists measurements against each specimen's position in the section — the angle to an expected site direction included, for stratigraphic-section or drill-core studies. Uses the <code>.prmag</code> <a href="#format-structure"><code>stratigraphic_height:</code></a> field directly whenever at least one selected specimen has it set; only asks for an external specimen/depth file as a fallback for older files that don't have it yet.</div>
+      </div>
+      <div class="item" id="pmagdata-info">
+        <div class="label">Info samples <span class="shortcut">Cmd+J</span></div>
+        <div class="desc">Summary sheet per specimen: steps, lithology, orientation, volume/mass, site coordinates — plus <strong>Decli_IGRF</strong> and <strong>Decli_local</strong>. <code>Decli_IGRF</code> is the geomagnetic model's declination at that specimen's site and sampling date; <code>Decli_local</code> is the declination actually measured on-site from the magnetic- and sun-compass azimuth pair recorded for that core (see <a href="#pmagfile-import">Orientation: field notes…</a>) — <code>n.d</code> whenever no sun sight was taken. The two columns sitting side by side make a specimen where they disagree by more than a few degrees easy to spot at a glance.</div>
+      </div>
+      <div class="callout">
+        <strong>Worth a look on every dataset.</strong> <code>Info samples</code> is where the magnetic/sun-compass comparison actually surfaces, for any specimen with a sun sight — it's easy to load a file, jump straight to fitting directions, and never open this sheet at all. Get in the habit of checking it early, right after import: a <code>Decli_local</code>/<code>Decli_IGRF</code> mismatch is often the cheapest way to catch a field-notes or data-entry error before it quietly biases every direction computed downstream from that core.
+      </div>
+
+      <h3 class="group" id="pmagdata-orientation">Orientation</h3>
+      <div class="item">
+        <div class="label">Sample (SC) <span class="shortcut">Cmd+Ctrl+A</span></div>
+        <div class="desc">Raw specimen frame, no correction.</div>
+      </div>
+      <div class="item">
+        <div class="label">In situ (IS) <span class="shortcut">Cmd+Ctrl+B</span></div>
+        <div class="desc">Drilling correction (core azimuth/dip) — <strong>default orientation at startup</strong>.</div>
+      </div>
+      <div class="item">
+        <div class="label">Tilt cor. (TC) <span class="shortcut">Cmd+Ctrl+T</span></div>
+        <div class="desc">In situ, plus bedding tilt correction (strike/dip).</div>
+      </div>
+    </section>
+
+    <!-- ========================= RESULTS ========================= -->
+    <section class="menu" id="results">
+      <h2>Results <span class="menu-tag">interpretation</span></h2>
+      <p class="menu-desc">Fit lines and planes to demagnetization data, manage the saved results list, and check the quality of what's been interpreted so far.</p>
+
+      <h3 class="group" id="results-manage">Manage</h3>
+      <div class="item">
+        <div class="label">Select results… <span class="shortcut">Cmd+Ctrl+R</span></div>
+        <div class="desc">Loads results <strong>from the <code>.r</code> file</strong> (not the in-memory selection) in three modes: <em>Data</em> (individual results), <em>mean</em> (site means) or <em>site</em> (mean + its components), each with an optional filter by magnetization component (A/B/C…) — leaving that prompt blank selects <strong>all</strong> components, the same as the site/type filters above it (it used to default to component <code>A</code> only, and typing <code>*</code> was needed for "all"). The <em>mean</em>/<em>site</em> mode requires the current orientation to match the one under which the mean was saved — otherwise an explicit message is shown.</div>
+      </div>
+      <div class="item">
+        <div class="label">Select results by site… <span class="badge-new">new</span></div>
+        <div class="desc">Same <em>site</em> mode as <code>Select results…</code> above (the mean plus the individual results it combines), but the site name is picked from a scrolling list — built from the sites of the specimens currently loaded <em>and</em> from every site mean already archived in the <code>.pmagres</code> file, so a site kept only as a mean (no raw data loaded) still shows up — instead of typed by hand. Same optional component filter, and the same orientation-mismatch message if the mean was saved under a different orientation.</div>
+      </div>
+      <p style="color:var(--ink-soft); font-size:0.95rem; max-width:70ch; margin-top:-0.4rem;">
+        <strong style="color:var(--ink);">Mean vs. site mode, and why it matters for export.</strong> On a well-organized file, prefer <em>site</em> mode over <em>mean</em> mode: it loads the mean <em>together with</em> the individual line/plane results actually combined into it, so what you see (and what gets exported) is exactly the set of lines/planes the mean was computed from — nothing assumed. <em>Mean</em> mode alone still works, including for the <code>specimens</code> list on MagIC export: each combined result is tracked by an internal per-specimen anti-collision code (e.g. <code>96CC0301B_a</code>), and the specimen name is recovered from that code's own naming convention even when the individual results aren't loaded. That fallback is reliable for a well-organized file, but on an old legacy file — renamed sites, specimens split or merged across campaigns, a <code>.pmagres</code> assembled from more than one source — it's worth the extra step of loading <em>site</em> mode when you can, so the composition of the mean is never left to inference.
+      </p>
+      <div class="item">
+        <div class="label">List results <span class="shortcut">Cmd+Ctrl+L</span></div>
+        <div class="desc">Table of saved fits, with dec/inc <strong>recomputed in the current orientation</strong> on every display (never frozen in the specimen frame). Site means ("mean:") are shown in a separate, compact table right after the specimen fits — site, component, line/plane count, dec/inc, a95, k, VGP and dp/dm — without the specimen list; that list is still archived and used elsewhere (e.g. by "Select results..." site mode), just not printed here. Numbering stays the same as the specimen table above it (the numbers "Delete results..." expects), so a mean's number isn't necessarily consecutive with its neighbors when specimens and means are mixed.</div>
+      </div>
+      <div class="item">
+        <div class="label">Init results <span class="shortcut">Cmd+Ctrl+I</span></div>
+        <div class="desc">Clears the in-memory results list (does not erase the <code>.r</code> file on disk).</div>
+      </div>
+      <div class="item">
+        <div class="label">Delete results… <span class="badge-new">new</span></div>
+        <div class="desc">Removes specific results from the in-memory list (by the numbers shown in <code>List results</code>, e.g. <code>1,3,5-7</code>) rather than clearing everything with <code>Init results</code> — the already-archived <code>.pmagres</code> file on disk is never touched by this.</div>
+      </div>
+
+      <h3 class="group" id="results-fitting">Fitting</h3>
+      <div class="item">
+        <div class="label">best lines… <span class="shortcut">Cmd+B</span></div>
+        <div class="desc">Interactive line fit, specimen by specimen: choice of step range, anchored to origin or not, component number — with immediate playback on the Zijderveld plot before saving.</div>
+      </div>
+      <div class="item">
+        <div class="label">best lines auto</div>
+        <div class="desc">Automated version: a line fit over all measurements of each selected specimen, same anchoring for all, saved without confirmation.</div>
+      </div>
+      <div class="item">
+        <div class="label">best planes…</div>
+        <div class="desc">Interactive plane (great-circle) fit, with optional normalization.</div>
+      </div>
+      <div class="item">
+        <div class="label">best dir Fisher…</div>
+        <div class="desc">Fisher mean direction over a chosen step range; automatically falls back to a single direction if the specimen has fewer than 3 measurements.</div>
+      </div>
+      <div class="item">
+        <div class="label">GRM triplets before a calculation</div>
+        <div class="desc">Just before a line or plane is computed, the AF measurements made along the three axes after the same step (<code>F</code> steps coded <code>X</code>, <code>Y</code>, <code>Z</code>) are reduced to one point per step by axis-by-axis substitution (x of the X measurement, y of the Y one, z of the Z one — method 1 of <code>Suppress GRM</code>): in every fitting command (best lines, best lines auto, best planes, best dir Fisher, auto-interpret, best fit from redo file), in the evaluation of interpretations, and when the line of a saved result is recomputed to be drawn on the Zijderveld (<em>data+interpretation</em>, results loaded from the <code>.pmagres</code>). The specimens concerned are listed in the console, and the step numbers shown for the fit are those of the reduced sequence. <em>data+interpretation</em> also displays the reduced measurements, for a clearer view of the results; elsewhere, selecting and displaying specimens do not reduce anything, so the raw measurements can always be looked at. This reduction lasts only for the calculation: at the end of the command, the selection gets back the measurements it had before. For every other option (XY graphs, lists, stereonets…), reducing the triplets or not is your choice, with <code>Suppress GRM</code> (method 1 or 2); if you have already done so, the fitting commands find no triplet left and use your reduced measurements. The data file is not changed, and the MagIC export writes the measured triplets.</div>
+      </div>
+      <div class="item">
+        <div class="label">Best fit from redo file…</div>
+        <div class="desc">Batch-replays fits described in a text file (<code>specimen L|P anchored? step_min step_max component</code>) — reloads each specimen directly from the full data, without requiring a prior selection. Compatible with the file generated by <code>Import MagIC contribution to .prmag format…</code>'s direction-fit redo output. The last column is converted to the current magnetization-component letter convention (A/B/C…) rather than left as a raw number: <code>1</code>→<code>A</code>, <code>2</code>→<code>B</code>, <code>3</code>→<code>C</code>… — a redo file that already uses letters there is left as-is. A step may carry its demagnetization code (<code>350D 20F</code> — needed when a fit runs from the thermal steps into the AF steps of the same specimen, where <code>350</code> alone would be ambiguous). As for every best fit, the AF X/Y/Z triplets are reduced first (method 1); an optional 7th column <code>GRM2</code> selects the averaging method instead.</div>
+      </div>
+      <div class="item">
+        <div class="label">Auto-interpret (suggest components)… <span class="badge-new">new</span></div>
+        <div class="desc">Suggests up to two components (primary/secondary) per selected specimen. The demagnetization path is cut into straight segments by an optimal segmentation (PCA on every possible interval), and the points in the transition between two components are left out, as in a manual interpretation. The primary component is the highest-treatment segment, anchored to the origin when the anchored fit describes it better (3 points are then enough), or a plane when the line is poor; the secondary is the segment before it, free. A short high-temperature component carried by the last steps only is looked for explicitly: when the remaining magnetization at the end of the straight segment is large, points elsewhere, and disappears in the last 2–5 steps, it becomes the primary, anchored, and the segment before it the secondary. Directions are compared with their sense, so a reversed component nearly antiparallel to the overprint is not mistaken for it. The primary never starts below 10&nbsp;mT in AF or 130&nbsp;°C in thermal demagnetization; those low steps are dropped from it after the segmentation, unless the shortened fit fails the linearity test. The start of the primary is also raised when that halves its MAD, keeping at least 5 steps. When the AF demagnetization has no GRM control (neither X/Y/Z triplets nor alternating <code>+</code>/<code>−</code> axis sequences, e.g. a single axis sequence in a MagIC dataset), a free fit would be biased by GRM. The primary is then anchored to the origin whenever the anchored fit of the same segment stays good (MAD ≤ 10°), and a great circle carries a note that it may come from GRM rather than from lightning. The site is then examined as a whole: in in-situ coordinates, each vector removed between two steps is compared with the site's mean primary and secondary directions. Where the two unblocking spectra overlap, every specimen is re-cut so that the secondary stops before that zone and the primary starts after it; neither is then pulled toward the other. This is done only when the overlap is visible from both sides, never on a site whose primaries are scattered. A note on each suggestion gives the limit. When the component clearly misses the origin on part of a site (anchoring moves the fit by more than 10° and at least doubles its MAD, on at least 3 specimens and a quarter of the site), and those specimens carry the same component as the others (means within 20°, in situ), every specimen of the site is fitted free and the component is numbered B. On such a site, a high-treatment segment that cannot be fitted free (fewer than 4 steps, or MAD above 15°) is left out, and the specimen's next component becomes its component B. Otherwise, when a site carries a single component fitted partly anchored and partly free, every specimen is anchored, so that the whole site is treated the same way. Component letters follow the site: a specimen with only one component gets B when its direction is that of the site's second component (within 20°), so the overprint does not enter the mean of component A. Within a site, vectors from about the same demagnetization interval get the same component: a single line that mostly covers the interval of the site's second component is numbered B too, unless it has the polarity of the first component and not that of the second. When the two components of a site have opposite polarities (a normal overprint on a reverse component), single lines are compared with the oriented directions, not axially — nearly antipodal components are axially the same direction. Lightning-struck sites are recognized too: when the line directions of a site are scattered (k &lt; 10) but great circles converge, the site is analysed by great-circle intersection. Each specimen's great circle is fitted on the longest interval of its demagnetization path with a MAD ≤ 10°, since the scatter often drops in the last steps. The intersection uses McFadden &amp; McElhinny, and this applies only when the intersection is at least twice as precise (α95) as the best component defined by lines, A or B, and its α95 is under 12°. Each specimen then gets its great circle as component A, unless its line already lies within 10° of the intersection (stable end point). A specimen whose NRM is at least 10 times the site median, and whose direction is not on the convergence, has had its natural magnetization replaced by the lightning IRM; it is left out of the site mean and listed in the console. Pure intersection is not used on a site where more than half the specimens carry two components: except after lightning, every great circle then contains the low-temperature direction, and the intersection falls back on it (or on its antipode). On such sites, a specimen whose high-temperature component is not isolated (it has only the overprint, or its line is more than 20° from the site's high-temperature lines) gets a great circle instead. The circle runs from within its low-temperature component to the last or second-to-last step (MAD ≤ 10°), must pass within 25° of the site's high-temperature lines, and must come from the same treatment (thermal or AF) as most of those lines. Before a great circle is tried on a specimen that has only a low-temperature line, an anchored line is looked for in the last steps after that line (at least 3 steps, MAD ≤ 15°, within 30° of the site's high-temperature lines, same polarity). It counts as a high-temperature line. The two components must differ by at least 30°, or have opposite polarities (two components 30° apart axially may be 150° apart once polarity is taken into account). It is combined with them by McFadden &amp; McElhinny, with at least 3 lines and at most 2 circles per line (at least 1/3 lines), so the lines fix the direction. The site-level view always uses every specimen of the site in the open file, even when only some of them are selected; only the selected ones are then proposed. The console first gives, for each site, the number of specimens used and what the site analysis found (probable lightning, great-circle intersection, high-temperature component from lines and great circles). Each saved result keeps the site's component letter (A or B). Which component enters the site mean (characteristic or remagnetization) remains your choice. Both suggestions are shown together, overlaid on the Zijderveld, <em>before</em> anything is saved; only the one(s) you accept are kept, the rest discarded — nothing is archived automatically.</div>
+      </div>
+      <div class="item">
+        <div class="label">Auto-interpret site by site, with validation… <span class="badge-new">new</span></div>
+        <div class="desc">The usual way to use the automatic interpretation: one site at a time, each result and mean validated by you before it is written to your <code>.pmagres</code>. For each site of the selection, the console gives the number of results, the site means in the current coordinates, the specimens left out and the means not reported (k &lt; 5); it also says when the <code>.pmagres</code> already holds results for specimens of that site. Every result and mean is then shown with <em>data+interpretation</em> (Enter = next, Escape = end of the display). At each site mean (one per component), the console lists its results with their angle to the mean (for a plane, the distance from the mean to its great circle). Results more than 2 angular standard deviations from the mean are marked <code>**</code>, and those left out automatically are marked as such. Type the numbers of the results to remove from the mean (for example <code>3 7</code>), or <code>+number</code> to put a left-out result back. The mean is recomputed in situ and after tilt correction, and the stereonet is redrawn. A removed result is still written as a specimen result, like an automatic outlier; a mean keeps at least 3 results. Then answer <code>y</code> (default) to accept the mean, <code>n</code> to refuse it but keep its specimen results, or <code>d</code> to refuse it and not write the specimen results of that component. For a site with two components, you can accept one mean and refuse the other. Escape stops without saving the site. You then answer <code>y</code> to save the results and accepted means of that site in the <code>.pmagres</code> of the open file, <code>n</code> (default) to skip the site, or <code>q</code> to stop. Saved results are written in a block framed by two lines <code># automated determination for site : &lt;site&gt;</code>, one block at the end of the specimen section and one at the end of the mean section; these lines are ignored when the file is read. New results get identifiers that do not clash with those already in the file, and they are added to the results in memory. Your existing interpretations are not changed.</div>
+      </div>
+      <div class="item">
+        <div class="label">Auto-interpret all, without validation (separate file, overview)… <span class="badge-new">new</span></div>
+        <div class="desc">For an overview of a new dataset, or to compare the automatic and manual interpretations; for normal work, use <em>Auto-interpret site by site</em> above. Runs the same automatic interpretation on the whole selection without asking anything. The first suggestion is saved as component A and the second as component B. For each site and each component, a Fisher mean is computed in situ and after tilt correction, lines and planes combined, opposite polarities grouped, with at least 3 specimens. Isolated measurement errors are removed first, in memory only (as with <em>Remove step</em>; the data file is not changed), and listed in the console. A demagnetization step (thermal or AF, not step 0) is treated as an error when it lies far from both its neighbours while those neighbours agree with each other: the jump to each neighbour is more than half their moment, the two neighbours are 5 times closer to each other than to the step, and they keep at least 10% of the NRM. A fit never spans a change of treatment (thermal then AF, or a sequence restarting at a lower step). The sample-by-sample <em>Auto-interpret</em> applies the same removal. Before the means are computed, every line more than 45° from its site mean (in situ) is tested: it is replaced by the longest great circle of that specimen (MAD ≤ 10°, starting at or before the line) that passes within 25° of the mean computed without the far lines; otherwise the specimen is left out of the mean (its result is still written). Three site controls are applied before a mean is accepted: the site's results taken <em>all together</em>, before any outlier is removed, must not be too scattered (k ≥ 3); no more than a third of them may be removed or replaced by great circles; and a site with fewer than a third of lines (mostly great circles, typical of lightning) gets a mean only if its great circles follow the demagnetization nearly to the end (median coverage ≥ 70&nbsp;% of the sequence). A site is analysed by great-circle intersection alone only with evidence of lightning: the median NRM intensity of the site must be at least 3 times the median of the whole data file — without lightning, great circles alone rarely give a usable direction. When such a lightning site has scattered lines and poorly defined great circles (median MAD above 8.5°), its specimens are too remagnetized for any reliable direction — neither the intersection nor the lines, which carry the remagnetization itself — and the site gets no mean. The same applies to a lightning site whose lines, however well defined, are scattered with no dominant group (fewer than 2/3 of them within 15° of each other) and whose great circles do not converge: the specimens are remagnetized to different degrees. A lightning site with a dominant group of lines keeps its line mean. The polarity of a mean made mostly of great circles is taken towards the end points of the demagnetizations (the intersection of great circles has no polarity of its own). <strong>Spurious AF magnetization.</strong> Before the interpretation, the AF steps of each site are compared in specimen and in situ coordinates: a remanence acquired in the AF demagnetizer (residual field ARM, GRM) is tied to the specimen, so at high fields it groups better in specimen coordinates. Three signatures are looked for: high AF directions gathered in specimen coordinates and scattered in situ; intensity rising again above 70–80 mT; demagnetization paths all heading towards the same direction in specimen coordinates. The warning has two levels. <em>Clear</em>: from the lowest field at which every higher AF step is better grouped in specimen coordinates, at least one step has k ≥ 20 and ≥ 3 times the in situ k, or ≥ 1.5 times with half of the specimens showing a rising intensity (last AF step 1.3 times above the earlier minimum) or a direction converging towards the common specimen-coordinate direction (at least 10° closer, ending within 30°). Only then are the steps from that field left out in memory. <em>Slight</em>: better grouping in specimen coordinates without that confirmation (or on 2 of the last 3 AF steps, k ≥ 10, ≥ 1.5 times the in situ k; or, when the k values are too low for the grouping test, at least half of the specimens both rising and converging): a warning only, nothing is removed — look at the high AF steps in specimen coordinates. The console gives the k profile (specimen/in situ) and the number of specimens with a rising intensity and with converging directions. <em>Evaluate interpretations</em> applies the same test to each site and lowers to “marginal” any AF result reaching into the steps of a clear case. Repeated steps of one specimen (e.g. aARM positions) are counted once. The test can only see it where the cores have different orientations (cores oriented within about 20° of each other show nothing). On a lightning site (NRM at least 3 times the data-file median), a secondary component (B, C…) is the lightning remagnetization and its mean is not reported. Lightning does not affect every specimen of a site equally — it depends on the distance to the impact — so a few specimens may still carry the original direction; without field experience this is hard to judge automatically, and the automatic interpretation rejects such a site rather than guess. <strong>Refinement (k &lt; 100).</strong> When a site mean has k &lt; 100, each line more than 1.5 angular deviations from the mean <em>computed without it</em> is re-examined: another segment of the same specimen replaces it if it is valid on its own (MAD ≤ min(15°, max(2 × the original MAD, 5°)), at least 15&nbsp;% of the NRM, no change of treatment), covers at least half of the original interval (the same component is refined, never swapped for another one that happens to lie near the mean), falls within the site scatter and comes at least 10° closer to the mean. The console lists every re-interpreted specimen with its old and new interval. The refinement runs after the site checks and alarms, on means already accepted: it never rescues a rejected mean. <strong>Alarms.</strong> Each site mean is then checked against six alarms: fewer than 3 lines within 30° of the mean; both polarities in the mean without being antipodal (within 20°); another component of the same site with the opposite polarity and more results (two units, or a remagnetization?); 2 or more results, and over 20&nbsp;%, left out or replaced; results scattered before the outliers are removed (k &lt; 5); a95 &gt; 15°. A seventh alarm applies to Miocene-to-recent volcanic rocks (lithology and age read from the MagIC fields of the specimens): k &lt; 25 always signals something complex. One alarm is reported with the mean (“Means reported with an alarm - check them”); two or more reject it, in red in the console with the reasons. Automatic means should rather sound the alarm than report a wrong direction — even manual interpretations contain dramatic errors. A mean with k &lt; 5 (in situ) is not reported and is listed in the console as too scattered. Directions more than 2 angular standard deviations <em>and</em> more than 10° from the mean are left out of the means. A specimen that disagrees with a sister specimen of the same core (same sample) and also lies away from the other cores is left out as well: two specimens of one core carry the same direction with the same polarity, so a near-antipodal sister cannot join the mean through polarity grouping. This typically catches the thermal demagnetization of a GRM acquired at the end of AF. Everything goes to a separate file, <code>&lt;name&gt;_auto.pmagres</code>; your own <code>.pmagres</code> is never touched. Because a results file goes with the data file of the same name, the data are copied to <code>&lt;name&gt;_auto.prmag</code> (and the <code>.pmagani</code>, if there is one), and the program offers to open it at the end. All the usual displays (Zijderveld, stereonets, data + interpretation, MagIC export) then show the automatic results. Running the command again from <code>_auto.prmag</code> rewrites its own <code>_auto.pmagres</code>. The console lists the outliers left out and the suggestions not written (MAD above 15°). Select whole sites so that the site-level checks apply.</div>
+      </div>
+
+      <h3 class="group" id="results-quality">Quality</h3>
+      <div class="item">
+        <div class="label">Evaluate interpretations… <span class="badge-new">new</span></div>
+        <div class="desc">Audits every line/plane fit currently in the results list (same set <code>List results</code> shows): recomputes each one directly from the live measurements and reports on its quality (MAD recomputed, anchored/free angle for lines, a linearity ratio) rather than trusting the numbers as saved. Site means ("mean:") are skipped — there's no line/plane fit to re-evaluate for those.
+          <br>It also applies the checks developed for the automatic interpretation. Per result: an isolated measurement error inside the interval (same test as the automatic interpretation — refit without it), a fit spanning a change of treatment or a return to a lower step (graded <em>poor</em>: a result has a single demagnetization code; the NRM at step 0 starts any treatment and does not count), and the angle to the automatic proposal for the same component when it exceeds 15° (information only). Then a <strong>site-level section</strong>, on the last result of each specimen and component (a <code>.pmagres</code> keeps every re-interpretation): results more than 2 standard deviations from the site mean; lines more than 45° from the site mean, with the great circle that passes near the mean if there is one (replace the line by it?) or otherwise a suggestion to reject the specimen; results whose demagnetization interval overlaps that of most results of another component in the site (within a site, vectors in about the same interval should have the same component); and the specimens of the site without any result for which the automatic interpretation finds an acceptable component. Nothing is changed — the automatic interpretation is computed on copies of the specimens.</div>
+      </div>
+      <div class="item" id="results-fisheritem">
+        <div class="label">Fisher results <span class="shortcut">Cmd+Ctrl+F</span></div>
+        <div class="desc">Fisher mean over already-saved results (line-type fits). Results lying more than 2 angular standard deviations from the mean are listed as possible outliers (for a plane, the distance from the mean to its great circle). The same sister-specimen check as in the fully automatic mode applies (a specimen away from its sister of the same core and from the other cores). You are then asked whether to drop them, and the mean is recomputed without them before it is archived. The test is done in in-situ coordinates when the display is in specimen coordinates, and nothing is dropped if fewer than 3 results would remain.</div>
+      </div>
+      <div class="item" id="results-means">
+        <div class="label">Import published site means…</div>
+        <div class="desc">Archives a site-level Fisher mean directly, from a table of already-published directions (dec/inc, N, k or a95) rather than raw specimen measurements — for a site whose original data is lost but whose result appeared in a paper, or a legacy dataset being consolidated into a single <code>.pmagres</code>.</div>
+      </div>
+    </section>
+
+    <!-- ========================= PALEOINTENSITY ========================= -->
+    <section class="menu" id="paleointensity">
+      <h2>Paleointensity <span class="menu-tag">Thellier/IZZI</span></h2>
+      <p class="menu-desc">Arai-diagram interpretation, batch replay, and the data-preparation steps a Thellier/IZZI sequence sometimes needs first.</p>
+
+      <div class="item" id="paleoint-view">
+        <div class="label">Paleointensity interpretation</div>
+        <div class="desc">Arai diagram (remaining NRM / acquired TRM), N/R/V/P convention, with interactive slope fitting. When the NRM was measured more than once before the heatings (e.g. <code>0N0</code> then <code>0N2</code>, measurements separated in time), only the <strong>last</strong> one, closest in time to the start of the experiment, is kept as NRM0: the earlier ones are left out <em>in memory</em>, like <code>Remove step</code> (the data file is not changed, and the console says so), so the native calculation and the parallel PmagPy one use the same NRM. This applies to all three paleointensity menus and to the automatic overview. When the specimen has an anisotropy tensor (<code>A0</code> in its <code>.pmagani</code>), the correction is applied to <strong>all</strong> the measurements: the inverse of the tensor is applied to a copy of every measurement (the loaded data are not changed) and the whole calculation is done twice on the same interval, both printed in full — <em>before</em> (raw measurements) and <em>after</em> anisotropy correction: step table, pTRM checks, curvature, anchored and free directions, CRM table, Coe statistics and results line. Hcorani is the intensity of the corrected calculation and fcor = Hcorani / H; the scalar factor (applied to H alone along the anchored direction) is recalled for comparison. Anchored and free directions are shown before <em>and</em> after anisotropy correction, alongside a parallel PmagPy/MagIC computation (MAD, DANG, FRAC, f<sub>vds</sub>, gap_max, and k, k′ and gamma for comparison with the native values — PmagPy 4.5.2 stores the circle-centre abscissa as its k_sse, so the SSE shown is recomputed with PmagPy's own circle fit…). Every reviewed interval is appended to the specimen's <a href="#pmagint">.pmagint</a> file. Arai points and pTRM checks are clickable, like the Zijderveld points: a click prints the point's table number, step and values in the console, without disturbing an answer you are in the middle of typing. Before the slope prompt, an <strong>automatic interpretation</strong> is proposed (see below) and becomes the default answer: Return accepts it, typing two step numbers overrides it, <code>0</code> skips the specimen (Return skips it when the proposal is a rejection). After a fit, the dialog offers to save the <strong>anchored</strong> direction to <code>.pmagres</code> as component <code>A</code>, so it can be averaged and exported like any other direction.</div>
+      </div>
+      <div class="item" id="paleoint-auto">
+        <div class="label">Automatic paleointensity, overview (no file written)… <span class="badge-new">new</span></div>
+        <div class="desc">Proposes an interval for every specimen of the selection and prints one table line each (steps, T1–T2, N, f, q, MAD, DANG, Hlab, H, or the reason for a rejection), followed by the mean H of the accepted specimens. Nothing is written: to validate and save, use <em>Paleointensity interpretation</em>, where the same proposal is the default answer. <strong>Site means:</strong> after the table, one line per site (MagIC site of the specimens) gives the mean, sd, geometric mean and weighted mean of the accepted specimens — weight q/√(N−2), as in StereoUtils <em>Mean paleointensity</em> (Prévot et al. 1985). A site of at least 3 specimens is flagged when its weighted and geometric means differ by more than 10&nbsp;%: some specimen with a large weight disagrees with the others. Rather than a minimum number of points (a very good specimen can give a very good paleointensity with 3 points), this coherence test catches the specimen whose high q comes from a short segment. If one <em>isolated</em> specimen explains it — removing it restores the coherence and its H differs by a factor of 2 or more from the median of the others (e.g. 185 µT among values around 22 µT) — it is named, with the means without it, to be checked; nothing is removed automatically. Otherwise the specimens of the site are listed by H with q and their share of the weight, since the site has two groups of specimens and the choice is yours. <strong>Comparison with a reference:</strong> when the data file has a <a href="#pmagint">.pmagint</a>, each line also shows the archived interval and H, with the difference in %, and a summary line gives how many agree within 5&nbsp;% and 10&nbsp;%, how many are only in the reference (rejected by the automatic interpretation) and how many are accepted only here. Without a <code>.pmagint</code>, the menu offers to compare with a redo file (<code>specimen Tmin Tmax</code>) — typically the <code>redo_pint_contribution_NUM.txt</code> written by <em>Import MagIC contribution to .prmag format…</em>, i.e. the published intervals; H is then recalculated on those intervals, still without writing anything. To test the automatic interpretation on a MagIC contribution: import it, open the <code>.prmag</code>, select all, run this menu and answer <code>y</code>. The rules:
+          <ol>
+            <li><strong>pTRM checks</strong> are read first, in order: as soon as a check differs from the original pTRM by more than 10&nbsp;% of the total TRM acquired, the step after which it was measured and all later steps are left out (the alteration happened, at the latest, during that step's heatings). Relative to the pTRM of the re-tested step alone, the gap would be enormous at low temperatures, where that pTRM is tiny. A failed check must be <strong>confirmed by the next one</strong>: chemical alteration is irreversible, so an isolated failure followed by a passing check is taken as a measurement problem and does not cut the sequence. The last check of a sequence cannot be confirmed and still cuts.</li>
+            <li><strong>Susceptibility.</strong> When the susceptibility is measured at each step (heatings under vacuum, Rennes), a drastic change is also a sign of alteration: as soon as it leaves the range ×2 / ÷2 of its reference value — the median of the first three values after the first heating (the value at step 0 often differs from all the following ones) — confirmed by the next measurement, the steps from that temperature on are not used. Each measurement is dated by the highest temperature already reached (a measurement after a pTRM check carries the check's lower temperature). Susceptibilities below 10 file units are ignored (reading resolution). On VarSec and Miriam this cuts only 3 specimens (e.g. 17PCH0301A, ×2.3 at 555&nbsp;°C). The evaluation grades an interval that reaches such a change <em>poor</em>.</li>
+            <li>The NRM must have a component that goes to the origin over the chosen interval: free PCA on the NRM vectors with MAD ≤ 15°, and DANG (free vs anchored) ≤ 10°.</li>
+            <li>The segment covers at least 45&nbsp;% of the NRM (Coe f ≥ 0.45).</li>
+            <li>The segment is linear: the SSE of the circle fitted to its points (the same Taubin+LMA fit as the Paterson curvature, points normalized by their maximum) is ≤ 0.004 — 95&nbsp;% of the manual segments are below that value. Without this test, the segment would run into a flat part of the diagram (an NRM that does not decrease at low temperature, or an NRM already used up while the TRM keeps growing). The curvature k alone (Paterson's 0.164) and a comparison of the slopes of the two halves were tried and did less well.</li>
+            <li>The Arai diagram is not curved from the initial NRM to the end of the segment: the Paterson curvature k of the circle fitted to the point (0,1) and all the points up to n2 — the <code>k</code> of the results line and of <code>.pmagint</code> — must satisfy |k| ≤ 0.4 (Paterson's 0.164 rejected about a third of the manually accepted determinations). The steps between the NRM and n1 count, since they show how the specimen behaves; the steps above n2 do not, since they are left out anyway. This is neither PmagPy's k (all points of the diagram) nor its k′ (points n1–n2 only, the CCRIT criterion), which says nothing about the start of the diagram. A segment linear on its own (small k′) but starting on a curved diagram (large k from the NRM) is rejected.</li>
+            <li>The segment starts as low as possible, since chemical changes happen at high temperature. Among the possible starts, the lowest one is kept; for that start, the highest end that passes all the rules <em>and</em> keeps q at least 90&nbsp;% of the best q among the acceptable ends — a last point that falls off the line is not kept.</li>
+            <li>q ≥ 5, otherwise the specimen is rejected.</li>
+            <li><strong>No two-slope diagram.</strong> The segment may start above the first step only if the NRM left out before it is small (less than 25&nbsp;% of the NRM) or is a parasite, more than 15° from the ChRM of the segment. Otherwise the steps left out carry the same component and the diagram has two slopes: the specimen is rejected rather than interpreted on its high-temperature part, where chemical changes happen. The evaluation of archived estimates grades such an interval <em>marginal</em>.</li>
+            <li><strong>Start from the NRM.</strong> By default the fit does not use the NRM itself, since the first step may remove a parasitic magnetization. But with Ti-rich titanomagnetite, the first temperature can be too high and remove a large part of the component itself. When the first step has removed at least 20&nbsp;% of the NRM <em>and</em> the vector it removed (NRM − T1) is within 15° of the ChRM of the segment (the same component, not a parasite), a virtual NRM point (0,1), step 0, is added as point 1 and the other points are renumbered +1 — the same result as the usual trick of duplicating the NRM as an R and a V at 25&nbsp;°C, which the program also accepts. The extended segment must still pass every other rule. The console says so (<code>Start from the NRM: the first step (160) removed 22% of the NRM, parallel to the ChRM (8 deg)</code>), and the result is saved with T1 = 0.</li>
+          </ol>
+          Compared with 302 manual interpretations (VarSec, Miriam, Isla Mala, San Juan), 30 are rejected and, for the 274 accepted, the automatic H is within 10&nbsp;% of the manual one for 262. Most of the differences are specimens whose manual interpretation starts well above the first steps (two-slope Arai diagrams); rule 5 deliberately starts low.</div>
+      </div>
+      <div class="item" id="paleoint-evaluate">
+        <div class="label">Evaluate paleointensity estimates (.pmagint)… <span class="badge-new">new</span></div>
+        <div class="desc">Checks every estimate archived in the <a href="#pmagint">.pmagint</a> of the open file (or a file you choose), on the live measurements, with criteria <strong>looser</strong> than those of the automatic selection — good paleointensity data are rare. The interval saved for each specimen is refitted, and each estimate gets one of five grades, from worst to best; a single condition is enough for <em>poor</em> or <em>marginal</em>:
+          <ul>
+            <li><em>unrecomputable</em>: the specimen is not in the open data file, its interval (t1–t2) is not found among the Arai points, or there is no laboratory field.</li>
+            <li><em>poor</em> — not to be kept without a strong reason: the interval goes past a failed pTRM check confirmed by the next one (more than 10&nbsp;% of the TRM); the interval reaches the step where the susceptibility has changed by more than a factor 2 (confirmed by the next measurement); q &lt; 2; f &lt; 0.3; or the Arai diagram is very curved from the NRM to the end of the interval (|k| &gt; 1).</li>
+            <li><em>marginal</em> — to be looked at: q &lt; 5; f &lt; 0.45; |k| &gt; 0.4 from the NRM to the end of the interval; a scattered segment (β = σ<sub>b</sub>/|b| &gt; 0.1); NRM not linear (MAD &gt; 15°) or not going to the origin (DANG &gt; 10°); or a two-slope diagram (25&nbsp;% or more of the NRM, carrying the same component — within 15° of the ChRM — removed before the interval).</li>
+            <li><em>good</em>: none of the conditions above — the estimate passes every <em>poor</em> and <em>marginal</em> threshold: q ≥ 5, f ≥ 0.45, |k| ≤ 0.4, β ≤ 0.1, MAD ≤ 15°, DANG ≤ 10°, no confirmed pTRM failure or susceptibility change inside the interval, no two-slope diagram.</li>
+            <li><em>excellent</em>: a <em>good</em> estimate that also meets the stricter thresholds q ≥ 10, f ≥ 0.6, |k| ≤ 0.164 (Paterson's criterion), β ≤ 0.05, MAD ≤ 5°, DANG ≤ 5°, and every pTRM check up to the end of the interval within 5&nbsp;% of the TRM.</li>
+          </ul>
+          k is the Paterson curvature of the Arai diagram from the NRM (0,&nbsp;1) to the last point of the interval (computed when there are at least 4 points); q, f, β, MAD and DANG are those of the interval. An isolated failed pTRM check (the next one passes) does not change the grade; it is only noted. Each line also gives the automatic proposal for the specimen (same interval, or its interval and H difference, or why it rejects the specimen), and a note when H recomputed from the measurements differs from the saved one by more than 2&nbsp;%. Then the site means of the archived estimates (corrected H when available): mean, sd, geometric and weighted mean (q/√(N−2), as in StereoUtils), flagged when the weighted and geometric means differ by more than 10&nbsp;%, with the isolated specimen responsible or the list of disagreeing specimens. Nothing is written.</div>
+      </div>
+      <div class="item">
+        <div class="label">View batch of Paleoint Results (from .pmagint, read-only)…</div>
+        <div class="desc">Reviews determinations <strong>already archived</strong> in the specimen's <a href="#pmagint">.pmagint</a> file, one by one — the stored f/g/q/H/MAD/DANG/… values are shown exactly as saved at the end, and nothing is written back. Above them, the calculation is replayed with the same presentation as the other two menus — the full calculation on the raw measurements and, if an anisotropy tensor was applied when the result was archived, the full calculation after correcting all the measurements by <em>that stored tensor</em> (not the current <code>.pmagani</code>) — so the archived values can be compared with their detailed calculation. The Arai/Zijderveld/stereo diagram is still redrawn from the raw measurements (the point series itself isn't stored in <code>.pmagint</code>), using the archived Tmin/Tmax/Hlab — a deterministic replay of the same inputs, not a new interpretation. The full step tables are printed alongside, as in the interactive routine.</div>
+      </div>
+      <div class="item" id="paleoint-rapid">
+        <div class="label">Rapid view/recompute from redo file…</div>
+        <div class="desc">The other batch workflow: replays a list file <code>specimen Tmin Tmax [cooling] [aniso factor]</code>, <strong>recomputing</strong> each determination from the raw measurements and appending the result to <code>.pmagint</code> — use this one to actually redo/update an interpretation, the read-only view above to just look at what's already there. The optional 4th/5th columns are the MagIC <code>int_corr_cooling_rate</code>/<code>int_corr_aniso</code> factors, written automatically into the redo file by <code>Import MagIC contribution to .prmag format…</code> when the source contribution already carries them: the cooling factor is always applied as a final multiplier on H, while the anisotropy factor is used only as a <em>fallback</em>, when this specimen has no native <a href="#pmagani">.pmagani</a> A0 tensor of its own to correct with — never both, to avoid correcting the same effect twice.</div>
+      </div>
+      <div class="item" id="paleoint-thellier">
+        <div class="label">Thellier &gt;&gt; NRM</div>
+        <div class="desc">Converts a Thellier sequence (N/R/V/P… codes) into a simple NRM/demag sequence, combining R+V pairs to extract the remaining NRM — useful when a specimen's directional behavior needs to be looked at with the ordinary Zijderveld/stereo tools rather than the Arai diagram.</div>
+      </div>
+      <div class="item" id="paleoint-remove">
+        <div class="label">Remove paleointensity step</div>
+        <div class="desc">Removes all measurements for a given step of a specimen, and renumbers the remaining R/V/P codes.</div>
+      </div>
+      <div class="item">
+        <div class="label">Remove bad-quality (b) steps… <span class="badge-new">new</span></div>
+        <div class="desc">Scans every specimen in the current selection for steps flagged quality <code>b</code> (the per-measurement <code>quality</code> column — see <a href="#format-structure">measurement table</a>) and removes them in one pass across the whole selection, with the same R/V/P renumbering as <code>Remove paleointensity step</code> and the same cascading removal of a pTRM check that referred to the rejected step. Built for the case that motivated it: a whole batch of specimens affected by the same furnace problem, not just one specimen at a time.</div>
+      </div>
+      <div class="item" id="paleoint-cooling">
+        <div class="label">Cooling rate…</div>
+        <div class="desc">Cooling-rate correction (paleointensity): automatic TRM pattern detection or manual entry of the relevant lines.</div>
+      </div>
+      <div class="item" id="paleoint-export">
+        <div class="label">export to ThellierTool…</div>
+        <div class="desc">Exports a <code>.tdt</code> file per selected specimen, in the format read by ThellierTool.</div>
+      </div>
+    </section>
+
+    <!-- ========================= CALCUL ========================= -->
+    <section class="menu" id="calcul">
+      <h2>Calcul <span class="menu-tag">statistics &amp; corrections</span></h2>
+      <p class="menu-desc">Fisher statistics, demagnetization-curve statistics, and specimen-level corrections (viscosity, anisotropy, GRM).</p>
+
+      <h3 class="group" id="calcul-fisher">Fisher</h3>
+      <div class="item">
+        <div class="label">Fisher measures <span class="shortcut">Cmd+F</span></div>
+        <div class="desc">Fisher mean computed directly on each measurement of the selection (one direction per step).</div>
+      </div>
+      <div class="item">
+        <div class="label">Fisher results <span class="shortcut">Cmd+Ctrl+F</span></div>
+        <div class="desc">Fisher mean over already-saved results (line-type fits) — same command as <a href="#results-quality">Results → Fisher results</a>, reachable from both menus.</div>
+      </div>
+
+      <h3 class="group" id="calcul-statistiques">Demagnetization statistics</h3>
+      <div class="item">
+        <div class="label">MdF-MdT</div>
+        <div class="desc">Median destructive field (MdF, in mT) or temperature (MdT, in °C), by two methods (vector norm, remaining distance).</div>
+      </div>
+      <div class="item">
+        <div class="label">Mean Intensity</div>
+        <div class="desc">Mean intensity (arithmetic and geometric) of the selection, and the associated mean susceptibility.</div>
+      </div>
+      <div class="item">
+        <div class="label">Koenigsberger ratio…</div>
+        <div class="desc">Koenigsberger ratio (remanent magnetization / induced magnetization) for a given reference field.</div>
+      </div>
+      <div class="item">
+        <div class="label">Mean Inclination</div>
+        <div class="desc">Mean inclination via McFadden's maximum-likelihood method (corrects for inclination-only bias).</div>
+      </div>
+
+      <h3 class="group" id="calcul-corrections">Corrections &amp; tools</h3>
+      <div class="item" id="calcul-viscosity">
+        <div class="label">Test viscosity</div>
+        <div class="desc">Requires the specimen's first two measurements to be coded <code>N+</code>/<code>N-</code>. Replaces the first with their mean vector (the residual NRM, cod2 set to <code>0</code>) and the second with their difference vector (the acquired VRM, cod2 set to <code>v</code>), both divided by 2 — a viscosity index, <code>100 × |difference| / |mean|</code> (%), is stored in the second measurement's quality field. Irreversible for the session, confirmation requested.</div>
+      </div>
+      <div class="item">
+        <div class="label">List data VRM</div>
+        <div class="desc">Viscous remanent magnetization (VRM)-oriented list — variation between consecutive measurements, plus elapsed hours since the specimen's first measurement. Grouped here with <code>Test viscosity</code> rather than the Pmag data listing commands, since both are about the same VRM concern.</div>
+      </div>
+      <div class="callout">
+        <strong>Émilie Thellier's viscosity test, and why it's worth reviving.</strong> This is the test Émilie Thellier defined in the 1950s: leave the specimens for a set period — with X aligned north — then, after two weeks or a month, rotate them 180° about the Y axis and measure again. The <code>N+</code>/<code>N-</code> code pair records exactly that pair of measurements. Averaging the two isolates the residual NRM (any VRM acquired during the wait cancels between the two opposite orientations); their difference isolates the VRM itself, the magnetization actually picked up over that month or two weeks. The test was routine practice at Rennes in the early 1980s, then fell out of use in recent decades as it became rare across the paleomagnetism community generally — very likely a mistake (see Westerweel et al., 2025, GSL Special Publication).
+      </div>
+      <div class="item" id="calcul-diffsub">
+        <div class="label">Diff measurements n/n-1</div>
+        <div class="desc">Lists the difference vectors between consecutive measurements (GRM/noise diagnostic).</div>
+      </div>
+      <div class="item">
+        <div class="label">Subtraction…</div>
+        <div class="desc">Subtracts the vector of a chosen measurement from all others of the same specimen, then deletes it — one specimen at a time, confirmation requested.</div>
+      </div>
+      <div class="item" id="calcul-aniso">
+        <div class="label">Anisotropy <span class="badge-new">new</span></div>
+        <div class="desc">Detects the 6 TRM/ARM positions automatically, writes all 15 tensor variants (A0 main, plus 14 jackknife estimates) to the specimen's <code>.pmagani</code> file, and runs a parallel PmagPy Hext F-test — if the result is not statistically significant, you're asked whether to save it anyway.</div>
+      </div>
+      <div class="callout">
+        <strong>The 6-position procedure, and why not fewer.</strong> Determining the anisotropy of a remanent magnetization — TRM or ARM — takes six separate magnetizing/measuring cycles per specimen, in the six orientations X+, X−, Y+, Y−, Z+, Z−: a genuinely time-consuming step. In principle three would be enough — with no residual NRM at all, one vector measurement along each of the three axes (X+, Y+, Z+ only) already fixes the tensor's action on those axes. The reason to measure all six anyway is that the official <code>A0</code> tensor is built pair by pair, from the <em>half-difference</em> (position+ − position−)/2 of each axis — a shortcut that cancels out anything shared by both members of a pair without having to know or assume its size, above all a residual NRM the demagnetization sequence left behind. That's also why this procedure can be run partway through a paleointensity experiment, once a substantial fraction of the NRM has already been replaced by a partial TRM, and not only on a specimen fully demagnetized beforehand — the pairing cancels the residual either way. STARpaleomag_Py's own detection and <code>.pmagani</code> writer are both built around the full 6-position design end to end, so a run with fewer than six real, distinct measurements isn't something the software can process, whatever the theoretical minimum. The order of the six measurements matters little in principle — unless the specimen risks altering partway through the sequence, which is exactly the situation in a paleointensity run where a TRM is being progressively acquired. For that case, an optional seventh, control measurement (a repeat of the Z position, coded <code>ZB</code>, at the same step as the X measurements) lets the dialog flag apparent evolution above 5% and, on request, substitute that control measurement for the original Z+ before the tensor is computed.
+      </div>
+      <div class="callout">
+        <strong>Spotting and swapping out a bad measurement.</strong> Watch that the residual NRM comes out consistent whether it's estimated from the X, Y or Z pair on its own — unless the specimen carries a full TRM, in which case there's no shared residual NRM left to compare in the first place. Beyond that, each pair's TRM should be antiparallel: the X+/Y+/Z+ readings should point opposite to their X-/Y-/Z- partners. A strong angular deviation within a pair is often a genuine red flag — it usually points to the specimen having been poorly positioned in the furnace, or to a magnetometer calibration problem, rather than noise to shrug off. If you don't spot anything wrong — which should be the normal case — pressing Return answers every question below with its default, so a clean specimen moves through the whole routine in a few keystrokes.
+      </div>
+      <div class="callout">
+        <strong>What the dialog actually prints, and how a swap is computed.</strong> Three listings are printed before the tensor itself, each narrowing down where a problem might sit. First, the residual NRM estimated from <em>each pair on its own</em> (X+X-, Y+Y-, Z+Z-) — before they're averaged into the single "Mean NRM" used everywhere else — since a residual NRM that's supposed to be common to all six positions but instead sits well apart on just one pair points at that specific pair, not a general contamination affecting the whole specimen. Then the six dec/inc/intensity TRM values, and the deviation percentage — the classic tell there is one position whose intensity or direction sits oddly apart from its opposite partner, pushing the deviation up. After that listing, the dialog asks which of the six numbered lines to remove (<code>1</code>-<code>6</code>, matching the order already printed just above, or <code>N</code> to move on). Picking one does <em>not</em> ask for a replacement measurement to substitute — the flagged position is reconstructed instead from the two pieces of the data least likely to share its problem: its own pair partner (the antiparallel measurement of the same orientation) and the average residual NRM of the <em>other two</em> pairs, on the assumption that a pair should, in the absence of a problem, agree with the other two on that shared NRM level. Concretely, for a flagged <code>Y+</code>: <code>Y+ = −Y− + 2 × average(X-pair mean, Z-pair mean)</code>. The whole tensor is then recomputed from that corrected set of six (residual NRM, any X/Y inversion check, the ZB evolution check — everything depends on the six positions, so all of it reruns, not just the one reconstructed position). The dialog allows repeating this for more than one position, but that's not recommended — reconstructing two positions at once means the tensor now rests on only four real measurements, and the internal cross-checks (the deviation percentage, the X/Y inversion check) lose most of their power to catch a second real problem. If more than one position looks suspect, that's a sign to question the specimen's positioning or the whole measurement run rather than to reconstruct your way past it.
+      </div>
+      <div class="callout">
+        <strong>Mis-oriented positions, and the TRM-evolution correction.</strong> Two further checks run on the six positions. <em>Mis-orientation:</em> each position's TRM — the measurement <em>minus</em> the common residual NRM, not the raw vector, which a residual NRM comparable to the TRM can pull tens of degrees off axis even on a perfectly oriented specimen — is compared with the axis along which the field was applied. Anisotropy alone should never deflect a TRM by more than 45°, so anything beyond that is printed as a red warning ("likely mis-oriented in the oven") and the routine pauses so it can't scroll past unnoticed. <em>Evolution:</em> when the sequence ends with a <code>ZB</code> step (a repeat of the first in-field position, <code>R</code>), the ratio of the two TRMs measures how much the specimen's capacity to acquire a TRM changed during the experiment. The dialog asks once for the whole batch, <code>If ZB exists: also compute with the linear TRM-evolution correction (R -&gt; ZB) and compare? Y/n</code> (default <strong>Y</strong>). The correction assumes the capacity drifted <em>linearly</em> with the rank of the heating between R and ZB — 1/6 of the total change at V, up to 6/6 at ZB — divides the TRM part of each measurement by its own factor (the residual NRM is left alone), and recomputes the tensor. Both tensors are then printed side by side (Hext residual sigma, F, F12/F23, pair asymmetry) with a verdict from a nested F-test on the Hext residuals: the corrected tensor is recommended only when it reduces the residual <em>significantly</em> (5 % level); otherwise the simpler uncorrected one is, and you choose which to save. A corrected tensor carries the note <code>TRM evolution R-&gt;ZB corrected (linear)</code> in <code>.pmagani</code>. A specimen with no ZB step is unaffected. Answering <code>n</code> brings back the older alternative, substituting ZB for R when the evolution exceeds ±5 %.
+      </div>
+      <div class="callout">
+        <strong>"Not significant" often means imprecise, not weak.</strong> PmagPy's verdict is <em>significant</em> or <em>not significant</em>. It's tempting to read "not significant" as "this specimen's anisotropy is genuinely weak and unimportant" — but in practice it's often instead a sign that the six measurements themselves weren't precise enough. Orienting a cylindrical specimen accurately for the X, -X, Y, -Y positions is a real practical difficulty; presenting the determination as 14 extra jackknife tensors, rather than only the one A0 result, is precisely what lets you see that scatter for what it is. Where it's possible — pottery fragments, for example — quartz, cubic sample holders give a much more precise orientation in the paleointensity furnace than the cylindrical case, and are standard practice in Rennes and Madrid for exactly this reason. Alongside PmagPy's own significant/not significant, <code>.pmagani</code>'s <code>quality</code> column and its "satisfactory"/"not satisfactory" wording are our own addition on top (see <a href="#pmagani-variants">how the fourteen variants are built</a>).
+      </div>
+      <div class="item">
+        <div class="label">Anisotropy PmagPy… <span class="badge-new">new</span></div>
+        <div class="desc">A second, independent computation of the same 6-position anisotropy data, calling PmagPy's own least-squares routines (Hext 1963) directly rather than STARpaleomag_Py's native pairwise calculation — display only, it never writes to <code>.pmagani</code>. Shown side by side with the native <code>A0</code> tensor to confirm the two genuinely compute the same thing (verified on synthetic data); PmagPy's addition on top is the formal Hext F-test for statistical significance, which the native jackknife calculation doesn't provide.</div>
+      </div>
+      <div class="item">
+        <div class="label">Holder_ARM…</div>
+        <div class="desc">Records the 6 ARM measurements of an empty sample holder, used as a correction baseline for anisotropy.</div>
+      </div>
+      <div class="item">
+        <div class="label">Inverse_ANI_correction…</div>
+        <div class="desc">Applies the inverse of a chosen anisotropy tensor — TRM (<code>A0</code>), ARM (<code>AA</code> — computed here from ARM measurements or imported from a MagIC contribution, see <a href="#pmagani">.pmagani</a>; <code>F0</code> in older <code>.ANI</code> files), or susceptibility (<code>N0</code>) — from the specimen's <code>.pmagani</code> file, to all its measurements, and lists the corrected directions.</div>
+      </div>
+      <div class="item" id="calcul-grm">
+        <div class="label">Detect GRM… <span class="badge-new">new</span></div>
+        <div class="desc">Screens the selection for likely GRM (gyroremanent magnetization) contamination during AF demagnetization: fits a line through the usable AF steps, checks whether each step's residual from that line sits perpendicular to the <em>last</em> coil axis used at that step, and whether that perpendicular component grows with the applied AF field — the geometric and temporal signature of a real GRM, as opposed to noise or a second component. A diagnostic only, meant to flag specimens for a visual (Zijderveld) check — it changes nothing in the data.</div>
+      </div>
+      <div class="item">
+        <div class="label">Suppress GRM</div>
+        <div class="desc">Reduces a specimen's GRM measurement triplets — three consecutive points along X, Y, Z after the same AF step — to a single corrected point, either axis-by-axis substitution (method 1, the one applied automatically before every calculation) or a simple average of the three (method 2), for the current selection.</div>
+      </div>
+      <div class="callout">
+        <strong>GRM is under-recognized, and it isn't a greigite thing.</strong> Spurious magnetization acquired during AF demagnetization was already described in the early 1980s (Dankers &amp; Zijderveld, 1981; Roperch &amp; Taylor, 1986), yet GRM is rarely discussed in paleomagnetism papers, and many users don't expect to encounter it at all — in sedimentary rock as much as in volcanic rock, for instance. In most cases the mineral actually recording it is ordinary magnetite, not greigite. Since the 2G cryogenic magnetometer and its three-axis AF demagnetizer, in line with the magnetometer, were installed in Rennes, demagnetization sequences have been deliberately programmed to never finish along the same coil axis twice in a row — and, especially toward the higher AF steps, a measurement is taken after <em>each</em> individual axis rather than only at the end of the full 3-axis step. A GRM's signature (perpendicular to the <em>last</em> axis used, growing with field) only becomes visible this way; a lab that always demagnetizes in the same fixed axis order can carry a GRM through an entire specimen without ever recognizing it — and often ends up mistaking this spurious magnetization for a genuine high-coercivity secondary component. These measurement sequences are now identified within MagIC's own method-code vocabulary, and STARpaleomag_Py naturally reads and exports them correctly, since the underlying <code>cod1</code>/<code>cod2</code> convention they map from is the same one used throughout the app:
+        <div class="table-wrap" style="margin-top:0.6rem;">
+          <table class="maptable">
+            <thead><tr><th>cod1/cod2</th><th>Meaning</th><th>MagIC method code</th></tr></thead>
+            <tbody>
+              <tr><td>F / X, Y, Z</td><td>single AF step, last coil axis used = X, Y or Z (in-line 3-axis degausser, instrument "C…")</td><td><code>LT-AF-Z-X</code> / <code>LT-AF-Z-Y</code> / <code>LT-AF-Z-Z</code></td></tr>
+              <tr><td>F / +</td><td>full 3-axis AF step, Rennes sequence Y→Z→X</td><td><code>LT-AF-Z-YZX</code></td></tr>
+              <tr><td>F / -</td><td>full 3-axis AF step, Rennes sequence X→Z→Y</td><td><code>LT-AF-Z-XZY</code></td></tr>
+              <tr><td>F / (other)</td><td>mechanical tumbler degausser, offline (no discrete axis order) — any instrument other than "C…"</td><td><code>LT-AF-Z-TUMB</code></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= GRAPHICS ========================= -->
+    <section class="menu" id="graphics">
+      <h2>Graphics <span class="menu-tag">visualization</span></h2>
+      <p class="menu-desc">Demagnetization plots and saved-result plots.</p>
+
+      <h3 class="group" id="graphics-traces">Plots</h3>
+      <div class="item" id="graphics-zijder">
+        <div class="label">Zijderveld <span class="shortcut">Cmd+Ctrl+Z</span></div>
+        <div class="desc">Orthogonal demagnetization diagram, with the specimen's line/plane fits overlaid. Click a point (either projection) to print its step in the console — the treatment code and temperature/field, not just its position on the plot.</div>
+      </div>
+      <div class="item" id="graphics-stereo">
+        <div class="label">Stereo data</div>
+        <div class="desc">Stereographic projection of the selection's measured directions.</div>
+      </div>
+      <div class="item" id="graphics-plots">
+        <div class="label">XYgraph <span class="shortcut">Cmd+Ctrl+Y</span></div>
+        <div class="desc">Normalized demagnetization curve (M/M₀). If the selection mixes AF and thermal steps, two stacked sub-plots are shown (incompatible scales: mT vs °C) rather than a single confused plot. This also applies within one specimen: AF steps followed by thermal steps — or thermal steps followed by AF — are split, the AF part in the AF plot and the thermal part in the thermal plot. The part that comes second is labelled “(after AF)” or “(after thermal)”, drawn with triangles in the specimen's colour and normalized to its own first step, like any other curve. If a specimen's own curve spikes above 2× its first point at some later step — a bad measurement, not a real intensity increase — that specimen is renormalized to its own maximum instead of its first point, so one outlier doesn't compress every other specimen's curve onto the same shared axis.</div>
+      </div>
+      <div class="item">
+        <div class="label">Susceptibility</div>
+        <div class="desc">Susceptibility curve normalized to the series maximum, as a function of step — one curve per specimen, whole selection at once. Reads the <code>s</code> column already carried by every measurement in <code>.prmag</code> (see <a href="#format-structure">measurement table</a>); most useful when susceptibility was actually measured at each thermal-demagnetization step, not just at the start (see <a href="#philosophy">A way of working</a>).</div>
+      </div>
+      <div class="item">
+        <div class="label">Plot IRM</div>
+        <div class="desc">Isothermal remanent magnetization (IRM) acquisition curve — normalized M/Mmax against applied field — and its coercivity spectrum (the derivative with respect to log field), for the selection's IRM-acquisition measurements (step code <code>I</code>). Backfield points (cod2 <code>R</code>, decreasing intensity — used to determine Bcr) are plotted separately from forward-acquisition points.</div>
+      </div>
+      <div class="item">
+        <div class="label">Magnetostratigraphy (Dec/Inc vs height)...</div>
+        <div class="desc">Declination (left) and inclination (right) against the stratigraphic height of each specimen (field <code>stratigraphic_height</code> of the <code>.prmag</code>, metres, positive upward — fill it in with <em>Complete sample information...</em>; without it, a two-column file "sample height" is asked for, as in <em>List and depth</em>). The directions are either the specimen results of one component (lines only, the latest interpretation of each specimen; great circles are counted but not plotted) or the measurement at one demagnetization step (0 = NRM), or a range of steps (e.g. 60-80 mT or 400-500 °C): each specimen then gets the Fisher mean of the directions of its steps within the range (filled symbol, used for the polarity), and the individual steps are drawn as small open circles at the same height in every panel, and the console gives the number of steps, the median and maximum α95, and the specimens above 15°. When the selection mixes thermal and AF specimens (each specimen is classed by the majority of its steps), a thermal step or range (°C) and an AF step or range (mT) are asked for separately, and the title gives both with their number of specimens (e.g. “TH 400 °C (12) + AF 20 mT (41)”); steps match within 0.5 (400 finds 400.1), and specimens without that step are counted in the console. They are plotted in situ, or after tilt correction when that orientation is active. Declinations run from −90° to 270° so that normal (around 0°) and reverse (around 180°) directions stay continuous; dashed lines mark the GAD inclinations for the mean latitude of the selection. A third panel is chosen at the prompt: the VGP latitude (from the site coordinates of each specimen) or the reversal angle — the angle to a reference normal direction, by default declination 0° and the GAD inclination of the mean latitude (same calculation as <em>List and depth</em>). A polarity column closes the figure: black = normal, white = reverse, grey = undetermined. The polarity of each specimen comes from the sign of its VGP latitude, or, without site coordinates, from the reversal angle (&lt; 90° = normal); a level takes the majority of its specimens (a tie is undetermined), boundaries are drawn half-way between levels of opposite polarity, and a zone defined by a single level is drawn half-width, as usual. The values (height, specimen, Dec, Inc, VGP latitude, reversal angle, polarity) and the list of polarity zones are also written in the console, sorted by height. Clicking a point (mean or individual step, in any panel) writes the specimen, its height, the step or interval (or the component, interval and MAD of a result), Dec, Inc, VGP latitude and reversal angle; <em>Export SVG...</em> saves the figure.</div>
+      </div>
+      <div class="item">
+        <div class="label">Stereo Results</div>
+        <div class="desc">Stereographic projection of saved results: α95 confidence cones for means, great circles for planes. Click an individual line/direction point to print its specimen name in the console.</div>
+      </div>
+      <div class="item">
+        <div class="label">data+interpretation</div>
+        <div class="desc">Replays, one by one, each saved result, in the same combined Zijderveld + Stereo Results plot for both a line and a plane: the line's fit is drawn on the Zijderveld panel and shown as a direction point on the stereo panel; a plane's great circle is drawn on the stereo panel, with its Zijderveld shown alongside for comparison against the raw demagnetization path. Reloads the specimen directly from the full data. For a site mean (loaded via <a href="#results-manage">Select results…</a>'s site mode, which brings in the mean together with the individual specimen results it combines), shows a single Stereo Results plot with the mean's confidence cone <em>and</em> its individual component directions together, rather than skipping the mean entirely.</div>
+      </div>
+
+      <h3 class="group" id="graphics-session">Session tools</h3>
+      <div class="item">
+        <div class="label">Clear Screen</div>
+        <div class="desc">Clears the displayed plot.</div>
+      </div>
+      <div class="item" id="graphics-svg">
+        <div class="label">Export SVG…</div>
+        <div class="desc">Exports the currently displayed plot to SVG format. Works mid-loop: nothing stops you from using it while a batch replay (<code>View batch of Paleoint Results…</code>, <code>data+interpretation</code>…) is paused waiting for your next Return/input — the menu stays fully clickable, so you can export the specimen currently on screen without breaking out of the batch first.</div>
+      </div>
+    </section>
+
+    <!-- ========================= HELP ========================= -->
+    <section class="menu" id="help">
+      <h2>Help <span class="menu-tag">reference</span></h2>
+      <p class="menu-desc">Local, static documentation — no network call, no account, nothing to configure.</p>
+      <div class="item">
+        <div class="label">User Guide</div>
+        <div class="desc">Opens this same guide, bundled with the application, in the system's default browser — a snapshot taken at build time rather than a live document, so a rebuilt copy of the app may show an older version of this page than the one you're reading now.</div>
+      </div>
+    </section>
+
+    <!-- ========================= .REN FORMAT ========================= -->
+    <section class="menu" id="format">
+      <h2>.prmag file format <span class="menu-tag">reference</span></h2>
+      <p class="menu-desc">STARpaleomag_Py's current internal text format — one plain-text file, one block per specimen — and how MagIC contribution fields map onto it on import.</p>
+
+      <div class="callout">
+        <strong>.ren is legacy.</strong> <code>.ren</code> was the internal format of the <em>previous</em> AWE application (the Absoft/Qt-based predecessor to this port) — a single free-text key-value line per header field (<code>Id:</code>, <code>az:</code>, <code>Site:</code>…). It still opens in STARpaleomag_Py for backward compatibility, but every import path writes <code>.prmag</code>, and <code>.prmag</code> is what every other file in this reference (<code>.pmagres</code>, <code>.pmagani</code>, <code>.pmagint</code>) is a companion to. Treat <code>.ren</code> as read-only history, not a format to target for anything new.
+      </div>
+
+      <div class="callout">
+        <strong>Nothing has to be filled in.</strong> Every field below can be written as <code>n.d</code> ("not determined") instead of a real value, and read back that way without breaking anything downstream — a specimen with no known volume, no sampling date, or no geologic age is just as valid a <code>.prmag</code> record as a fully-documented one. This is deliberate: it's what lets <code>Import MagIC contribution file…</code> and <code>Import Utrecht .col…</code> both write the same format even though the two sources rarely agree on which fields they actually populate, and it leaves the door open for a <em>future</em> importer that knows even less about its source data. For example: if a MagIC contribution has neither <code>volume</code> nor <code>weight</code> for a specimen, the import doesn't fail or silently guess — it writes a standard 10.8&nbsp;cm³ placeholder and records <code>"no volume"</code> in the specimen's own <code>comment</code> field, so the gap stays visible instead of being absorbed.</p>
+      </div>
+
+      <h3 class="group" id="format-structure">Record structure</h3>
+      <p style="color:var(--ink-soft); margin: 0 0 0.3rem; max-width: 68ch;">Each specimen occupies a block of four tab-separated header lines, then one header row and one row per measurement in a plain table, then a blank line before the next specimen.</p>
+
+      <p style="color:var(--ink-soft); font-size:0.9rem; margin: 1.1rem 0 0;"><strong style="color:var(--ink);">Line 1 — specimen, sample, site, geometry</strong></p>
+      <div class="codeblock">specimen: 18C	sample: 18	site: Espota	volume: n.d	mass: 0.61	lat: -30.53000	lon: -69.50000	elevation: 0.0	stratigraphic_height: n.d	comment: 50</div>
+      <div class="item">
+        <div class="label">specimen: / sample: / site:</div>
+        <div class="desc">specimen name, its parent sample, and the site — the join key used by <code>.pmagres</code>/<code>.pmagani</code>/<code>.pmagint</code></div>
+      </div>
+      <div class="item">
+        <div class="label">volume: <span class="mono" style="font-size:0.8em; color:var(--ink-faint);">/ mass:</span></div>
+        <div class="desc">specimen volume in cm³, or mass in g if volume is <code>n.d</code> — whichever is present decides how magnetization is normalized</div>
+      </div>
+      <div class="item">
+        <div class="label">lat: / lon: / elevation:</div>
+        <div class="desc">site coordinates, used for VGP and IGRF-declination calculations</div>
+      </div>
+      <div class="item">
+        <div class="label">stratigraphic_height: <span class="badge-new">new</span></div>
+        <div class="desc">position in a section or core, in metres, positive up — the same field/unit as MagIC's <code>samples.height</code>. Unlike the other fields on this line, it's expected to vary from one specimen to the next within the same sample or site, since that variation is the whole point of a magnetostratigraphic study. Populated automatically from a MagIC import when the contribution's <code>samples.txt</code> carries it, or filled in afterwards with <code>Complete sample information…</code> — specimen mode (one row per specimen) or, more often, sample mode (one row per sample, applied to every specimen that shares it — see <a href="#format-magic">MagIC mapping</a>). Once it's set, <code>List and depth…</code>, <code>export detailed Rennes…</code> and <code>export Latex…</code> all use it directly instead of asking for a separate height/depth file each time.</div>
+      </div>
+      <div class="item">
+        <div class="label">comment:</div>
+        <div class="desc">free-text field — also where an import silently notes a gap it had to fill (e.g. <code>"no volume"</code>)</div>
+      </div>
+
+      <p style="color:var(--ink-soft); font-size:0.9rem; margin: 1.6rem 0 0;"><strong style="color:var(--ink);">Line 2 — orientation, date, tool</strong></p>
+      <div class="codeblock">azimuth: 0.0	dip: 0.0	date: n.d	magnetic_azimuth: n.d	solar_azimuth: n.d	orient_tool: A12_0_3_90</div>
+      <div class="item">
+        <div class="label">azimuth: / dip:</div>
+        <div class="desc">core orientation in the specimen frame (see the MagIC-convention differences below)</div>
+      </div>
+      <div class="item">
+        <div class="label">date:</div>
+        <div class="desc">sampling date/time, ISO&nbsp;8601 (<code>YYYY-MM-DDThh:mm</code>)</div>
+      </div>
+      <div class="item">
+        <div class="label">magnetic_azimuth: / solar_azimuth:</div>
+        <div class="desc">the two independent field azimuth sightings of the same core reference mark — one by magnetic compass, one against the sun at a known time — that <a href="#pmagfile-import">Orientation: field notes…</a> combines into a locally-measured magnetic declination and cross-checks against the IGRF model; <code>solar_azimuth</code> is <code>n.d</code> whenever no sun sight was taken for that core (see also <a href="#pmagdata-listes">Info samples</a>)</div>
+      </div>
+      <div class="item">
+        <div class="label">orient_tool:</div>
+        <div class="desc">orientation-tool/convention code (e.g. AGICO scheme codes like <code>A12_0_3_90</code>)</div>
+      </div>
+
+      <p style="color:var(--ink-soft); font-size:0.9rem; margin: 1.6rem 0 0;"><strong style="color:var(--ink);">Line 3 — bedding</strong></p>
+      <div class="codeblock">bed_dip_strike: 0.0	bed_dip: 0.0</div>
+      <p style="color:var(--ink-soft); font-size:0.92rem; max-width:68ch;">Strike and dip of the geological layer — <code>0.0</code>/<code>0.0</code> for flat-lying or undocumented bedding, not a sentinel for "missing".</p>
+
+      <p style="color:var(--ink-soft); font-size:0.9rem; margin: 1.6rem 0 0;"><strong style="color:var(--ink);">Line 4 — geology / MagIC metadata</strong></p>
+      <div class="codeblock">formation: Pottery Espota	age: 822	age_low: 603	age_high: 1041	age_unit: Years Cal AD (+/-)	geologic_classes: Archeologic	geologic_types: Pottery	lithologies: Clay	location: Iglesia	obs: none	method_codes: LT-NO:LT-T-I:LT-PTRM-I:LP-CR-TRM</div>
+      <p style="color:var(--ink-soft); font-size:0.92rem; max-width:68ch;">Formation, age in four separate fields as in MagIC — <code>age</code> (best estimate), <code>age_low</code>, <code>age_high</code> and <code>age_unit</code> — so that nothing has to be guessed from a free-text age, geologic class/type, lithology, location, an additional observation field, and the MagIC method codes that describe the experiment(s) run on this specimen. Used by <code>Select site…</code> and carried straight through to MagIC export. Older files, with a single free-text <code>age:</code>, are read normally — “80 ± 10 Ma” gives 80, 70, 90, Ma and “70 - 90 Ma” gives 70, 90, Ma — and get the four fields the next time they are written. A complement table read by <code>Complete sample information…</code> can give <code>age</code>, <code>age_low</code>, <code>age_high</code> and <code>age_unit</code> columns; a field the table leaves empty keeps its value in the <code>.prmag</code>.</p>
+
+      <p style="color:var(--ink-soft); font-size:0.9rem; margin: 1.6rem 0 0;"><strong style="color:var(--ink);">Measurement table</strong></p>
+      <div class="codeblock">step	cod1	cod2	x	y	z	error	quality	instrument	s	treat_temp	treat_ac_field	treat_dc_strongfield	treat_dc_lowfield	treat_dc_field_phi	treat_dc_field_theta	method_codes	instrument_codes	treat_step_num
+150.0	R	A	1.214E-06	8.872E-07	-8.903E-07	1	g	Mo	55.7	150.0	n.d	n.d	50.00	0.0	90.0	LT-T-I:LP-PI-TRM-ZI…	Molspin 6 positions	2</div>
+      <p style="color:var(--ink-soft); font-size:0.92rem; max-width:68ch; margin-bottom:0;">One row per measurement. <code>step</code>/<code>cod1</code>/<code>cod2</code> replace the old packed <code>1300F+</code>-style token with three plain columns; <code>x</code>/<code>y</code>/<code>z</code> are the Cartesian moment in Am²; <code>quality</code> (<code>g</code>/<code>b</code>) is the per-measurement quality flag — absent from <code>.ren</code>, but read straight from MagIC's own <code>quality</code> field on a MagIC import (a specimen already flagged <code>b</code> on some steps in the source contribution arrives already flagged); Utrecht/PMAG2 carries no such flag at all, so that path always writes <code>g</code> (see <a href="#pmagint">.pmagint</a> and <code>Remove bad-quality (b) steps…</code> for what marking a step <code>b</code> does downstream); the remaining <code>treat_*</code>/<code>method_codes</code>/<code>instrument_codes</code> columns are the MagIC-ready description of the treatment step, computed once at import/write time rather than re-derived on every export.</p>
+
+      <h3 class="group" id="format-magic">MagIC field mapping</h3>
+      <p style="color:var(--ink-soft); margin: 0 0 0.3rem; max-width: 68ch;"><code>Import MagIC contribution file…</code> builds the header lines above from the <code>sites</code>/<code>samples</code>/<code>specimens</code>/<code>measurements</code> MagIC tables, looking up each value with fallback priority specimen → sample → site → location.</p>
+
+      <div class="table-wrap">
+        <table class="maptable">
+          <thead>
+            <tr><th>.prmag field</th><th>MagIC column(s)</th><th>Transform</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>azimuth:</td><td><code>azimuth</code> (sample)</td><td><code>azimuth = (MagIC azimuth + 90) mod 360</code></td></tr>
+            <tr><td>dip:</td><td><code>dip</code> (sample)</td><td><code>dip = -(MagIC dip)</code></td></tr>
+            <tr><td>bed_dip_strike:</td><td><code>bed_dip_direction</code> (sample)</td><td><code>bed_dip_strike = (bed_dip_direction - 90) mod 360</code></td></tr>
+            <tr><td>bed_dip:</td><td><code>bed_dip</code> (sample)</td><td>direct</td></tr>
+            <tr><td>volume: / mass:</td><td><code>volume</code> (m³) / <code>weight</code> (kg), specimen row</td><td>×10⁶ → cm³ / ×10³ → g; <strong>10.8 cm³ + <code>"no volume"</code> in <code>comment:</code></strong> if neither is present. An abnormal volume (more than 10⁻³ m³, i.e. one litre) is taken as a value typed in cm³ in a column meant for m³ (<code>10</code> instead of <code>1.0E-5</code>): it is read as cm³, noted in <code>obs:</code> and listed in the import report</td></tr>
+            <tr><td>lat: / lon:</td><td><code>lat</code>/<code>lon</code>, sample row, falling back to the site row</td><td>—</td></tr>
+            <tr><td>elevation:</td><td><code>elevation</code> (site)</td><td>—</td></tr>
+            <tr><td>stratigraphic_height:</td><td><code>height</code> (sample, MagIC's own "Stratigraphic Height" field)</td><td>direct — same unit (m, positive up)</td></tr>
+            <tr><td>formation:</td><td><code>formation</code> (site)</td><td>—</td></tr>
+            <tr><td>age: / age_low: / age_high: / age_unit:</td><td><code>age</code>/<code>age_low</code>/<code>age_high</code>/<code>age_unit</code> (site)</td><td><code>age</code>, <code>age_low</code>, <code>age_high</code>, <code>age_unit</code> copied into the four age fields</td></tr>
+            <tr><td>geologic_classes: / geologic_types: / lithologies:</td><td><code>geologic_classes</code>/<code>geologic_types</code>/<code>lithologies</code> (site)</td><td>—</td></tr>
+            <tr><td>location:</td><td><code>location</code> (locations table, falling back to the site row)</td><td>—</td></tr>
+            <tr><td>step + cod1</td><td><code>treat_ac_field_meas</code>/<code>treat_ac_field</code> (Tesla)</td><td>AF: ×1000 then ×10 → tenths of mT, code <code>F</code></td></tr>
+            <tr><td></td><td><code>treat_temp_meas</code>/<code>treat_temp</code> (K or °C)</td><td>thermal: −273 if &gt;200, code <code>D</code></td></tr>
+            <tr><td></td><td>(neither present)</td><td>NRM point, code <code>N</code>/<code>O</code></td></tr>
+            <tr><td>x / y / z</td><td><code>magn_x</code>, <code>magn_y</code>, <code>magn_z</code>; else <code>dir_dec</code>, <code>dir_inc</code>, <code>magn_moment</code></td><td><strong><code>magn_x</code>/<code>magn_y</code>/<code>magn_z</code> are used directly when all three are present</strong> — they are the original measurement; only otherwise are <code>dir_dec</code>/<code>dir_inc</code>/<code>magn_moment</code> converted to Cartesian coordinates. When both exist they are cross-checked, and the import report counts the rows where the direction differs by more than 1° or the moment by more than 2 % — typically a contribution whose <code>dir_dec</code>/<code>dir_inc</code> were filled with geographic or tilt-corrected directions instead of specimen coordinates. Nothing is corrected: the three components are kept</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <strong>Result import.</strong> <code>Import MagIC results (redo)…</code> reads <code>method_codes</code> from <code>specimens.txt</code> (<code>DE-BFL</code>/<code>DE-BFL-A</code>/<code>DE-BFL-O</code> → line fit, <code>DE-BFP</code>/<code>DE-BFP-G</code> → plane fit) and keeps only rows with <code>result_quality == 'g'</code>, to build a redo file replayable with <code>Best fit from redo file…</code>.
+      </div>
+      <p style="color:var(--ink-soft); font-size:0.9rem; max-width:68ch;">Any MagIC field that isn't found falls back to <code>"n.d"</code> rather than blocking the import — the same principle as the callout above, applied uniformly across every field, not just volume.</p>
+    </section>
+
+    <!-- ========================= .PMAGRES FORMAT ========================= -->
+    <section class="menu" id="pmagres">
+      <h2>.pmagres file format <span class="menu-tag">reference</span></h2>
+      <p class="menu-desc">Companion of <code>.prmag</code> (same base name, same folder). Every line-fit or plane-fit you archive from the Zijderveld tools, and every Fisher site mean you build from them, is appended here as one plain-text row — nothing is ever overwritten in place, and nothing is ever silently rewritten from scratch.</p>
+
+      <div class="callout">
+        <strong>Two sections, one file.</strong> <code>.pmagres</code> holds two tab-free, space-aligned tables under two <code>#</code>-prefixed headers: <code>#specimen results in sample coordinates</code> first, then <code>#site mean results</code>. A new specimen result is inserted at the <em>end of the first section</em> (just before the mean-results header, if one already exists) — never appended after the site means. A new site mean always goes at the very end. Blank lines and any <code>!</code>-prefixed line you've typed in by hand (e.g. <code>! primary magnetization</code>) are left exactly where they are on every rewrite.
+      </div>
+
+      <h3 class="group" id="pmagres-specimen">Specimen results</h3>
+      <div class="table-wrap">
+        <table class="maptable">
+          <thead><tr><th>Column</th><th>Meaning</th></tr></thead>
+          <tbody>
+            <tr><td>specimen</td><td>specimen name</td></tr>
+            <tr><td>step1, step2</td><td>the temperature (°C) or field (mT) interval used for the fit</td></tr>
+            <tr><td>L/P</td><td><code>L</code> for a line fit, <code>P</code> for a plane (great-circle) fit</td></tr>
+            <tr><td>anc/not</td><td><code>anc</code> if the line is anchored to the origin, <code>not</code> if free-floating (older files may still say <code>o</code>/<code>n</code> — read the same way)</td></tr>
+            <tr><td>demag</td><td>treatment code of the fit's last measurement (<code>cod1</code> — e.g. <code>D</code> thermal, <code>F</code> AF) — not a fixed "AF"/"TH" label, whatever code the data actually carries at that step</td></tr>
+            <tr><td>comp</td><td>which numbered PCA segment (1, 2, 3…) this fit is, when a specimen has several candidate fits on different step ranges</td></tr>
+            <tr><td>n</td><td>number of points included in the fit</td></tr>
+            <tr><td>dec, inc</td><td>declination/inclination, specimen (core) coordinates, uncorrected — the sample's own azimuth/dip in <code>.prmag</code> supplies the correction, so it isn't duplicated here</td></tr>
+            <tr><td>mad</td><td>maximum angular deviation of the fit, in degrees</td></tr>
+            <tr><td>magcomp</td><td>the magnetization component's letter (A/B/C…) — physically which signal this is (e.g. a low-temperature overprint vs. the high-temperature ChRM), distinct from <code>comp</code>; defaults to <code>A</code> when a specimen carries only one component</td></tr>
+            <tr><td>random</td><td>anti-collision id <code>&lt;specimen&gt;_&lt;letter&gt;</code> (e.g. <code>18C_a</code>, then <code>_b</code>, <code>_c</code>…) — this is what a site mean's <code>included_samples</code> list refers back to</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="color:var(--ink-soft); font-size:0.9rem; max-width:68ch;">Two things the old Fortran <code>.r</code> format stored are deliberately <em>not</em> kept here: the fitted segment's endpoints (redrawn on the Zijderveld by recomputing the fit from the specimen's own measurements) and the specimen's orientation (already in <code>.prmag</code> — reusing it here would just be a second, driftable copy).</p>
+
+      <h3 class="group" id="pmagres-mean">Site mean results</h3>
+      <div class="table-wrap">
+        <table class="maptable">
+          <thead><tr><th>Column</th><th>Meaning</th></tr></thead>
+          <tbody>
+            <tr><td>site</td><td>site name</td></tr>
+            <tr><td>type</td><td>always <code>Fi</code> (Fisher statistics)</td></tr>
+            <tr><td>n</td><td>number of specimen results combined into this mean</td></tr>
+            <tr><td>dec, inc</td><td>Fisher mean declination/inclination</td></tr>
+            <tr><td>a95</td><td>radius of the 95% confidence cone</td></tr>
+            <tr><td>k</td><td>Fisher precision parameter κ</td></tr>
+            <tr><td>IS/TC</td><td>tilt-correction code, MagIC convention: <code>0</code> = in-situ/geographic, <code>100</code> = fully tilt-corrected (legacy files may show <code>1</code> for the old specimen-coordinate case)</td></tr>
+            <tr><td>lat_site, long_site</td><td>site coordinates the VGP was computed from</td></tr>
+            <tr><td>VGP_lat, VGP_lon</td><td>virtual geomagnetic pole latitude/longitude — left at <code>0</code> (not computed) when the site's own <code>lat_site</code>/<code>long_site</code> are both <code>0</code>, since that combination is never a real site and would just archive a meaningless VGP</td></tr>
+            <tr><td>VGP_dp, VGP_dm</td><td>VGP confidence ellipse semi-axes, derived from a95 (see <code>dp_dm_from_a95</code>)</td></tr>
+            <tr><td>magcomp</td><td>magnetization component letter this mean represents (matches the specimen results it combines)</td></tr>
+            <tr><td>L/P</td><td>how many of the combined results were line fits vs. plane fits, e.g. <code>10/2</code> — taken from <code>dir_n_specimens_lines</code>/<code>dir_n_specimens_planes</code> (or counted on the included specimens) for a MagIC import, from the old <code>.r</code> for a legacy import; <code>?/?</code> only when no such breakdown is available</td></tr>
+            <tr><td>included_samples</td><td><code>codes:&lt;random&gt;:&lt;random&gt;:…</code> — the exact specimen results (by their <code>random</code> id) this mean combines, so it's always traceable back to specific rows above rather than "whatever matched at display time"</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ========================= .PMAGANI FORMAT ========================= -->
+    <section class="menu" id="pmagani">
+      <h2>.pmagani file format <span class="menu-tag">reference</span></h2>
+      <p class="menu-desc">Companion of <code>.prmag</code> (same base name, same folder). One row per anisotropy tensor variant, written by <code>Anisotropy tensor…</code> and read back by <code>Inverse ANI correction…</code> and the paleointensity dialogs.</p>
+
+      <div class="callout">
+        <strong>15 rows per computation, not one.</strong> Every time <code>Anisotropy tensor…</code> succeeds, it appends <em>fifteen</em> rows for the same specimen/step in one go: <code>A0</code> — the official, symmetrized tensor everything else uses — plus 14 jackknife estimates (<code>A+</code>, <code>A-</code>, <code>A1</code>/<code>B1</code>…<code>A6</code>/<code>B6</code>), built by recombining the same six measurements in different ways, kept for anyone who wants to assess how sensitive the tensor is to a single orientation. Only <code>A0</code> is ever read back automatically by the correction tools.
+      </div>
+
+      <div class="callout" id="pmagani-variants">
+        <strong>How the fourteen variants are built.</strong> All fifteen rows come from the same six position vectors — nothing is re-measured or dropped. They fall into two families:
+        <ul style="margin:0.6rem 0 0; padding-left:1.2rem;">
+          <li style="margin-bottom:0.5rem;"><strong style="color:var(--ink);">A0 / A+ / A-</strong> — for each axis, take the <em>half-difference</em> of its pair, (plus − minus)/2, which cancels out anything shared by both members of a pair (a residual NRM, an instrumental offset). The three half-difference vectors form the rows of a 3×3 matrix that isn't necessarily symmetric — <code>A0</code> is that matrix forced symmetric, by averaging each pair of off-diagonal terms (<code>k12</code>, <code>k23</code>, <code>k13</code>); <code>A+</code> and <code>A-</code> are the same numbers <em>before</em> averaging, one keeping the upper triangle, the other the lower — comparing them shows how far apart the two triangles were, i.e. how much forcing symmetry actually changed.</li>
+          <li><strong style="color:var(--ink);">A1/B1 through A6/B6</strong> — six more variants in three pairs, one pair per axis. For, say, the X axis: average X+ and X− together first (an estimate of whatever's common to that pair — background or residual NRM, the same signal the half-difference in A0 cancels), then subtract that average from the three <em>plus</em>-position vectors (X+, Y+, Z+) to get <code>A1</code>, or from the three <em>minus</em>-position vectors, sign-flipped, to get <code>A2</code>; <code>B1</code>/<code>B2</code> are the same two numbers again with the opposite off-diagonal triangle kept, exactly as <code>A+</code>/<code>A-</code> relate to <code>A0</code>. <code>A3</code>/<code>B3</code> and <code>A4</code>/<code>B4</code> repeat this using the Y pair's average instead of X's; <code>A5</code>/<code>B5</code> and <code>A6</code>/<code>B6</code> repeat it again using the Z pair's average.</li>
+        </ul>
+        None of the fourteen is individually "correct" or "wrong" — comparing them to <code>A0</code> and to each other is a robustness check: the closer they all agree, the less the measured anisotropy depends on any one orientation or any one axis's pairing.
+      </div>
+
+      <h3 class="group" id="pmagani-columns">Columns</h3>
+      <div class="table-wrap">
+        <table class="maptable">
+          <thead><tr><th>Column</th><th>Meaning</th></tr></thead>
+          <tbody>
+            <tr><td>specimen</td><td>specimen name (join key back to <code>.prmag</code>)</td></tr>
+            <tr><td>code2</td><td>which of the 15 variants this row is (<code>A0</code>/<code>A+</code>/<code>A-</code>/<code>A1</code>/<code>B1</code>…) — <code>A0</code>=TRM tensor is the default; <code>AA</code> replaces <code>A0</code> when the 6 positions are ARM measurements (method code <code>LP-AN-ARM</code> in the <code>.prmag</code>, e.g. converted aARM with a 70 mT AF), so an ARM tensor is never mistaken for a TRM one; <code>F0</code> (ARM in older <code>.ANI</code> files) and <code>N0</code> (susceptibility). The 6 positions are always taken at the step of the X measurements: a specimen with a complete ARM series and an incomplete TRM one never mixes the two experiments in one tensor. The paleointensity anisotropy correction uses <code>A0</code>, or <code>AA</code> when the specimen has no <code>A0</code>.</td></tr>
+            <tr><td>etape</td><td>the step number the six anisotropy positions were measured at (diagnostic only — not reused elsewhere)</td></tr>
+            <tr><td>k11, k22, k33, k12, k23, k13</td><td>the six independent components of the symmetric anisotropy tensor</td></tr>
+            <tr><td>s(SI*1e-5)</td><td>scalar susceptibility in units of 1e-5 SI (Bartington/AGICO convention, e.g. <code>7261</code> = 0.07261 SI) — kept in these units specifically so Bartington and AGICO instrument readings stay directly comparable</td></tr>
+            <tr><td>n_positions</td><td>number of orientations that went into this tensor (normally 6) — only populated when computed via the PmagPy path (Hext statistics need it); <code>n.d</code> from the native STARpaleomag_Py jackknife calculation</td></tr>
+            <tr><td>sigma, ftest, ftest12, ftest23</td><td>Hext (1963) statistics from the PmagPy computation — overall F-test and the two pairwise F-tests; <code>n.d</code> when only the native jackknife calculation is available (it doesn't compute these)</td></tr>
+            <tr><td>quality</td><td><code>g</code>/<code>b</code> — PmagPy's Hext F-test verdict on whether the anisotropy is statistically significant, persisted as its own column (not just folded into <code>info</code>) so the paleointensity correction can read it back reliably and ask <em>"anisotropy NOT significant — inverse correction anyway?"</em> without re-parsing free text</td></tr>
+            <tr><td>field_Am</td><td>applied field (A/m) the tensor was measured at — written by AMS_Py's <code>Archive ASC into .pmagani…</code> when the kappabridge report gives it (the MFK2 instrument can measure one specimen at several fields); <code>n.d</code> for tensors computed natively by STARpaleomag_Py's own 6-position dialog, which has no such notion</td></tr>
+            <tr><td>export</td><td><code>Y</code>/<code>N</code> — whether <code>Export to Magic</code> includes this row. Defaults to <code>Y</code>; set to <code>N</code> from AMS_Py's <code>Mark selection for MagIC export…</code>, which treats its own current selection as the complete desired export set and marks every other row in the same file <code>N</code></td></tr>
+            <tr><td>info</td><td>free-text summary — TRM evolution %, deviation %, which measurement codes served as the six positions, and a human-readable restatement of the <code>quality</code> verdict</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="color:var(--ink-soft); font-size:0.9rem; max-width:68ch;">What <code>.pmagani</code> deliberately does <em>not</em> store: the specimen's own orientation (<code>cin</code>/<code>caz</code>/<code>dip</code>/<code>str</code>) — since every <code>.pmagani</code> is systematically paired with a <code>.prmag</code> of the same base name, that would just be a second copy of fields already there, one more thing to go stale relative to the other.</p>
+
+      <h3 class="group" id="pmagani-ams">AMS_Py &amp; the Kappabridge</h3>
+      <p style="color:var(--ink-soft); max-width:68ch;"><code>.pmagani</code> isn't only written by STARpaleomag_Py's own 6-position <code>Anisotropy tensor…</code> dialog (TRM/ARM anisotropy, code2 <code>A0</code>/<code>F0</code>). <strong>AMS_Py</strong> — the companion application for standard anisotropy-of-magnetic-susceptibility work — reads a plain-text measurement report straight off an <strong>AGICO Kappabridge</strong> (a <code>.asc</code> file, the instrument's own software output) and writes the resulting tensor into the <em>exact same</em> <code>.pmagani</code> file, tagged <code>code2 = N0</code> (susceptibility). The two applications share one column schema byte-for-byte, so a <code>.pmagani</code> file can freely carry <code>A0</code>/<code>F0</code> rows from STARpaleomag_Py and <code>N0</code> rows from AMS_Py side by side for the same specimen, and either application can read a row the other one wrote.</p>
+      <div class="callout">
+        <strong>Straight through to MagIC.</strong> Once AMS data is sitting in <code>.pmagani</code> this way, AMS_Py's own <code>Export to Magic</code> command turns it directly into a MagIC <code>specimens.txt</code> file: each <code>A0</code>/<code>F0</code>/<code>N0</code> row becomes one specimen record with a trace-normalized <code>aniso_s</code> tensor (<code>s1:s2:s3:s4:s5:s6</code>, summing the diagonal to 1 — the convention PmagPy itself uses) and the matching MagIC experiment type — <code>N0</code> → <code>AMS</code> / <code>LP-X</code>, <code>A0</code> → <code>ATRM</code> / <code>LP-AN-TRM</code>, <code>AA</code> and <code>F0</code> → <code>AARM</code> / <code>LP-AN-ARM</code>. Site and sample names for each specimen are looked up from the companion <code>.prmag</code> (opened once via <code>Select site…</code> in AMS_Py) rather than typed in twice — a specimen with no matching <code>.prmag</code> entry is still exported, just flagged with an empty site/sample so the gap is visible rather than guessed at. The 14 jackknife variants (<code>A+</code>/<code>A-</code>/<code>A1</code>…<code>B6</code>) are read-only diagnostics and are never turned into MagIC rows of their own.</div>
+    </section>
+
+    <!-- ========================= .PMAGINT FORMAT ========================= -->
+    <section class="menu" id="pmagint">
+      <h2>.pmagint file format <span class="menu-tag">reference</span></h2>
+      <p class="menu-desc">Companion of <code>.prmag</code>/<code>.pmagres</code>/<code>.pmagani</code> (same base name, same folder). A tab-separated table with one row appended every time a paleointensity interval is reviewed — from <code>Paleointensity…</code> or <code>View Paleoint Results…</code> — so a specimen revisited several times accumulates a history of the intervals tried.</p>
+
+      <h3 class="group" id="pmagint-columns">Columns</h3>
+      <div class="table-wrap">
+        <table class="maptable">
+          <thead><tr><th>Column</th><th>Meaning</th></tr></thead>
+          <tbody>
+            <tr><td>specimen, t1, t2</td><td>specimen name and the temperature/field interval used (°C or mT)</td></tr>
+            <tr><td>f1, f2</td><td>fraction of the specimen's total NRM decay remaining before/after the interval — see below</td></tr>
+            <tr><td>N, f, g, q</td><td>number of points, and the Coe et al. (1978) fraction/gap/quality factors for the chosen interval</td></tr>
+            <tr><td>mad, dang</td><td>MAD (free-floating PCA) and DANG (angle between anchored and free directions) — from the parallel PmagPy/MagIC computation (<code>pmag.PintPars</code>), not the native STARpaleomag_Py fit</td></tr>
+            <tr><td>pct_crm</td><td>maximum CRM (chemical remanent magnetization) contamination, as a % of NRM</td></tr>
+            <tr><td>Hlab, b, sb, sb_over_b, ccr</td><td>lab field, Arai slope and its statistics</td></tr>
+            <tr><td>H, fcor, Hcorani</td><td>raw paleointensity, and its anisotropy-corrected value (tensor A0) when a correction was applied</td></tr>
+            <tr><td>fcorCool, HcorCool</td><td>cooling-rate correction factor and the doubly-corrected intensity, when a cooling rate was supplied</td></tr>
+            <tr><td>gamma, k, k_sse</td><td>angle to the mean paleofield direction, and the Paterson (2011) Arai-curvature parameter k with its circle-fit error</td></tr>
+            <tr><td>fvds, frac, gap_max, n_ptrm</td><td>f<sub>vds</sub>, FRAC and gap_max (standard MagIC selection criteria) and the number of pTRM checks in the interval — also from PmagPy</td></tr>
+            <tr><td>tensor</td><td>the raw A0 anisotropy tensor used for the correction (<code>k11:k22:k33:k12:k23:k13</code>), or <code>n.d</code> if none was applied</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="color:var(--ink-soft); font-size:0.9rem; max-width:68ch;">Any value PmagPy could not compute for a given specimen/interval (mad, dang, fvds, frac, gap_max, n_ptrm) is written as <code>n.d</code> rather than skipping the row.</p>
+
+      <h3 class="group" id="pmagint-f1f2">f1 / f2 explained</h3>
+      <div class="callout">
+        <strong>What they measure.</strong> f1 and f2 do <em>not</em> repeat Coe's own <code>f</code> (the fraction of NRM removed <em>within</em> the chosen interval). They measure how much of the specimen's <em>entire</em> demagnetization history lies <em>outside</em> the interval, on each side — a check on whether the interval used for the intensity estimate is representative of the whole experiment, or leaves out a large share of the available decay.
+      </div>
+      <p style="color:var(--ink-soft); max-width:68ch;">Both are fractions of a vector difference sum (VDS) built across <em>every</em> measured step, from the true initial NRM through to the last point of the interval — not just the interval's two endpoints:</p>
+      <ul style="color:var(--ink-soft); max-width:68ch;">
+        <li><strong>f1</strong> — the share of that total VDS path still remaining once the interval's <em>first</em> point is reached. Close to <strong>1</strong> means the interval starts near the very beginning of the demagnetization sequence (little unused early decay).</li>
+        <li><strong>f2</strong> — the share remaining at the interval's <em>last</em> point. Close to <strong>0</strong> means the interval extends nearly to the end of the sequence (little unused late decay).</li>
+      </ul>
+      <p style="color:var(--ink-soft); max-width:68ch;">An interval with f1 near 1 <em>and</em> f2 near 0 uses essentially the specimen's whole usable decay — the most defensible choice, all else being equal. A low f1 or a high f2 flags that a sizeable part of the demagnetization was left out of the fit, worth a second look even when the interval's own statistics (f, g, q, MAD…) look fine on their own.</p>
+    </section>
+
+  </main>
+
+  <footer>
+    STARpaleomag_Py — Python port of the Starmac_OSX software (paleomagnetism laboratory, Géosciences Rennes).
+  </footer>
+
+</div>
+</body>
+</html>
