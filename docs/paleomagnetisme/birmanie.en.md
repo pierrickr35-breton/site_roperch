@@ -44,26 +44,41 @@ The rupture extended over 475 km, more than twice the length expected for this m
 
 **Its role in our reconstruction.** The Burma Terrane travelled north with India. This requires a major strike-slip boundary to the east, between the terrane and Indochina. The video shows a trial deforming model from India to Sumatra, from 60 Ma to the present, based on the rotations of Westerweel et al. (2025). The Sagaing Fault is drawn in red from 20 Ma onwards.
 
+Three types of data now complement this model:
+
+* **GPS**, for the last 10 million years. Block motions were adjusted to 926 stations from the compilation of [Kreemer et al. (2014)](https://doi.org/10.1002/2014GC005407). In Southeast Asia, the median difference between the model and GPS falls from about 9 to 1.5 mm per year.
+* **Paleomagnetic rotations** published for the region between the Sagaing Fault and the Red River.
+* **[Our Pamir model](pamir.md)**, from 10 Ma to the present.
+
 <video controls muted loop playsinline preload="metadata" poster="/paleomagnetisme/videos/inde_tibet_indochine_en.jpg" style="width:100%; max-width:800px"><source src="/paleomagnetisme/videos/inde_tibet_indochine_en.mp4" type="video/mp4"></video>
 
-*Working model, unpublished. Colours: surface loss since 60 Ma. East of the Sagaing Fault, the Shan margin is shortened. Blue marks the remaining stretched areas, largely an effect of how the model is built. Toothed lines: subductions and thrust fronts, after Westerweel et al. (2025); the Himalayan front appears within Greater India, at its 45 Ma position. The opening of the Andaman Sea is not modelled; Java and Borneo are rigid blocks.*
+*Working model, unpublished. Colours: surface loss since 60 Ma. Blue marks stretched areas, largely an effect of how the model is built. Toothed lines: subductions and thrust fronts, after Westerweel et al. (2025); the Himalayan front appears within Greater India, at its 45 Ma position. Before 10 Ma, the Pamir arc is not represented. The opening of the Andaman Sea is not modelled; Java and Borneo are rigid blocks.*
 
 The next video shows the same model, coloured by the rotation of each cell since 60 Ma relative to Eurasia. The Burma Terrane rotated about 40° clockwise, almost entirely before 40 Ma. Western Indochina rotates by a similar angle, but later, mostly between 40 and 20 Ma. India rotates about 20° counterclockwise.
 
 <video controls muted loop playsinline preload="metadata" poster="/paleomagnetisme/videos/inde_tibet_indochine_rotation_en.jpg" style="width:100%; max-width:800px"><source src="/paleomagnetisme/videos/inde_tibet_indochine_rotation_en.mp4" type="video/mp4"></video>
 
-*Same working model, unpublished. Yellow to red: clockwise rotation; blue: counterclockwise rotation. The rotations of Borneo, Java and Sulawesi have not been re-examined here.*
+*Same working model, unpublished. Yellow to red: clockwise rotation; blue: counterclockwise rotation. The blue band along the Red River is an effect of how the model is built. The rotations of Borneo, Java and Sulawesi have not been re-examined here.*
 
-The model also gives the northward displacement of the Burma Terrane and India relative to Indochina. The ranges depend on the Indochina reference block and the latitude chosen (17 to 21°N).
+**Large rotations between Sagaing and the Red River.** In this region, rocks have often rotated 30 to 90° clockwise. In the Lanping and Simao area of Yunnan, the median rotation of 46 sites is 41°, compared with 16° in the first version of the model. We therefore made five small blocks rotate there by the measured amounts; the model now gives 37°. This agreement is not proof, since the measurements were used to build the model. It shows that these rotations are compatible with GPS and with the motion of the neighbouring blocks.
 
-* **Since 20 Ma**, India has moved 700 to 930 km relative to Indochina, and the Burma Terrane 610 to 760 km. More than 80% of the motion was therefore taken up east of the Burma Terrane.
-* **Since 5 Ma**, this share falls to a little over half, close to what GPS measures today. The rest is absorbed further west, towards the Indo-Burman Ranges.
+[![Measured and model rotations](rotations_sagaing_fleuve_rouge_en.png)](rotations_sagaing_fleuve_rouge_en.png)
+
+*Left: measured rotations (dots and arrows) and model rotation since 60 Ma (background). Right: rotation against rock age. Click to enlarge.*
+
+The age of these rotations remains poorly known. Around Jinggu, they decrease in younger rocks: 60 to 90° at 40–45 Ma, 29 to 42° at about 28 Ma, 16 ± 8° at about 22 Ma and 8 ± 3° at about 14 Ma. Most of the rotation would therefore have occurred between 40 and 20 Ma. But this timing rests on few sites, and the age of some formations remains to be refined.
+
+**Northward displacement.** The model also gives the displacement of the Burma Terrane and India relative to Indochina. The ranges depend on the Indochina reference block and the latitude chosen (17 to 21°N).
+
+* **Since 20 Ma**, India has moved 690 to 960 km relative to Indochina, and the Burma Terrane 540 to 700 km. About three quarters of the motion was therefore taken up east of the Burma Terrane.
+* **Since 5 Ma**, the Burma Terrane has moved 60 to 100 km, or 12 to 20 mm per year, in agreement with the 18 mm per year measured by GPS on the fault. The rest of India's motion is absorbed further west, towards the Indo-Burman Ranges.
 * **Before 20 Ma**, the model already requires large strike-slip motion. The present fault would be the recent form of an older boundary: dating of a nearby basin places the onset of motion after 28–27 Ma ([Morley and Arboit, 2019](https://doi.org/10.1130/G46321.1)).
 
 **Open questions.**
 
 * *The total offset.* Published values for the fault mostly range from 330 to 500 km (for example [Curray, 2005](https://doi.org/10.1016/j.jseaes.2004.09.001)), without a secure geological marker ([Sloan et al., 2017](https://doi.org/10.1144/M48.2)). The model requires more since 20 Ma. Other faults, or deformation of the Shan Plateau, may account for the difference.
-* *The gap between 20 and 5 Ma.* In the model, a space of up to 140 km separates the Burma Terrane from the fault. Is it crust that has since disappeared, a terrane position that needs revising, or a fault that has migrated? This is one of the major open questions.
+* *The gap between 20 and 5 Ma.* In the model, a space of up to 170 km separates the Burma Terrane from the fault. Is it crust that has since disappeared, a terrane position that needs revising, or a fault that has migrated? This is one of the major open questions.
+* *The age of the rotations.* More well-dated Oligocene and Miocene sites would show when they slowed down.
 
 The 2025 earthquake shows that the boundary between the Burma Terrane and Indochina is now concentrated on a single fault. It does not prove that this was the case in the Miocene: for that period, the evidence comes from paleomagnetism and plate motions.
 
@@ -119,6 +134,7 @@ Click inside the presentation, then advance with the arrow keys or a click.
 * Antoine S.L., Shrestha R., Milliner C., Im K., Rollins C., et al. (2025). The 2025 Mw7.7 Mandalay, Myanmar, earthquake reveals a complex earthquake cycle with clustering and variable segmentation on the Sagaing Fault. *PNAS*, 122(33). [doi:10.1073/pnas.2514378122](https://doi.org/10.1073/pnas.2514378122)
 * Curray J.R. (2005). Tectonics and history of the Andaman Sea region. *Journal of Asian Earth Sciences*, 25, 187-232. [doi:10.1016/j.jseaes.2004.09.001](https://doi.org/10.1016/j.jseaes.2004.09.001)
 * Goldberg D.E., Yeck W.L., Hanagan C.E., Atterholt J., Kehoe H., et al. (2025). Ultralong, supershear rupture of the 2025 Mw 7.7 Mandalay earthquake reveals unaccounted risk. *Science*, 390, 458-462. [doi:10.1126/science.ady3581](https://doi.org/10.1126/science.ady3581)
+* Kreemer C., Blewitt G., Klein E.C. (2014). A geodetic plate motion and Global Strain Rate Model. *Geochemistry, Geophysics, Geosystems*, 15, 3849-3889. [doi:10.1002/2014GC005407](https://doi.org/10.1002/2014GC005407)
 * Licht A., Dupont-Nivet G., Win Z., Swe H.H., Kaythi M., **Roperch P.**, et al. (2018). Paleogene evolution of the Burmese forearc basin and implications for the history of India-Asia convergence. *GSA Bulletin*, 131, 730-748. [doi:10.1130/B35002.1](https://doi.org/10.1130/B35002.1)
 * Morley C.K., Arboit F. (2019). Dating the onset of motion on the Sagaing fault: Evidence from detrital zircon and titanite U-Pb geochronology from the North Minwun Basin, Myanmar. *Geology*, 47, 581-585. [doi:10.1130/G46321.1](https://doi.org/10.1130/G46321.1)
 * Poblete F., Dupont-Nivet G., Licht A., …, **Roperch P.**, et al. (2021). Towards interactive global paleogeographic maps, new reconstructions at 60, 40 and 20 Ma. *Earth-Science Reviews*, 214, 103508. [doi:10.1016/j.earscirev.2021.103508](https://doi.org/10.1016/j.earscirev.2021.103508)

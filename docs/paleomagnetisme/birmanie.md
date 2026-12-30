@@ -44,26 +44,41 @@ La rupture s'est étendue sur 475 km, plus du double de la longueur attendue pou
 
 **Son rôle dans notre reconstruction.** Le bloc birman a voyagé vers le nord avec l'Inde. Il a donc fallu une grande limite coulissante à l'est, entre ce bloc et l'Indochine. La vidéo montre un essai de modèle déformable de l'Inde à Sumatra, de 60 Ma à aujourd'hui, fondé sur les rotations de Westerweel et al. (2025). La faille de Sagaing y est tracée en rouge à partir de 20 Ma.
 
+Trois types de données complètent maintenant ce modèle :
+
+* **Le GPS**, pour les 10 derniers millions d'années. Le mouvement des blocs a été ajusté à 926 stations de la compilation de [Kreemer et al. (2014)](https://doi.org/10.1002/2014GC005407). En Asie du Sud-Est, l'écart médian entre le modèle et le GPS passe d'environ 9 à 1,5 mm par an.
+* **Les rotations paléomagnétiques** publiées entre la faille de Sagaing et le fleuve Rouge.
+* **[Notre modèle du Pamir](pamir.md)**, de 10 Ma à aujourd'hui.
+
 <video controls muted loop playsinline preload="metadata" poster="/paleomagnetisme/videos/inde_tibet_indochine.jpg" style="width:100%; max-width:800px"><source src="/paleomagnetisme/videos/inde_tibet_indochine.mp4" type="video/mp4"></video>
 
-*Modèle de travail, non publié. Couleurs : perte de surface depuis 60 Ma. À l'est de la faille de Sagaing, la marge Shan est en raccourcissement. En bleu, les zones étirées restantes, dues en grande partie à la construction du modèle. Lignes à dents : subductions et fronts de chevauchement, d'après Westerweel et al. (2025) ; le front himalayen apparaît à l'intérieur de la Grande Inde, à sa position de 45 Ma. L'ouverture de la mer d'Andaman n'est pas modélisée ; Java et Bornéo sont des blocs rigides.*
+*Modèle de travail, non publié. Couleurs : perte de surface depuis 60 Ma. En bleu, les zones étirées, dues en grande partie à la construction du modèle. Lignes à dents : subductions et fronts de chevauchement, d'après Westerweel et al. (2025) ; le front himalayen apparaît à l'intérieur de la Grande Inde, à sa position de 45 Ma. Avant 10 Ma, l'arc du Pamir n'est pas représenté. L'ouverture de la mer d'Andaman n'est pas modélisée ; Java et Bornéo sont des blocs rigides.*
 
 La vidéo suivante montre le même modèle, coloré selon la rotation de chaque maille depuis 60 Ma par rapport à l'Eurasie. Le bloc birman a tourné d'environ 40° dans le sens horaire, presque entièrement avant 40 Ma. L'ouest de l'Indochine tourne d'un angle comparable, mais plus tard, surtout entre 40 et 20 Ma. L'Inde tourne d'environ 20° dans le sens antihoraire.
 
 <video controls muted loop playsinline preload="metadata" poster="/paleomagnetisme/videos/inde_tibet_indochine_rotation.jpg" style="width:100%; max-width:800px"><source src="/paleomagnetisme/videos/inde_tibet_indochine_rotation.mp4" type="video/mp4"></video>
 
-*Même modèle de travail, non publié. Jaune à rouge : rotation horaire ; bleu : rotation antihoraire. Les rotations de Bornéo, de Java et de Sulawesi n'ont pas été réexaminées ici.*
+*Même modèle de travail, non publié. Jaune à rouge : rotation horaire ; bleu : rotation antihoraire. La bande bleue le long du fleuve Rouge vient de la construction du modèle. Les rotations de Bornéo, de Java et de Sulawesi n'ont pas été réexaminées ici.*
 
-Le modèle donne aussi le déplacement vers le nord, par rapport à l'Indochine, du bloc birman et de l'Inde. Les fourchettes dépendent du bloc indochinois choisi comme référence et de la latitude (17 à 21°N).
+**De fortes rotations entre Sagaing et le fleuve Rouge.** Dans cette région, les roches ont souvent tourné de 30 à 90° dans le sens horaire. Dans la région de Lanping et de Simao, au Yunnan, la rotation médiane de 46 sites est de 41°, contre 16° dans la première version du modèle. Nous y avons donc fait tourner cinq petits blocs selon les valeurs mesurées ; le modèle donne maintenant 37°. Cet accord n'est pas une preuve, puisque les mesures ont servi à construire le modèle. Il montre que ces rotations sont compatibles avec le GPS et avec le mouvement des blocs voisins.
 
-* **Depuis 20 Ma**, l'Inde a avancé de 700 à 930 km par rapport à l'Indochine, et le bloc birman de 610 à 760 km. Plus de 80 % du mouvement est donc passé à l'est du bloc birman.
-* **Depuis 5 Ma**, cette part tombe à un peu plus de la moitié, proche de ce que mesure le GPS aujourd'hui. Le reste est absorbé plus à l'ouest, vers les chaînes indo-birmanes.
+[![Rotations mesurées et rotations du modèle](rotations_sagaing_fleuve_rouge.png)](rotations_sagaing_fleuve_rouge.png)
+
+*À gauche : rotations mesurées (points et flèches) et rotation du modèle depuis 60 Ma (fond). À droite : rotation selon l'âge des roches. Cliquez pour agrandir.*
+
+L'âge de ces rotations reste mal connu. Autour de Jinggu, elles diminuent dans les roches plus jeunes : 60 à 90° il y a 40 à 45 Ma, 29 à 42° vers 28 Ma, 16 ± 8° vers 22 Ma et 8 ± 3° vers 14 Ma. L'essentiel se serait donc produit entre 40 et 20 Ma. Mais cette chronologie repose sur peu de sites, et l'âge de certaines formations reste à préciser.
+
+**Le déplacement vers le nord.** Le modèle donne aussi le déplacement du bloc birman et de l'Inde par rapport à l'Indochine. Les fourchettes dépendent du bloc indochinois choisi comme référence et de la latitude (17 à 21°N).
+
+* **Depuis 20 Ma**, l'Inde a avancé de 690 à 960 km par rapport à l'Indochine, et le bloc birman de 540 à 700 km. Environ les trois quarts du mouvement sont donc passés à l'est du bloc birman.
+* **Depuis 5 Ma**, le bloc birman avance de 60 à 100 km, soit 12 à 20 mm par an, en accord avec les 18 mm par an mesurés par GPS sur la faille. Le reste du mouvement de l'Inde est absorbé plus à l'ouest, vers les chaînes indo-birmanes.
 * **Avant 20 Ma**, le modèle demande déjà un grand coulissage. La faille actuelle serait la forme récente d'une limite plus ancienne : les datations d'un bassin voisin placent le début du mouvement après 28-27 Ma ([Morley et Arboit, 2019](https://doi.org/10.1130/G46321.1)).
 
 **Les questions ouvertes.**
 
 * *Le décalage total.* Les valeurs publiées pour la faille vont le plus souvent de 330 à 500 km (par exemple [Curray, 2005](https://doi.org/10.1016/j.jseaes.2004.09.001)), sans repère géologique sûr ([Sloan et al., 2017](https://doi.org/10.1144/M48.2)). Le modèle demande davantage depuis 20 Ma. D'autres failles, ou la déformation du plateau Shan, ont pu prendre la différence.
-* *Le vide entre 20 et 5 Ma.* Dans le modèle, un espace allant jusqu'à 140 km sépare le bloc birman de la faille. Croûte aujourd'hui disparue, position du bloc à revoir, ou faille qui s'est déplacée ? C'est l'une des grandes interrogations.
+* *Le vide entre 20 et 5 Ma.* Dans le modèle, un espace allant jusqu'à 170 km sépare le bloc birman de la faille. Croûte aujourd'hui disparue, position du bloc à revoir, ou faille qui s'est déplacée ? C'est l'une des grandes interrogations.
+* *L'âge des rotations.* D'autres sites bien datés, de l'Oligocène et du Miocène, permettraient de savoir quand elles ont ralenti.
 
 Le séisme de 2025 montre que la limite entre le bloc birman et l'Indochine est aujourd'hui concentrée sur une seule faille. Il ne prouve pas qu'il en était ainsi au Miocène : pour cette époque, les arguments viennent du paléomagnétisme et du mouvement des plaques.
 
@@ -119,6 +134,7 @@ Cliquez dans la présentation, puis avancez avec les flèches du clavier ou un c
 * Antoine S.L., Shrestha R., Milliner C., Im K., Rollins C., et al. (2025). The 2025 Mw7.7 Mandalay, Myanmar, earthquake reveals a complex earthquake cycle with clustering and variable segmentation on the Sagaing Fault. *PNAS*, 122(33). [doi:10.1073/pnas.2514378122](https://doi.org/10.1073/pnas.2514378122)
 * Curray J.R. (2005). Tectonics and history of the Andaman Sea region. *Journal of Asian Earth Sciences*, 25, 187-232. [doi:10.1016/j.jseaes.2004.09.001](https://doi.org/10.1016/j.jseaes.2004.09.001)
 * Goldberg D.E., Yeck W.L., Hanagan C.E., Atterholt J., Kehoe H., et al. (2025). Ultralong, supershear rupture of the 2025 Mw 7.7 Mandalay earthquake reveals unaccounted risk. *Science*, 390, 458-462. [doi:10.1126/science.ady3581](https://doi.org/10.1126/science.ady3581)
+* Kreemer C., Blewitt G., Klein E.C. (2014). A geodetic plate motion and Global Strain Rate Model. *Geochemistry, Geophysics, Geosystems*, 15, 3849-3889. [doi:10.1002/2014GC005407](https://doi.org/10.1002/2014GC005407)
 * Licht A., Dupont-Nivet G., Win Z., Swe H.H., Kaythi M., **Roperch P.**, et al. (2018). Paleogene evolution of the Burmese forearc basin and implications for the history of India-Asia convergence. *GSA Bulletin*, 131, 730-748. [doi:10.1130/B35002.1](https://doi.org/10.1130/B35002.1)
 * Morley C.K., Arboit F. (2019). Dating the onset of motion on the Sagaing fault: Evidence from detrital zircon and titanite U-Pb geochronology from the North Minwun Basin, Myanmar. *Geology*, 47, 581-585. [doi:10.1130/G46321.1](https://doi.org/10.1130/G46321.1)
 * Poblete F., Dupont-Nivet G., Licht A., …, **Roperch P.**, et al. (2021). Towards interactive global paleogeographic maps, new reconstructions at 60, 40 and 20 Ma. *Earth-Science Reviews*, 214, 103508. [doi:10.1016/j.earscirev.2021.103508](https://doi.org/10.1016/j.earscirev.2021.103508)
