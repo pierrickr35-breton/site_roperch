@@ -16,9 +16,9 @@ For each study: the paper (link to the publication) and the DOI of the MagIC dat
 * Chauvin A., **Roperch P.**, Levi S. (2005). [Reliability of geomagnetic paleointensity data: the effects of the NRM fraction and concave-up behavior on paleointensity determinations by the Thellier method](https://doi.org/10.1016/j.pepi.2004.11.008).  
   MagIC data: [10.7288/V4/MAGIC/19532](https://doi.org/10.7288/V4/MAGIC/19532)
 * Chauvin A., **Roperch P.**, Duncan R. A. (1990). [Records of geomagnetic reversals from volcanic islands of French Polynesia: 2. Paleomagnetic study of a flow sequence (1.2–0.6 Ma) from the Island of Tahiti and discussion of reversal models](https://doi.org/10.1029/JB095iB03p02727).  
-  MagIC data: [10.7288/V4/MAGIC/18689](https://doi.org/10.7288/V4/MAGIC/18689)
+  MagIC data: [10.7288/V4/MAGIC/21028](https://doi.org/10.7288/V4/MAGIC/21028)
 * **Roperch P.**, Duncan R. A. (1990). [Records of geomagnetic reversals from volcanic islands of French Polynesia: 1. Paleomagnetic study of a polarity transition in a lava sequence from the Island of Huahine](https://doi.org/10.1029/JB095iB03p02713).  
-  MagIC data: [10.7288/V4/MAGIC/18576](https://doi.org/10.7288/V4/MAGIC/18576)
+  MagIC data: [10.7288/V4/MAGIC/21029](https://doi.org/10.7288/V4/MAGIC/21029)
 * **Roperch P.**, Bonhommet N., Levi S. (1988). [Paleointensity of the earth's magnetic field during the Laschamp excursion and its geomagnetic implications](https://doi.org/10.1016/0012-821X(88)90058-1).  
   MagIC data: [10.7288/V4/MAGIC/19416](https://doi.org/10.7288/V4/MAGIC/19416) · [10.7288/V4/MAGIC/19404](https://doi.org/10.7288/V4/MAGIC/19404)
 

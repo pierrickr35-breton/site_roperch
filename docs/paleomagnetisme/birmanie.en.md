@@ -62,6 +62,18 @@ The next video shows the same model, coloured by the rotation of each cell since
 
 *Same working model, unpublished. Yellow to red: clockwise rotation; blue: counterclockwise rotation. The rotations of Borneo, Java and Sulawesi have not been re-examined here.*
 
+**Comparison with GPS.** The figure compares the velocity measured by GPS with that of the model, averaged over the last 10 million years, at the same stations. Over the whole map (511 stations), the median difference is 2 mm per year.
+
+[![GPS and model velocities](gps_modele_asie_en.png)](gps_modele_asie_en.png)
+
+*Left: GPS velocities (blue) and model velocities (red) relative to Eurasia. For legibility, the map shows 231 stations. Right: difference at all stations. GPS data: Kreemer et al. (2014). Click to enlarge.*
+
+* **East of the Sagaing Fault**, the model follows the turning of the velocities around the eastern end of the Himalaya, towards Yunnan and then Indochina. The velocities were used to adjust the model, so this agreement is not an independent test.
+* **In India**, the motion was not adjusted to GPS. The model moves at about 45 mm per year, compared with 36 measured today in the centre of the country. In northeastern India and Bangladesh, the difference is about 15 mm per year.
+* **Near faults**, as at Sagaing around 22°N, the differences are larger. This is expected: a fault locked between two earthquakes deforms its edges, whereas the model makes it slip continuously.
+* **At the eastern end of the Himalaya**, around 95–96°E and 30°N, a few stations differ by 13 to 22 mm per year: the model is too simple there.
+* **In the Andaman Islands**, the difference is large because the opening of the Andaman Sea is not modelled.
+
 **Large rotations between Sagaing and the Red River.** In this region, rocks have often rotated 30 to 90° clockwise. In the Lanping and Simao area of Yunnan, the median rotation of 46 sites is 41°. East of the Red River it is almost zero (2° for 35 sites). We therefore made small blocks rotate by the measured amounts: 28° at Lanping, 36° south of Simao, 64° at Jinggu and 70° for Tengchong and Baoshan. The model median at the Lanping and Simao sites is 36°. This agreement is not proof, since the measurements were used to build the model. It shows that large local rotations are possible between two major faults without all of Indochina rotating as much.
 
 The Shan Plateau is treated as a single block, which rotates by 13°, although it has probably deformed. The only available site, at Kalaw, gives 33 ± 4°: it lies close to the Sagaing Fault and may reflect a local rotation. More sites are needed.

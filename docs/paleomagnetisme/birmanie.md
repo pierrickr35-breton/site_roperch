@@ -62,6 +62,18 @@ La vidéo suivante montre le même modèle, coloré selon la rotation de chaque 
 
 *Même modèle de travail, non publié. Jaune à rouge : rotation horaire ; bleu : rotation antihoraire. Les rotations de Bornéo, de Java et de Sulawesi n'ont pas été réexaminées ici.*
 
+**La comparaison avec le GPS.** La figure compare la vitesse mesurée par GPS et celle du modèle, en moyenne sur les 10 derniers millions d'années, aux mêmes stations. Sur l'ensemble de la carte (511 stations), la différence médiane est de 2 mm par an.
+
+[![Vitesses GPS et vitesses du modèle](gps_modele_asie.png)](gps_modele_asie.png)
+
+*À gauche : vitesses GPS (bleu) et vitesses du modèle (rouge) par rapport à l'Eurasie. Pour rester lisible, la carte montre 231 stations. À droite : différence à toutes les stations. Données GPS : Kreemer et al. (2014). Cliquez pour agrandir.*
+
+* **À l'est de la faille de Sagaing**, le modèle suit bien la rotation des vitesses autour de l'extrémité orientale de l'Himalaya, vers le Yunnan puis l'Indochine. Les vitesses ont servi à ajuster le modèle : cet accord n'est donc pas un test indépendant.
+* **En Inde**, le mouvement n'a pas été ajusté au GPS. Le modèle y avance d'environ 45 mm par an, contre 36 mesurés aujourd'hui au centre du pays. Dans le nord-est de l'Inde et au Bangladesh, la différence est d'environ 15 mm par an.
+* **Près des failles**, comme à Sagaing vers 22°N, les écarts sont plus grands. C'est attendu : une faille bloquée entre deux séismes déforme ses bords, alors que le modèle la fait glisser en continu.
+* **À l'extrémité orientale de l'Himalaya**, vers 95-96°E et 30°N, quelques stations s'écartent de 13 à 22 mm par an : le modèle y est trop simple.
+* **Aux îles Andaman**, l'écart est fort, car l'ouverture de la mer d'Andaman n'est pas modélisée.
+
 **De fortes rotations entre Sagaing et le fleuve Rouge.** Dans cette région, les roches ont souvent tourné de 30 à 90° dans le sens horaire. Dans la région de Lanping et de Simao, au Yunnan, la rotation médiane de 46 sites est de 41°. À l'est du fleuve Rouge, elle est presque nulle (2° pour 35 sites). Nous avons donc fait tourner de petits blocs selon les valeurs mesurées : 28° à Lanping, 36° au sud de Simao, 64° à Jinggu et 70° pour Tengchong et Baoshan. La médiane du modèle aux sites de Lanping et de Simao est de 36°. Cet accord n'est pas une preuve, puisque les mesures ont servi à construire le modèle. Il montre que de fortes rotations locales sont possibles entre deux grandes failles, sans que toute l'Indochine tourne autant.
 
 Le plateau Shan est traité comme un seul bloc, qui tourne de 13°, alors qu'il s'est sans doute déformé. Le seul site disponible, à Kalaw, donne 33 ± 4° : il est proche de la faille de Sagaing et peut refléter une rotation locale. D'autres sites seraient nécessaires.
